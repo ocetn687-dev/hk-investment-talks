@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全港投資講座情報台</title>
+<meta name="description" content="全港公開投資理財講座情報，每日三次檢查更新。">
+<style>
+:root{--ink:#17233b;--muted:#5b6b82;--line:#d8e0ec;--bg:#f4f7fb;--card:#fff;--accent:#0b4f8a;--red:#c0392b}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang HK","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink)}
+.wrap{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+.eyebrow{color:var(--muted);font-size:14px}.badge{float:right;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-size:14px}
+h1{font-size:34px;margin:10px 0 6px}.sub{color:var(--muted);margin:0 0 14px}
+.stats{display:flex;gap:22px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:14px;font-size:17px}
+.stats b{font-size:22px}.stats .new b{color:var(--red)}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.tabs button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:9px 18px;font-size:16px;cursor:pointer;color:var(--ink)}
+.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.controls input,.controls select{padding:11px 14px;border:1px solid var(--line);border-radius:12px;font-size:16px;background:var(--card);color:var(--ink)}
+.controls input{flex:1;min-width:220px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}
+.card h2{margin:0 0 8px;font-size:21px;line-height:1.35}
+.meta{color:var(--muted);line-height:1.7;font-size:15px}
+.tags{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+.tag{border:1px solid var(--line);border-radius:999px;padding:3px 11px;font-size:13px;color:var(--accent)}
+.links{margin-top:12px;display:flex;gap:16px;flex-wrap:wrap}
+.links a{color:var(--accent);font-weight:600;text-decoration:none}
+.warn{color:var(--red);font-weight:600}
+.empty{color:var(--muted);text-align:center;padding:48px 0}
+.err{color:var(--red);text-align:center;padding:32px 0;font-weight:600}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+td,th{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;font-size:15px;vertical-align:top}
+footer{color:var(--muted);font-size:13px;margin-top:28px;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="wrap">
+<span class="badge">公開唯讀版</span>
+<div class="eyebrow">每日 09:00／12:00／15:00 檢查 · 有新發現先通知</div>
+<h1>全港公開投資講座，一處睇晒</h1>
+<p class="sub" id="updated">資料載入中…</p>
+<div class="stats">
+<span>即將舉行 <b id="n-upcoming">–</b> 場</span>
+<span class="new">新發現 <b id="n-new">–</b> 場</span>
+<span id="last-check"></span>
+</div>
+<div class="tabs" id="tabs">
+<button data-tab="upcoming" class="on">即將舉行</button>
+<button data-tab="new">新發現</button>
+<button data-tab="expired">已過期</button>
+<button data-tab="status">檢查狀態</button>
+</div>
+<div class="controls" id="controls">
+<input id="q" type="search" placeholder="搜尋標題、主辦、講者、地點…">
+<select id="f-topic"><option value="">全部主題</option></select>
+<select id="f-fee"><option value="">免費／收費</option><option value="free">免費</option><option value="paid">收費</option></select>
+<select id="f-format"><option value="">實體／網上</option><option value="實體">實體</option><option value="網上">網上</option></select>
+</div>
+<div id="list"><p class="empty">載入中…</p></div>
+<footer>資料來自公開宣傳（Facebook／Instagram、活動平台、主辦單位網站），每日三次檢查更新；覆蓋唔保證百分百，報名前請以主辦單位頁面為準。宣傳中嘅回報聲稱未經獨立核實。</footer>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=ms=>ms?new Intl.DateTimeFormat("zh-HK",{timeZone:"Asia/Hong_Kong",month:"numeric",day:"numeric",weekday:"short",hour:"numeric",minute:"2-digit",hour12:true}).format(new Date(ms)):"未有提及";
+const fmtFull=ms=>ms?new Intl.DateTimeFormat("zh-HK",{timeZone:"Asia/Hong_Kong",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"2-digit",hour12:true}).format(new Date(ms)):"未有提及";
+let DATA=null,tab="upcoming";
+const now=()=>Date.now();
+const isUpcoming=s=>(s.eventEnd||s.eventStart||0)>=now();
+const isNew=s=>s.firstSeenAt&&now()-s.firstSeenAt<7*864e5;
+function card(s){
+ const tags=[...(s.topics||[]),...(s.tags||[])].filter(Boolean);
+ const links=(s.links||[]).filter(l=>l.url).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.sourceName||l.platform||"來源")}</a>`).join("");
+ const reg=s.registrationUrl?`<a href="${esc(s.registrationUrl)}" target="_blank" rel="noopener">報名／詳情</a>`:"";
+ return `<article class="card"><h2>${esc(s.title)}</h2>
+ <div class="meta">🗓 ${esc(s.timeLabel||fmt(s.eventStart))}（${fmt(s.eventStart)}）<br>
+ 主辦：${esc(s.organizer||"未有提及")}${s.speakers?" · 講者："+esc(s.speakers):""}<br>
+ 地點／形式：${esc(s.venue||s.format||"未有提及")} · 費用：${esc(s.feeLabel||(s.isFree?"免費":"未有提及"))}${s.regDeadline?" · 報名截止："+fmt(s.regDeadline):""}
+ ${s.summary?"<br>"+esc(s.summary):""}
+ ${s.claimWarning?'<br><span class="warn">宣傳聲稱需要獨立核實</span>':""}
+ <br>發現時間：${fmtFull(s.firstSeenAt)}</div>
+ ${tags.length?`<div class="tags">${tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>`:""}
+ ${(reg||links)?`<div class="links">${reg}${links}</div>`:""}</article>`;
+}
+function render(){
+ if(!DATA)return;
+ const q=$("#q").value.trim().toLowerCase(),topic=$("#f-topic").value,fee=$("#f-fee").value,format=$("#f-format").value;
+ $("#controls").style.display=tab==="status"?"none":"flex";
+ if(tab==="status"){
+  const runs=(DATA.runs||[]).slice().sort((a,b)=>b.startedAt-a.startedAt);
+  const srcs=DATA.sources||[];
+  $("#list").innerHTML=`<h2>最近檢查</h2>${runs.length?runs.map(r=>`<article class="card"><div class="meta"><b>${fmtFull(r.startedAt)}</b> · ${esc(r.status)} · 新發現 ${r.foundNew??0} · 更新 ${r.updatedCount??0} · 來源成功 ${r.sourcesChecked??0}／失敗 ${r.sourcesFailed??0}<br>${esc(r.summary||"")}</div></article>`).join(""):'<p class="empty">未有檢查記錄</p>'}
+  <h2>來源狀態</h2><table><tr><th>來源</th><th>平台</th><th>狀態</th><th>備註</th></tr>
+  ${srcs.map(s=>`<tr><td>${esc(s.name)}</td><td>${esc(s.platform||"")}</td><td>${esc(s.lastStatus||"未檢查")}</td><td>${esc(s.lastNote||"")}</td></tr>`).join("")}</table>`;
+  return;
+ }
+ let items=(DATA.seminars||[]).filter(s=>tab==="upcoming"?isUpcoming(s):tab==="new"?isNew(s)&&isUpcoming(s):!isUpcoming(s));
+ items=items.filter(s=>{
+  if(topic&&!(s.topics||[]).includes(topic))return false;
+  if(fee==="free"&&!s.isFree)return false;
+  if(fee==="paid"&&s.isFree)return false;
+  if(format&&s.format!==format)return false;
+  if(q&&![s.title,s.organizer,s.speakers,s.venue,s.summary].join(" ").toLowerCase().includes(q))return false;
+  return true;
+ });
+ items.sort((a,b)=>tab==="new"?(b.firstSeenAt||0)-(a.firstSeenAt||0):(a.eventStart||0)-(b.eventStart||0));
+ $("#list").innerHTML=items.length?items.map(card).join(""):'<p class="empty">暫時冇符合條件嘅講座。</p>';
+}
+async function load(){
+ try{
+  const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});
+  if(!r.ok)throw new Error("HTTP "+r.status);
+  DATA=await r.json();
+  const up=(DATA.seminars||[]).filter(isUpcoming),nw=up.filter(isNew);
+  $("#n-upcoming").textContent=up.length;$("#n-new").textContent=nw.length;
+  $("#updated").textContent="資料更新時間："+fmtFull(Date.parse(DATA.updatedAt))+"（香港時間）";
+  const last=(DATA.runs||[]).slice().sort((a,b)=>b.startedAt-a.startedAt)[0];
+  $("#last-check").textContent=last?"上次檢查："+fmtFull(last.startedAt):"未檢查過";
+  const topics=[...new Set((DATA.seminars||[]).flatMap(s=>s.topics||[]))].sort();
+  $("#f-topic").innerHTML='<option value="">全部主題</option>'+topics.map(t=>`<option>${esc(t)}</option>`).join("");
+  render();
+ }catch(e){$("#list").innerHTML=`<p class="err">資料載入失敗（${esc(e.message)}），請稍後再試。</p>`;}
+}
+$("#tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;tab=b.dataset.tab;document.querySelectorAll("#tabs button").forEach(x=>x.classList.toggle("on",x===b));render();});
+["q","f-topic","f-fee","f-format"].forEach(id=>$("#"+id).addEventListener("input",render));
+load();
+</script>
+</body>
+</html>
