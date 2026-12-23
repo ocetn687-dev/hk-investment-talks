@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T03:29:37.174058Z",
+  "updatedAt": "2026-12-23T04:40:10.559389Z",
   "seminars": [
     {
       "changedNote": null,
@@ -74,6 +74,47 @@
         "股票"
       ],
       "venue": "Zoom"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1798259400000,
+      "eventStart": 1798254000000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797997159726,
+      "format": "網上",
+      "id": 60,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797997159726,
+      "links": [
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "小富派 Master of Trend (@masteroftrendhk)",
+          "url": "https://www.instagram.com/p/DhC9okvJ7ME/"
+        }
+      ],
+      "organizer": "小富派 Master of Trend",
+      "organizerType": "課程機構",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": "Barry Tam (BarrySir)",
+      "summary": "Boxing Day免費Zoom工作坊，講股神投資12法則；留言「報名」或掃QR登記，無公開報名連結。",
+      "tags": [
+        "課程銷售型",
+        "免費"
+      ],
+      "timeLabel": "12月26日上午11:00–下午12:30",
+      "title": "股神投資 12 法則工作坊",
+      "topics": [
+        "股票",
+        "價值投資",
+        "港股",
+        "美股"
+      ],
+      "venue": "Zoom 線上直播"
     },
     {
       "changedNote": null,
@@ -1457,7 +1498,7 @@
       "isFree": true,
       "language": null,
       "lastChangedAt": null,
-      "lastSeenAt": 1797994408853,
+      "lastSeenAt": 1797997159726,
       "links": [
         {
           "platform": "Facebook",
@@ -1470,6 +1511,12 @@
           "postType": "帖文",
           "sourceName": "aacat 貓達人金融",
           "url": "https://www.instagram.com/p/DhRjpWQARmP/"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "aacat",
+          "url": "https://www.facebook.com/aacat.fintech/posts/pfbid029XxYiAwcfnEqgPQnQLexCLVFcfMBhWQCpThcQEBNoVdRTqVZTywPLMBJLx4227nhl"
         }
       ],
       "organizer": "AAStocks／aacat 貓達人金融",
@@ -1477,7 +1524,7 @@
       "regDeadline": null,
       "registrationUrl": "https://forms.gle/9jPKUhW1hDLn9C4n9",
       "speakers": "TC Sir",
-      "summary": "智能指標拆解港美股、加密貨幣及黃金資金流向。",
+      "summary": "已知講座仍在宣傳（aacat今日10:29 FB/IG新帖），日期地點費用無重要變更；智能指標拆解港美股、加密貨幣及黃金資金流向。",
       "tags": [
         "免費",
         "會員優先",
@@ -1604,6 +1651,44 @@
       "topics": [
         "財富傳承",
         "家族辦公室"
+      ],
+      "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1800460800000,
+      "feeLabel": null,
+      "firstSeenAt": 1797997159726,
+      "format": "實體",
+      "id": 61,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797997159726,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "CUHK EMBA Programme",
+          "url": "https://www.emba.cuhk.edu.hk/events/infosession20270121/"
+        }
+      ],
+      "organizer": "CUHK EMBA Programme（香港中文大學工商管理碩士課程）",
+      "organizerType": "課程機構",
+      "regDeadline": null,
+      "registrationUrl": "https://www.emba.cuhk.edu.hk/events/infosession20270121/",
+      "speakers": "Dr. Andrew Yuen",
+      "summary": "EMBA簡介會暨大師班，探討2027經濟展望、地緣政治、AI、美國利率及資金流對香港與大灣區投資決策的影響；時間地點未公布。",
+      "tags": [
+        "課程銷售型",
+        "簡介會"
+      ],
+      "timeLabel": "1月21日，時間待公布",
+      "title": "Hong Kong Info Session and Masterclass on \"2027 Economic Outlook: Implications for Hong Kong and the Greater Bay Area\"",
+      "topics": [
+        "宏觀／市場展望"
       ],
       "venue": null
     },
@@ -1836,6 +1921,53 @@
         "選股"
       ],
       "venue": "銅鑼灣（1月20日前確認座位）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800867600000,
+      "eventStart": 1800838800000,
+      "feeLabel": "US$49起（Eventbrite票價US$52.60–519.25，以結帳頁為準）",
+      "firstSeenAt": 1797997159726,
+      "format": "實體",
+      "id": 62,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797997159726,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Eventbrite",
+          "url": "https://www.eventbrite.com/e/ai-2030-summit-hong-kong-2027-tickets-1257641101389?aff=ebdssbdestsearch&dsrp_sid=e03b803f-f335-447b-930e-7e21c1c9b791&dsrp_item_id=1257641101389"
+        },
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "StartmeupHK",
+          "url": "https://www.startmeup.hk/events-detail/ai-2030-summit-hong-kong-2027/"
+        }
+      ],
+      "organizer": "AI 2030",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.eventbrite.com/e/ai-2030-summit-hong-kong-2027-tickets-1257641101389?aff=ebdssbdestsearch&dsrp_sid=e03b803f-f335-447b-930e-7e21c1c9b791&dsrp_item_id=1257641101389",
+      "speakers": null,
+      "summary": "亞洲金融論壇前夕專業論壇，探討AI改變金融服務、信任治理及資本擴大負責任AI初創，公眾可購票。",
+      "tags": [
+        "收費",
+        "專業論壇"
+      ],
+      "timeLabel": "1月25日上午9:00–下午5:00",
+      "title": "AI 2030 Summit Hong Kong 2027",
+      "topics": [
+        "AI與金融服務",
+        "銀行／保險／財富管理",
+        "融資與投資",
+        "金融科技"
+      ],
+      "venue": "City University of Hong Kong (CityU), 83 Tat Chee Avenue, Hong Kong"
     },
     {
       "changedNote": null,
@@ -2477,9 +2609,78 @@
         "退休"
       ],
       "venue": "網上講座"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1819353600000,
+      "eventStart": 1819238400000,
+      "feeLabel": "GA US$62起（假期優惠至1月4日23:59 HKT）；GA+ US$116；Whale Pass US$1,349",
+      "firstSeenAt": 1797997159726,
+      "format": "實體",
+      "id": 63,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797997159726,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "Bitcoin Hong Kong",
+          "url": "https://asia.b.tc/"
+        }
+      ],
+      "organizer": "Bitcoin Hong Kong",
+      "organizerType": "加密貨幣",
+      "regDeadline": null,
+      "registrationUrl": "https://asia.b.tc/",
+      "speakers": null,
+      "summary": "比特幣主題兩日會議，2027年8月在會展舉行，現正售票，假期優惠價至2027年1月4日。",
+      "tags": [
+        "收費會議",
+        "遠期活動"
+      ],
+      "timeLabel": "8月26–27日",
+      "title": "Bitcoin Hong Kong 2027",
+      "topics": [
+        "加密貨幣"
+      ],
+      "venue": "Hong Kong Convention and Exhibition Centre, 1 Expo Drive, Wan Chai, Hong Kong"
     }
   ],
   "runs": [
+    {
+      "finishedAt": null,
+      "foundNew": 0,
+      "highlights": [],
+      "id": 4,
+      "mode": "routine",
+      "sourcesChecked": 0,
+      "sourcesFailed": 0,
+      "startedAt": 1797997747444,
+      "status": "running",
+      "summary": null,
+      "updatedCount": 0
+    },
+    {
+      "finishedAt": 1797997159726,
+      "foundNew": 4,
+      "highlights": [
+        "股神投資 12 法則工作坊｜26/12（週六） 上午11:00｜小富派 Master of Trend｜股票／價值投資／港股｜免費｜網上",
+        "Hong Kong Info Session and Masterclass on \"2027 Economic Outlook: Implications for Hong Kong and the Greater Bay Area\"｜21/1（週四） 上午12:00｜CUHK EMBA Programme（香港中文大學工商管理碩士課程）｜宏觀／市場展望｜實體",
+        "AI 2030 Summit Hong Kong 2027｜25/1（週一） 上午9:00｜AI 2030｜AI與金融服務／銀行／保險／財富管理／融資與投資｜US$49起（Eventbrite票價US$52.60–519.25，以結帳頁為準）｜實體",
+        "Bitcoin Hong Kong 2027｜26/8（週四） 上午8:00｜Bitcoin Hong Kong｜加密貨幣｜GA US$62起（假期優惠至1月4日23:59 HKT）；GA+ US$116；Whale Pass US$1,349｜實體"
+      ],
+      "id": 3,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 8,
+      "startedAt": 1797997048814,
+      "status": "done",
+      "summary": "日常檢查完成：新發現4項（小富派股神投資12法則12/26免費Zoom、CUHK EMBA 2027經濟展望大師班1/21、AI 2030 Summit 1/25、Bitcoin Hong Kong 2027年8/26-27），並回報已知TC Sir仍宣傳以合併新FB連結。覆核已知TC Sir、01智勝、方德、郭Sir、耀才、退休三寶、ULI（截止1月18日）、HKU SPACE、HKICPA、灼見名家、中銀保誠MPF、ONC稅務、Consensus、Asia Private Equity等仍宣傳，未見日期地點費用截止重要變更。需審批的Solana Accelerate及The Forum、只限資深營銷人員的Marketing Society場次已排除。限制：Meta廣告庫403覆蓋為零、六間種子媒體FB timeline不可讀、AAStocks官方IG未核實、IG數據可能延遲、全港帖文及活動平台屬排名/索引搜尋非全覽，可能遺漏。",
+      "updatedCount": 0
+    },
     {
       "finishedAt": 1797995320235,
       "foundNew": 6,
@@ -2518,8 +2719,8 @@
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1797995320235,
-      "lastNote": "timeline不可讀",
+      "lastCheckedAt": 1797997159726,
+      "lastNote": "profile回403 Profile Not Accessible，timeline不可讀；作者關鍵字搜尋0結果，廣告未覆蓋",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -2528,8 +2729,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1797995320235,
-      "lastNote": "無講座",
+      "lastCheckedAt": 1797997159726,
+      "lastNote": "讀到12-22起5帖均新聞專欄，無講座宣傳；數據只到約今日凌晨，可能延遲",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -2538,8 +2739,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1797995320235,
-      "lastNote": "timeline不可讀",
+      "lastCheckedAt": 1797997159726,
+      "lastNote": "403 Profile Not Accessible，timeline不可讀；關鍵字搜尋0結果，廣告未覆蓋",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -2548,8 +2749,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1797995320235,
-      "lastNote": "無講座",
+      "lastCheckedAt": 1797997159726,
+      "lastNote": "12-22起6帖均新聞生活，無講座宣傳；數據可能延遲",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -2558,8 +2759,8 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1797995320235,
-      "lastNote": "timeline不可讀",
+      "lastCheckedAt": 1797997159726,
+      "lastNote": "主頁handle未核實未猜測；種子FB專頁均403不可讀，關鍵字搜尋未見講座帖",
       "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
@@ -2568,8 +2769,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1797995320235,
-      "lastNote": "非全覽",
+      "lastCheckedAt": 1797997159726,
+      "lastNote": "12-22起15帖均新聞娛樂，無講座宣傳；數據可能延遲",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -2578,8 +2779,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1797995320235,
-      "lastNote": "timeline不可讀",
+      "lastCheckedAt": 1797997159726,
+      "lastNote": "403 Profile Not Accessible，timeline不可讀；關鍵字搜尋0結果，廣告未覆蓋",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -2588,8 +2789,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1797995320235,
-      "lastNote": "無講座",
+      "lastCheckedAt": 1797997159726,
+      "lastNote": "12-22起5帖均新聞專欄，無講座宣傳；數據可能延遲",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -2598,8 +2799,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1797995320235,
-      "lastNote": "timeline不可讀",
+      "lastCheckedAt": 1797997159726,
+      "lastNote": "403 Profile Not Accessible，timeline不可讀；關鍵字搜尋0結果，廣告未覆蓋",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -2608,8 +2809,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1797995320235,
-      "lastNote": "無講座",
+      "lastCheckedAt": 1797997159726,
+      "lastNote": "最新帖無講座宣傳；數據可能延遲",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -2618,8 +2819,8 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1797995320235,
-      "lastNote": "timeline不可讀",
+      "lastCheckedAt": 1797997159726,
+      "lastNote": "403 timeline不可讀，廣告未覆蓋；聯屬aacat帖經搜尋讀到TC Sir已知講座仍宣傳無變更",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
@@ -2628,8 +2829,8 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1797995320235,
-      "lastNote": "handle未核實",
+      "lastCheckedAt": 1797997159726,
+      "lastNote": "官方handle仍未核實（候選@aastocks為私人帳戶非官方），未猜測",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Instagram",
@@ -2638,8 +2839,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1797995320235,
-      "lastNote": "403",
+      "lastCheckedAt": 1797997159726,
+      "lastNote": "再試開啟廣告庫搜尋頁回HTTP 403，未能以香港地區加關鍵字搜尋所有廣告主，廣告覆蓋缺口",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -2648,8 +2849,8 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1797995320235,
-      "lastNote": "排名搜尋",
+      "lastCheckedAt": 1797997159726,
+      "lastNote": "排名制關鍵字搜尋多輪加原文核實，新發現小富派12/26工作坊；非窮盡搜尋，低觸及帖可能漏檢",
       "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
@@ -2658,8 +2859,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1797995320235,
-      "lastNote": "部分覆蓋",
+      "lastCheckedAt": 1797997159726,
+      "lastNote": "多關鍵字搜尋，新發現AI 2030 Summit；索引滯後，未能保證全覆蓋",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -2668,8 +2869,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1797995320235,
-      "lastNote": "部分覆蓋",
+      "lastCheckedAt": 1797997159726,
+      "lastNote": "Meetup/Luma/Event Match/StartmeupHK/Eventist等已搜；需審批的Solana Accelerate及The Forum已排除；Luma衛星活動多只有日曆列表未核實",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -2678,8 +2879,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1797995320235,
-      "lastNote": "部分覆蓋",
+      "lastCheckedAt": 1797997159726,
+      "lastNote": "多組關鍵字搜尋並開原文核實，新發現CUHK EMBA及Bitcoin HK；銀行基金保險多為客戶專場或未被索引，未能保證全覆蓋",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
