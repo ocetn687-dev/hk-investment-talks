@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T07:11:19.253596Z",
+  "updatedAt": "2026-12-23T09:13:31.076466Z",
   "seminars": [
     {
       "changedNote": null,
@@ -2227,7 +2227,20 @@
   ],
   "runs": [
     {
-      "finishedAt": null,
+      "finishedAt": 1798017190202,
+      "foundNew": 0,
+      "highlights": [],
+      "id": 5,
+      "mode": "routine",
+      "sourcesChecked": 0,
+      "sourcesFailed": 0,
+      "startedAt": 1798012091372,
+      "status": "failed",
+      "summary": "檢查逾時：運行超過60分鐘未有回報，已標記失敗，可重新啟動檢查。",
+      "updatedCount": 0
+    },
+    {
+      "finishedAt": 1798012075338,
       "foundNew": 0,
       "highlights": [],
       "id": 4,
@@ -2235,8 +2248,8 @@
       "sourcesChecked": 0,
       "sourcesFailed": 0,
       "startedAt": 1797997747444,
-      "status": "running",
-      "summary": null,
+      "status": "failed",
+      "summary": "檢查逾時：運行超過60分鐘未有回報，已標記失敗，可重新啟動檢查。",
       "updatedCount": 0
     },
     {
