@@ -1,0 +1,2689 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-23T03:16:24.470985Z",
+  "seminars": [
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1798014600000,
+      "eventStart": 1798007400000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994390647,
+      "format": "實體",
+      "id": 18,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994390647,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Eventbrite／Unicorn Wealth",
+          "url": "https://www.eventbrite.hk/e/2005681026943?aff=ebdssbdestsearch"
+        }
+      ],
+      "organizer": "Unicorn Wealth",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.eventbrite.hk/e/2005681026943?aff=ebdssbdestsearch",
+      "speakers": "楊律師",
+      "summary": "講無遺囑遺產分配、訂立遺囑及持久授權書。",
+      "tags": [
+        "免費"
+      ],
+      "timeLabel": "12月23日下午2:30–4:30",
+      "title": "香港遺產法簡介及平安紙講座",
+      "topics": [
+        "財富傳承",
+        "遺產策劃"
+      ],
+      "venue": "Harbour City, Canton Road, Tsim Sha Tsui"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1798030800000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797995314298,
+      "format": "網上",
+      "id": 51,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797995314298,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "Finetic AI",
+          "url": "https://www.facebook.com/pericvalinvestingstrategy/posts/pfbid02t9VSf3Ru5noz5MKZjMHf4GaFkyQLED9AJg2faxTbzsdaB2ovuUsXztNUqNx3RMYFl"
+        }
+      ],
+      "organizer": "Finetic AI",
+      "organizerType": "課程機構",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": null,
+      "summary": "量化選股講座。",
+      "tags": [],
+      "timeLabel": null,
+      "title": "Finetic免費線上選股講座",
+      "topics": [
+        "股票"
+      ],
+      "venue": "Zoom"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1798462800000,
+      "eventStart": 1798455600000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994211790,
+      "format": "實體",
+      "id": 1,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994211790,
+      "links": [
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "@vsasia_hk",
+          "url": "https://www.instagram.com/p/Dg9Vg28SX8b/"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "意博資本",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02MUfzcsYsEx4YTBYfEzTSPuZZzED6Vjj1TDDyV7DTMNZWo8EiFPhHWGwsm2jL92iRl&id=61596544474878"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "All Well 中正金融",
+          "url": "https://www.facebook.com/ssagooon/posts/pfbid025ju646ESVCZiQa4KWSrPTKFZQE75uPc8xQAetMTAuoD5zfj5qgN3DPU6UpUdPadml"
+        }
+      ],
+      "organizer": "ALLWELL 中正金融 × 意博資本",
+      "organizerType": "金融機構",
+      "regDeadline": null,
+      "registrationUrl": "https://event.ir.allwell.hk/signup.html?e=51ffde&src=Kwok%20Sir",
+      "speakers": "郭思治",
+      "summary": "郭思治分享港美股、ETF及衍生工具市場展望。",
+      "tags": [
+        "產品推銷型",
+        "免費",
+        "實體"
+      ],
+      "timeLabel": null,
+      "title": "聖誕有約・郭Sir同你開心過新年",
+      "topics": [
+        "港股",
+        "美股",
+        "ETF",
+        "窩輪牛熊",
+        "市場展望"
+      ],
+      "venue": "中環紅棉路8號東昌大廈14樓 Room 1"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1798462800000,
+      "eventStart": 1798455600000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994390647,
+      "format": "實體",
+      "id": 19,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994390647,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "All Well 中正金融",
+          "url": "https://www.facebook.com/ssagooon/posts/pfbid025ju646ESVCZiQa4KWSrPTKFZQE75uPc8xQAetMTAuoD5zfj5qgN3DPU6UpUdPadml"
+        }
+      ],
+      "organizer": "ALLWELL 中正金融（聯乘意博資本）",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://event.ir.allwell.hk/signup.html?e=51ffde&src=Kwok%20Sir",
+      "speakers": "郭思治",
+      "summary": "郭思治免費投資分享會，談新年市況部署。",
+      "tags": [
+        "免費",
+        "產品推銷型"
+      ],
+      "timeLabel": "12月28日晚上7:00–9:00",
+      "title": "聖誕有約｜郭 Sir 同你開心過新年（免費投資分享會）",
+      "topics": [
+        "股票",
+        "市場展望"
+      ],
+      "venue": "中環紅棉路8號東昌大廈14樓 Room 1"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1798542000000,
+      "feeLabel": "HK$100",
+      "firstSeenAt": 1797995314298,
+      "format": "實體",
+      "id": 53,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797995314298,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Event Match",
+          "url": "https://www.eventmatch.co/en/events/2027-ai-20261229"
+        }
+      ],
+      "organizer": "AI Club HK",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": null,
+      "summary": "拆解2027市況。",
+      "tags": [],
+      "timeLabel": null,
+      "title": "2027大勢點睇玄學投資AI",
+      "topics": [
+        "市場展望"
+      ],
+      "venue": "Longbridge cafe尖沙咀"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799151300000,
+      "eventStart": 1799143200000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994394598,
+      "format": "實體",
+      "id": 21,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994394598,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Event Match",
+          "url": "https://www.eventmatch.co/cs/events/road-to-consensus-cuhk-does-chinas-digital-economy-go-global-through-hong-kong-20270105"
+        }
+      ],
+      "organizer": "CUHK MBA FinTech Club",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": "https://www.eventmatch.co/cs/events/road-to-consensus-cuhk-does-chinas-digital-economy-go-global-through-hong-kong-20270105",
+      "speakers": "Francisco Cisternas、Albert Wong、Nelson Wong等",
+      "summary": "探討中國數字經濟如何經香港走向全球。",
+      "tags": [
+        "免費"
+      ],
+      "timeLabel": "1月5日下午6:00–8:15",
+      "title": "Road to Consensus @ CUHK: Does China's Digital Economy Go Global Through Hong Kong?",
+      "topics": [
+        "加密貨幣",
+        "數字資產",
+        "AI",
+        "稅務"
+      ],
+      "venue": "Bank of America Tower, Hong Kong Island"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1799146800000,
+      "feeLabel": "免費（名額120）",
+      "firstSeenAt": 1797994211790,
+      "format": "實體",
+      "id": 2,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994211790,
+      "links": [
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "@lamsiuchun23",
+          "url": "https://www.instagram.com/p/DhAkLyZTLQR/"
+        }
+      ],
+      "organizer": "June Day（林小珍）",
+      "organizerType": "個人／KOL",
+      "regDeadline": null,
+      "registrationUrl": "https://luma.com/z7sxz29a",
+      "speakers": "林小珍、張曦嵐 (Bruce Sir)、李溢琳、李佳原",
+      "summary": "參與機構包括中信證券、南方東英、方德證券、Club Wheelock；結束時間未有提及。",
+      "tags": [
+        "產品推銷型",
+        "免費",
+        "實體"
+      ],
+      "timeLabel": null,
+      "title": "2027開局前瞻",
+      "topics": [
+        "2027市場展望",
+        "板塊",
+        "ETF",
+        "衍生工具"
+      ],
+      "venue": "尖沙咀海港城港威大廈二座19樓"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1799146800000,
+      "feeLabel": "免費（限120人）",
+      "firstSeenAt": 1797994390647,
+      "format": "實體",
+      "id": 20,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994390647,
+      "links": [
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "June Lam 林小珍",
+          "url": "https://www.instagram.com/p/DhAkLyZTLQR/"
+        }
+      ],
+      "organizer": "June Day（中信證券、南方東英、方德證券等參與）",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://luma.com/z7sxz29a",
+      "speakers": "張曦嵐、李溢琳、李佳原；主持林小珍",
+      "summary": "2027開局市場前瞻分享會。",
+      "tags": [
+        "免費"
+      ],
+      "timeLabel": "1月5日晚上7:00",
+      "title": "2027 開局前瞻",
+      "topics": [
+        "市場展望",
+        "股票",
+        "衍生工具"
+      ],
+      "venue": "尖沙咀海港城港威大廈二座19樓"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799208900000,
+      "eventStart": 1799204400000,
+      "feeLabel": null,
+      "firstSeenAt": 1797994211790,
+      "format": "實體",
+      "id": 3,
+      "isFree": null,
+      "language": "英語",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994211790,
+      "links": [
+        {
+          "platform": "主辦單位網站",
+          "postType": "帖文",
+          "sourceName": "nteeac.edu.hk",
+          "url": "https://nteeac.edu.hk/news-detail.php?cid=226&fid=7"
+        }
+      ],
+      "organizer": "頤年智滙理財課程（新界東長者學苑聯網）",
+      "organizerType": "非牟利／教育機構",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": "滙豐講者（姓名未有提及）",
+      "summary": "費用主辦頁未有明確提及；以電話/WhatsApp報名，無報名連結。",
+      "tags": [
+        "非銷售型",
+        "實體",
+        "英語"
+      ],
+      "timeLabel": null,
+      "title": "樂齡理財防騙工作坊（英語／多語言場）",
+      "topics": [
+        "網上銀行",
+        "理財防騙",
+        "網絡安全"
+      ],
+      "venue": "仁濟醫院第二中學（屯門第三十一區楊青路）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799208900000,
+      "eventStart": 1799204400000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994394598,
+      "format": "實體",
+      "id": 22,
+      "isFree": true,
+      "language": "英文（多語言支援）",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994394598,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "新界東長者學苑聯網",
+          "url": "https://nteeac.edu.hk/news-detail.php?cid=226&fid=7"
+        }
+      ],
+      "organizer": "長者學苑（滙豐講者支援）",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://nteeac.edu.hk/news-detail.php?cid=226&fid=7",
+      "speakers": "滙豐銀行講者",
+      "summary": "教長者網上銀行、網絡安全及防騙。",
+      "tags": [
+        "免費",
+        "長者"
+      ],
+      "timeLabel": "1月6日上午11:00–下午12:15",
+      "title": "頤年智滙理財課程延伸講座—樂齡理財防騙工作坊（英文場）",
+      "topics": [
+        "退休",
+        "理財防騙",
+        "網上銀行"
+      ],
+      "venue": "仁濟醫院第二中學（屯門楊青路）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1799209800000,
+      "feeLabel": "非會員HK$440",
+      "firstSeenAt": 1797995314298,
+      "format": "實體",
+      "id": 49,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797995314298,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "新亞校友會",
+          "url": "https://www.facebook.com/CUHKNACAA/posts/pfbid08Cdog2NY6b8xKVbRSZSPPbV3XG5xzUroWn1nmUrigeKktvA8doE8ZTsj7XftfEAMl"
+        }
+      ],
+      "organizer": "中大新亞書院校友會",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": null,
+      "summary": "市場展望午餐會。",
+      "tags": [],
+      "timeLabel": null,
+      "title": "2027年投資展望午餐會",
+      "topics": [
+        "市場展望"
+      ],
+      "venue": "嶺南會所中環"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799217000000,
+      "eventStart": 1799212500000,
+      "feeLabel": null,
+      "firstSeenAt": 1797994211790,
+      "format": "實體",
+      "id": 4,
+      "isFree": null,
+      "language": "中文",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994211790,
+      "links": [
+        {
+          "platform": "主辦單位網站",
+          "postType": "帖文",
+          "sourceName": "nteeac.edu.hk",
+          "url": "https://nteeac.edu.hk/news-detail.php?cid=226&fid=7"
+        }
+      ],
+      "organizer": "頤年智滙理財課程（新界東長者學苑聯網）",
+      "organizerType": "非牟利／教育機構",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": "滙豐講者（姓名未有提及）",
+      "summary": "費用主辦頁未有明確提及；以電話/WhatsApp報名，無報名連結。",
+      "tags": [
+        "非銷售型",
+        "實體",
+        "中文"
+      ],
+      "timeLabel": null,
+      "title": "樂齡理財防騙工作坊（中文場）",
+      "topics": [
+        "網上銀行",
+        "理財防騙",
+        "網絡安全"
+      ],
+      "venue": "仁濟醫院第二中學（屯門第三十一區楊青路）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799217000000,
+      "eventStart": 1799212500000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994394598,
+      "format": "實體",
+      "id": 23,
+      "isFree": true,
+      "language": "中文",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994394598,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "新界東長者學苑聯網",
+          "url": "https://nteeac.edu.hk/news-detail.php?cid=226&fid=7"
+        }
+      ],
+      "organizer": "長者學苑（滙豐講者支援）",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://nteeac.edu.hk/news-detail.php?cid=226&fid=7",
+      "speakers": "滙豐銀行講者",
+      "summary": "教長者安全使用網上銀行及防騙，電話報名。",
+      "tags": [
+        "免費",
+        "長者"
+      ],
+      "timeLabel": "1月6日下午1:15–2:30",
+      "title": "頤年智滙理財課程延伸講座—樂齡理財防騙工作坊（中文場）",
+      "topics": [
+        "退休",
+        "理財防騙",
+        "網上銀行"
+      ],
+      "venue": "仁濟醫院第二中學（屯門楊青路）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1799287200000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797995320235,
+      "format": "網上",
+      "id": 54,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797995320235,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Event Match",
+          "url": "https://www.eventmatch.co/en/events/licensed-to-operate-hong-kongs-new-va-services-regime-and-what-it-means-on-chain-20270107"
+        }
+      ],
+      "organizer": "W3H",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": null,
+      "summary": "虛擬資產牌照解讀。",
+      "tags": [],
+      "timeLabel": null,
+      "title": "Licensed to Operate VA Services Regime",
+      "topics": [
+        "加密貨幣"
+      ],
+      "venue": "網上"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799317800000,
+      "eventStart": 1799310600000,
+      "feeLabel": null,
+      "firstSeenAt": 1797994398000,
+      "format": "實體",
+      "id": 24,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994398000,
+      "links": [
+        {
+          "platform": "YouTube",
+          "postType": "帖文",
+          "sourceName": "Fonia Wong / Invest4Good",
+          "url": "https://www.youtube.com/watch?v=eIn-Ds2dUdw"
+        }
+      ],
+      "organizer": "Frankie 尹彥聰 x KP @FOMO研究院",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://forms.gle/eB6GJr1qTCLSjgmx6",
+      "speakers": "Frankie Wan 尹彥聰、KP @FOMO研究院",
+      "summary": "2027市場展望及選股；PI優先，公眾報名表公開，費用未公布。",
+      "tags": [
+        "會員優先",
+        "PI優先"
+      ],
+      "timeLabel": "1月7日下午4:30–6:30",
+      "title": "Frankie 尹彥聰 x KP @FOMO研究院：2027 市場展望及選股講座",
+      "topics": [
+        "市場展望",
+        "股票",
+        "選股"
+      ],
+      "venue": "銅鑼灣（12月30日確認座位）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799330400000,
+      "eventStart": 1799319600000,
+      "feeLabel": "HK$0",
+      "firstSeenAt": 1797994211790,
+      "format": "實體",
+      "id": 5,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994211790,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "帖文",
+          "sourceName": "Eventbrite",
+          "url": "https://www.eventbrite.hk/e/-algorithmic-trading-development-workshop-cantonese-speaker-tickets-2005373741845?aff=ebdssbdestsearch"
+        }
+      ],
+      "organizer": "未有提及",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.eventbrite.hk/e/-algorithmic-trading-development-workshop-cantonese-speaker-tickets-2005373741845?aff=ebdssbdestsearch",
+      "speakers": "K.S. Lee",
+      "summary": "主辦單位及刊登日期頁面未有提及，宣傳是否在回望期內未能核實。",
+      "tags": [
+        "課程銷售型",
+        "免費",
+        "實體",
+        "廣東話"
+      ],
+      "timeLabel": null,
+      "title": "Algorithmic Trading Development Workshop (Cantonese Speaker)",
+      "topics": [
+        "程式交易",
+        "大數據",
+        "量化交易"
+      ],
+      "venue": "香港生產力促進局，九龍塘達之路78號"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799393400000,
+      "eventStart": 1799389800000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994398000,
+      "format": "網上",
+      "id": 25,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994398000,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "ONC Lawyers",
+          "url": "https://www.facebook.com/ONCLawyersHK/posts/pfbid0CwHwLSaKCJAK3LakkMpwN12du8BP8sWkdNCqXp64T9EoWGyZfBCmfzVCjSuYoMTyl"
+        },
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "ONC Lawyers",
+          "url": "https://www.onc.hk/en_US/news-and-events/mr-henry-kwong-will-present-8-sessions-of-free-seminars-webinars-on-hong-kong-tax-compliance-and-2026-27-budget-and-consultation-updates"
+        }
+      ],
+      "organizer": "ONC Lawyers（柯伍陳律師事務所）",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": "https://us06web.zoom.us/webinar/register/WN_YotjIgdUS9-RCaHq7pT9_g",
+      "speakers": "鄺發炫（Henry Kwong）",
+      "summary": "免費稅務講座，講BEPS 2.0合規及補足稅平台。",
+      "tags": [
+        "免費",
+        "CPD 1小時"
+      ],
+      "timeLabel": "1月8日下午2:30–3:30",
+      "title": "應對 BEPS 2.0：香港稅務合規及新的補足稅平台（講座3）",
+      "topics": [
+        "稅務"
+      ],
+      "venue": "Zoom"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799400600000,
+      "eventStart": 1799395200000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994398000,
+      "format": "網上",
+      "id": 26,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994398000,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "ONC Lawyers",
+          "url": "https://www.onc.hk/en_US/news-and-events/mr-henry-kwong-will-present-8-sessions-of-free-seminars-webinars-on-hong-kong-tax-compliance-and-2026-27-budget-and-consultation-updates"
+        }
+      ],
+      "organizer": "ONC Lawyers（柯伍陳律師事務所）",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": "https://us06web.zoom.us/webinar/register/WN_FXZVy2moQeGyAnNJjNvJJA",
+      "speakers": "鄺發炫（Henry Kwong）",
+      "summary": "免費稅務講座，講基金及家族辦公室稅務優惠。",
+      "tags": [
+        "免費",
+        "CPD 1.5小時"
+      ],
+      "timeLabel": "1月8日下午4:00–5:30",
+      "title": "了解適用於基金、附帶權益及家族辦公室的最新稅務優惠制度（講座7）",
+      "topics": [
+        "稅務",
+        "基金",
+        "家族辦公室"
+      ],
+      "venue": "Zoom"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799481600000,
+      "eventStart": 1799470800000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994211790,
+      "format": "實體",
+      "id": 6,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994211790,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "方德智投",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0rzm6KKRrirhEDDsbgjVkkekaagkhftnpVJizjrJEDJrocHDhZEtNE4BcrY5n8YkYl&id=61591730888504"
+        },
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "@forthright_smartinvest",
+          "url": "https://www.instagram.com/p/Dg9A0ElJZr6/"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "張建泰",
+          "url": "https://www.facebook.com/kencheungfx/posts/pfbid02brVc5BWYhka3L4r9L15PvfJHPFuY4LYcB91KvFoK1QZAh2LQjaFDtzvrbDwwWW9Dl"
+        },
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "@ravi.wong",
+          "url": "https://www.instagram.com/p/DhO7SseydKS/"
+        },
+        {
+          "platform": "Threads",
+          "postType": "帖文",
+          "sourceName": "@forthright_smartinvest",
+          "url": "https://www.threads.com/@forthright_smartinvest/post/Dg881xHn4d3"
+        }
+      ],
+      "organizer": "方德證券／方德智投",
+      "organizerType": "證券行",
+      "regDeadline": null,
+      "registrationUrl": "https://forms.gle/Cb2yzD8QZ5bK6zWw5",
+      "speakers": "陳刀仔、李聲揚、張建泰、黃偉豪、K. Ho、李溢琳、趙善德、梁俊仁",
+      "summary": "12:00入場；參與機構包括惠理基金、南方東英、恒生投資。",
+      "tags": [
+        "產品推銷型",
+        "免費",
+        "實體"
+      ],
+      "timeLabel": null,
+      "title": "陳李張黃何：2027年宜守．宜攻策略",
+      "topics": [
+        "宏觀市場",
+        "港股",
+        "美股",
+        "ETF",
+        "家族辦公室",
+        "資產配置"
+      ],
+      "venue": "旺角帝京酒店6樓喜宴堂"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799481600000,
+      "eventStart": 1799470800000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994401567,
+      "format": "實體",
+      "id": 27,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994401567,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "Ken Cheung 張建泰",
+          "url": "https://www.facebook.com/kencheungfx/posts/pfbid02brVc5BWYhka3L4r9L15PvfJHPFuY4LYcB91KvFoK1QZAh2LQjaFDtzvrbDwwWW9Dl"
+        }
+      ],
+      "organizer": "方德證券",
+      "organizerType": "證券行",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": "李聲揚、張建泰、梁俊仁（海報OCR）",
+      "summary": "方德證券免費講座，談2027攻守策略。",
+      "tags": [
+        "免費",
+        "產品推銷型"
+      ],
+      "timeLabel": "1月9日下午1:00–4:00",
+      "title": "陳李張黃何免費投資講座：2027宜守宜攻策略",
+      "topics": [
+        "市場展望",
+        "股票",
+        "ETF"
+      ],
+      "venue": "旺角帝京酒店6樓喜宴堂"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799481600000,
+      "eventStart": 1799474400000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994211790,
+      "format": "實體",
+      "id": 7,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994211790,
+      "links": [
+        {
+          "platform": "主辦單位網站",
+          "postType": "帖文",
+          "sourceName": "01空間 space.hk01.com",
+          "url": "https://space.hk01.com/event/6b0d220f202c5ea07385bc6e/01%E6%99%BA%E5%8B%9D%E6%8A%95%E8%B3%87%E8%AC%9B%E5%BA%A7-%E9%96%8B%E5%B1%80%E7%AF%87%E8%BF%8E%E6%88%B0%E7%BE%8A%E5%B9%B4%E5%85%88%E6%8B%94%E9%A0%AD%E7%B1%8C%E6%9C%80%E6%96%B0%E6%B8%AF%E7%BE%8E%E8%82%A1-etf-ai%E8%82%A1%E5%8F%8A%E8%BC%AA%E8%AD%89%E6%94%BB%E9%98%B2?itm_source=mini_banner_web&itm_medium=referral&itm_campaign=_mini_banner_web1&itm_content=member"
+        },
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "@hk01_hk",
+          "url": "https://www.instagram.com/p/DhFDzVTgfF2/"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "Money Flow 財策薈",
+          "url": "https://www.facebook.com/MoneyFlowHK/posts/pfbid02ViFVN5ZiMvcgT4sCeMx8B4g47aLUrs8o1KPPq5WFnGrh4iN9aUpDmRLYR7QsddXXl"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "溫傑",
+          "url": "https://www.facebook.com/WenKKenny/posts/pfbid0N6w6vKacFVuZSxb1iw79edDKETNb5AXn9URMCfa7iGrGxq4z7zfo7p9Ad1XWUzEvl"
+        }
+      ],
+      "organizer": "香港01（MoneyFlow財策薈）",
+      "organizerType": "媒體",
+      "regDeadline": null,
+      "registrationUrl": "https://space.hk01.com/event/6b0d220f202c5ea07385bc6e/01%E6%99%BA%E5%8B%9D%E6%8A%95%E8%B3%87%E8%AC%9B%E5%BA%A7-%E9%96%8B%E5%B1%80%E7%AF%87%E8%BF%8E%E6%88%B0%E7%BE%8A%E5%B9%B4%E5%85%88%E6%8B%94%E9%A0%AD%E7%B1%8C%E6%9C%80%E6%96%B0%E6%B8%AF%E7%BE%8E%E8%82%A1-etf-ai%E8%82%A1%E5%8F%8A%E8%BC%AA%E8%AD%89%E6%94%BB%E9%98%B2?itm_source=mini_banner_web&itm_medium=referral&itm_campaign=_mini_banner_web1&itm_content=member",
+      "speakers": "溫傑、伍禮賢、譚智樂、麥穎儀",
+      "summary": "01空間頁標示免費講座；贊助機構為金融機構。",
+      "tags": [
+        "產品推銷型",
+        "免費",
+        "實體"
+      ],
+      "timeLabel": null,
+      "title": "01智勝投資講座 - 開局篇：迎戰羊年 先拔頭籌｜最新港美股、ETF、AI股及輪證攻防",
+      "topics": [
+        "港股",
+        "美股",
+        "ETF",
+        "AI股",
+        "輪證",
+        "衍生工具"
+      ],
+      "venue": "九龍尖沙咀彌敦道118-130號 The Mira Hong Kong 美麗華酒店3樓會議廳1-3"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799481600000,
+      "eventStart": 1799474400000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994401567,
+      "format": "實體",
+      "id": 28,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994401567,
+      "links": [
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "香港01",
+          "url": "https://www.instagram.com/p/DhFDzVTgfF2/"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "Money Flow 財策薈",
+          "url": "https://www.facebook.com/MoneyFlowHK/posts/pfbid02ViFVN5ZiMvcgT4sCeMx8B4g47aLUrs8o1KPPq5WFnGrh4iN9aUpDmRLYR7QsddXXl"
+        }
+      ],
+      "organizer": "香港01／MoneyFlow 財策薈",
+      "organizerType": "媒體",
+      "regDeadline": null,
+      "registrationUrl": "https://bit.ly/4u1PXgn",
+      "speakers": "伍禮賢、溫傑、麥穎儀、譚智樂（海報OCR）",
+      "summary": "拆解2027年初港美股、AI股、ETF及輪證部署。",
+      "tags": [
+        "免費"
+      ],
+      "timeLabel": "1月9日下午2:00–4:00",
+      "title": "01智勝投資講座 - 開局篇：迎戰羊年 先拔頭籌",
+      "topics": [
+        "市場展望",
+        "港股",
+        "美股",
+        "ETF",
+        "輪證",
+        "資產配置"
+      ],
+      "venue": "尖沙咀美麗華酒店"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1799665200000,
+      "feeLabel": "HK$1300",
+      "firstSeenAt": 1797995314298,
+      "format": "網上",
+      "id": 52,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797995314298,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "謝榮輝主場",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0mpymxEKcBs8aC7UbmzJNcPfEmir1ihrKx2Ls53rrgkCnN6mvmUZhKDpK51S6oSW7l&id=100063755948912"
+        }
+      ],
+      "organizer": "謝榮輝主場",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": null,
+      "summary": "黃柏中謝榮輝展望。",
+      "tags": [],
+      "timeLabel": null,
+      "title": "2027上半年市場展望講座",
+      "topics": [
+        "市場展望"
+      ],
+      "venue": "Zoom"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799676000000,
+      "eventStart": 1799667000000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994211790,
+      "format": "實體",
+      "id": 8,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994211790,
+      "links": [
+        {
+          "platform": "主辦單位網站",
+          "postType": "帖文",
+          "sourceName": "皓丰投資教育",
+          "url": "https://pages.haofeng.com.hk/us-seminar-20270111-outlook"
+        },
+        {
+          "platform": "主辦單位網站",
+          "postType": "帖文",
+          "sourceName": "皓丰投資教育",
+          "url": "https://pages.haofeng.com.hk/us-seminar-20270111"
+        }
+      ],
+      "organizer": "皓丰投資教育",
+      "organizerType": "投資教育機構",
+      "regDeadline": null,
+      "registrationUrl": "https://pages.haofeng.com.hk/us-seminar-20270111-outlook",
+      "speakers": "朱晉民（朱 Sir）",
+      "summary": "頁面明言講座會介紹皓丰課程；刊登日期未有提及。",
+      "tags": [
+        "課程銷售型",
+        "免費",
+        "實體"
+      ],
+      "timeLabel": null,
+      "title": "2027年投資前瞻／美股投資講座",
+      "topics": [
+        "美股",
+        "AI股",
+        "資產配置",
+        "債券",
+        "商品",
+        "能源",
+        "期權"
+      ],
+      "venue": "觀塘開源道45號有利中心4樓"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799728200000,
+      "eventStart": 1799726400000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994211790,
+      "format": "網上",
+      "id": 9,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994211790,
+      "links": [
+        {
+          "platform": "主辦單位網站",
+          "postType": "帖文",
+          "sourceName": "HKU SPACE",
+          "url": "https://ss.hkuspace.hku.hk/sc/event/20270112/online-executive-certificate-diploma-information-seminar-big-data-and-fintech-series-12-jan-2027"
+        }
+      ],
+      "organizer": "香港大學專業進修學院 HKU SPACE",
+      "organizerType": "教育機構",
+      "regDeadline": null,
+      "registrationUrl": "https://ss.hkuspace.hku.hk/sc/event/20270112/online-executive-certificate-diploma-information-seminar-big-data-and-fintech-series-12-jan-2027",
+      "speakers": null,
+      "summary": "課程資訊講座，相關學科為投資管理；講者及刊登日期未有提及。",
+      "tags": [
+        "課程銷售型",
+        "免費",
+        "網上"
+      ],
+      "timeLabel": null,
+      "title": "網上行政人員文憑及證書課程講座 - 大數據及金融科技系列",
+      "topics": [
+        "金融科技",
+        "投資管理",
+        "大數據",
+        "區塊鏈",
+        "量化交易"
+      ],
+      "venue": "網上"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1799920800000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797995320235,
+      "format": "實體",
+      "id": 55,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797995320235,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Event Match",
+          "url": "https://www.eventmatch.co/pt/events/no-unicorns-required-entrepreneurship-investing-in-profitable-smes-hk-edition-20270114"
+        }
+      ],
+      "organizer": "Minds Capital",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": null,
+      "summary": "中小企私募投資。",
+      "tags": [],
+      "timeLabel": null,
+      "title": "No Unicorns Required SME Investing",
+      "topics": [
+        "私募市場"
+      ],
+      "venue": "Compass Offices Central"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799926200000,
+      "eventStart": 1799922600000,
+      "feeLabel": "會員HK$180／非會員HK$240",
+      "firstSeenAt": 1797994401567,
+      "format": "混合",
+      "id": 29,
+      "isFree": false,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994401567,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "活動頁",
+          "sourceName": "TIHK",
+          "url": "https://www.tihk.org.hk/event/20261126-hong-kong-as-a-regional-treasury-hub-trends-corporate-treasury-center-tax-incentives-and-practical-considerations/?lang=zh-hans"
+        }
+      ],
+      "organizer": "香港稅務學會 TIHK",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": "https://www.tihk.org.hk/event/20261126-hong-kong-as-a-regional-treasury-hub-trends-corporate-treasury-center-tax-incentives-and-practical-considerations/?lang=zh-hans",
+      "speakers": "Ada Ma、Bowie Lai（EY Hong Kong）",
+      "summary": "講香港區域財資中心及企業財資稅務優惠。",
+      "tags": [
+        "會員優先",
+        "CPD"
+      ],
+      "timeLabel": "1月14日下午6:30–7:30",
+      "title": "Hong Kong as a Regional Treasury Hub: Tax Incentives and Practical Considerations",
+      "topics": [
+        "稅務",
+        "市場展望"
+      ],
+      "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799935200000,
+      "eventStart": 1799926200000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994211790,
+      "format": "實體",
+      "id": 10,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994211790,
+      "links": [
+        {
+          "platform": "主辦單位網站",
+          "postType": "帖文",
+          "sourceName": "皓丰投資教育",
+          "url": "https://pages.haofeng.com.hk/options-20270114-stock-vs-call"
+        },
+        {
+          "platform": "主辦單位網站",
+          "postType": "帖文",
+          "sourceName": "皓丰投資教育",
+          "url": "https://pages.haofeng.com.hk/options-20270114-call"
+        }
+      ],
+      "organizer": "皓丰投資教育",
+      "organizerType": "投資教育機構",
+      "regDeadline": null,
+      "registrationUrl": "https://pages.haofeng.com.hk/options-20270114-stock-vs-call",
+      "speakers": "朱晉民（朱 Sir）",
+      "summary": "比較買正股與買Call的資金安排及風險；刊登日期未有提及。",
+      "tags": [
+        "課程銷售型",
+        "免費",
+        "實體"
+      ],
+      "timeLabel": null,
+      "title": "免費美股期權講座：正股定Call？",
+      "topics": [
+        "美股期權",
+        "Call",
+        "行使價",
+        "到期日",
+        "引伸波幅"
+      ],
+      "venue": "觀塘開源道45號有利中心4樓"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800000000000,
+      "eventStart": 1799994600000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994405613,
+      "format": "網上",
+      "id": 30,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994405613,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "ONC Lawyers",
+          "url": "https://www.onc.hk/en_US/news-and-events/mr-henry-kwong-will-present-8-sessions-of-free-seminars-webinars-on-hong-kong-tax-compliance-and-2026-27-budget-and-consultation-updates"
+        }
+      ],
+      "organizer": "ONC Lawyers（柯伍陳律師事務所）",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": "https://us06web.zoom.us/webinar/register/WN_AtKhwWowRqWjBIiPJOXW2Q",
+      "speakers": "鄺發炫（Henry Kwong）",
+      "summary": "免費稅務講座，講基金及家族辦公室稅務優惠。",
+      "tags": [
+        "免費",
+        "CPD 1.5小時"
+      ],
+      "timeLabel": "1月15日下午2:30–4:00",
+      "title": "了解適用於基金、附帶權益及家族辦公室的最新稅務優惠制度（講座8）",
+      "topics": [
+        "稅務",
+        "基金",
+        "家族辦公室"
+      ],
+      "venue": "Zoom"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800005400000,
+      "eventStart": 1800001800000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994405613,
+      "format": "網上",
+      "id": 31,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994405613,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "ONC Lawyers",
+          "url": "https://www.onc.hk/en_US/news-and-events/mr-henry-kwong-will-present-8-sessions-of-free-seminars-webinars-on-hong-kong-tax-compliance-and-2026-27-budget-and-consultation-updates"
+        }
+      ],
+      "organizer": "ONC Lawyers（柯伍陳律師事務所）",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": "https://us06web.zoom.us/webinar/register/WN_8UNcffJXRKGdx28QiklcVg",
+      "speakers": "鄺發炫（Henry Kwong）",
+      "summary": "免費稅務講座，講BEPS 2.0合規及補足稅平台。",
+      "tags": [
+        "免費",
+        "CPD 1小時"
+      ],
+      "timeLabel": "1月15日下午4:30–5:30",
+      "title": "應對 BEPS 2.0：香港稅務合規及新的補足稅平台（講座4）",
+      "topics": [
+        "稅務"
+      ],
+      "venue": "Zoom"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800079200000,
+      "eventStart": 1800072000000,
+      "feeLabel": "HK$0",
+      "firstSeenAt": 1797994211790,
+      "format": "實體",
+      "id": 11,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994211790,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "帖文",
+          "sourceName": "Eventbrite",
+          "url": "https://www.eventbrite.hk/e/2027-igm-what-where-to-invest-2027-1h-seminar-tickets-2004800730954?aff=oddtdtcreator"
+        }
+      ],
+      "organizer": "iFAST Global Markets HK 奕豐環球市場（香港）有限公司",
+      "organizerType": "金融機構",
+      "regDeadline": null,
+      "registrationUrl": "https://www.eventbrite.hk/e/2027-igm-what-where-to-invest-2027-1h-seminar-tickets-2004800730954?aff=oddtdtcreator",
+      "speakers": "黃梓泓、梁貫洋、林健榮",
+      "summary": "11:30開始登記入場；刊登日期未有提及。",
+      "tags": [
+        "產品推銷型",
+        "免費",
+        "實體",
+        "廣東話"
+      ],
+      "timeLabel": null,
+      "title": "免費投資講座｜2027投資市場前瞻：多元靈活資產配置攻略 - iGM What & Where to Invest 2027 1H Seminar",
+      "topics": [
+        "宏觀市場",
+        "股票",
+        "債券",
+        "ETF",
+        "互惠基金",
+        "資產配置"
+      ],
+      "venue": "Suite 702, Tower 5, The Gateway, 15 Canton Road, Tsim Sha Tsui, Hong Kong"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800079200000,
+      "eventStart": 1800072000000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994405613,
+      "format": "實體",
+      "id": 32,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994405613,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Eventbrite／iFAST",
+          "url": "https://www.eventbrite.hk/e/2027-igm-what-where-to-invest-2027-1h-seminar-tickets-2004800730954?aff=ebdssbdestsearch"
+        }
+      ],
+      "organizer": "iFAST Global Markets HK",
+      "organizerType": "證券行",
+      "regDeadline": null,
+      "registrationUrl": "https://www.eventbrite.hk/e/2027-igm-what-where-to-invest-2027-1h-seminar-tickets-2004800730954?aff=ebdssbdestsearch",
+      "speakers": "黃梓泓（PIMCO）、梁貫洋、林健榮（Global X）",
+      "summary": "2027宏觀趨勢及債券、ETF、基金多元配置。",
+      "tags": [
+        "免費",
+        "產品推銷型"
+      ],
+      "timeLabel": "1月16日中午12:00–下午2:00",
+      "title": "免費投資講座｜2027投資市場前瞻：多元靈活資產配置攻略",
+      "topics": [
+        "市場展望",
+        "債券",
+        "ETF",
+        "基金",
+        "資產配置"
+      ],
+      "venue": "Suite 702, Tower 5, The Gateway, 15 Canton Road"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1800075600000,
+      "feeLabel": "全免",
+      "firstSeenAt": 1797995314298,
+      "format": "實體",
+      "id": 48,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797995314298,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "耀才證券",
+          "url": "https://www.facebook.com/bsgroup1428/posts/pfbid021usb58JDkfr2kg5NbccH7zQ6GgdZy8orUJRYcKdY6SFx4YtySZZqdrP2zNgvE7rTl"
+        }
+      ],
+      "organizer": "耀才證券",
+      "organizerType": "證券行",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": null,
+      "summary": "大型投資講座。",
+      "tags": [],
+      "timeLabel": null,
+      "title": "送馬迎羊：羊年資產配置全攻略",
+      "topics": [
+        "資產配置",
+        "市場展望"
+      ],
+      "venue": "帝京酒店六樓"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800086400000,
+      "eventStart": 1800079200000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994211790,
+      "format": "實體",
+      "id": 12,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994211790,
+      "links": [
+        {
+          "platform": "Meta Ad Library",
+          "postType": "廣告",
+          "sourceName": "AAStocks",
+          "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=HK&media_type=all&search_type=page&view_all_page_id=158290873663"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "AAStocks.com.Limited",
+          "url": "https://www.facebook.com/AAStocks.com.Limited/posts/pfbid029P151r8o2Ppq2PWfhFT8HbxmeNDSTC9rtDbN8g41pwcRQghkf5zUAxJu3VqP1XyTl"
+        }
+      ],
+      "organizer": "AAStocks 阿思達克財經網／aacat",
+      "organizerType": "媒體／財經資訊平台",
+      "regDeadline": null,
+      "registrationUrl": "https://forms.gle/9jPKUhW1hDLn9C4n9",
+      "speakers": "TC Sir",
+      "summary": "aacat會員優先，公眾亦可經連結報名；推廣智能指標系統。",
+      "tags": [
+        "產品推銷型",
+        "會員優先",
+        "免費",
+        "實體"
+      ],
+      "timeLabel": null,
+      "title": "TC Sir 第一季實戰部署：港美股資金流向 + 3個入市訊號",
+      "topics": [
+        "港股",
+        "美股",
+        "加密貨幣",
+        "黃金",
+        "資金流向",
+        "智能指標"
+      ],
+      "venue": "觀塘巧明街100號安盛金融大樓43樓"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800086400000,
+      "eventStart": 1800079200000,
+      "feeLabel": "免費；aacat會員優先留座",
+      "firstSeenAt": 1797994408853,
+      "format": "實體",
+      "id": 33,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994408853,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "AAStocks",
+          "url": "https://facebook.com/100064584316576/posts/pfbid05MQMY2wEMR6yzz2cRFUbN1YwYKyZoUenhra2kGx8Lv6jD2zjHrHP9nYiDVEBg2nol/"
+        },
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "aacat 貓達人金融",
+          "url": "https://www.instagram.com/p/DhRjpWQARmP/"
+        }
+      ],
+      "organizer": "AAStocks／aacat 貓達人金融",
+      "organizerType": "媒體",
+      "regDeadline": null,
+      "registrationUrl": "https://forms.gle/9jPKUhW1hDLn9C4n9",
+      "speakers": "TC Sir",
+      "summary": "智能指標拆解港美股、加密貨幣及黃金資金流向。",
+      "tags": [
+        "免費",
+        "會員優先",
+        "系統推廣"
+      ],
+      "timeLabel": "1月16日下午2:00–4:00",
+      "title": "TC Sir 第一季實戰部署：港美股資金流向 + 3個入市訊號",
+      "topics": [
+        "市場展望",
+        "港股",
+        "美股",
+        "加密貨幣",
+        "黃金"
+      ],
+      "venue": "觀塘巧明街100號安盛金融大樓43樓"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1800334800000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797995320235,
+      "format": "網上",
+      "id": 59,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797995320235,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "HKU SPACE",
+          "url": "https://hkuspace.hku.hk/event/20270119/postgraduate-diploma-in-family-office-and-succession-management-online-information-seminar-19-jan-2027"
+        }
+      ],
+      "organizer": "HKU SPACE",
+      "organizerType": "課程機構",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": null,
+      "summary": "家族辦公室文憑簡介會。",
+      "tags": [],
+      "timeLabel": null,
+      "title": "Family Office Succession Online Seminar",
+      "topics": [
+        "家族辦公室"
+      ],
+      "venue": "Zoom"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800442800000,
+      "eventStart": 1800435600000,
+      "feeLabel": "會員HK$180／非會員HK$380",
+      "firstSeenAt": 1797994408853,
+      "format": "實體",
+      "id": 34,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994408853,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "活動頁",
+          "sourceName": "ULI Hong Kong",
+          "url": "https://hongkong.uli.org/events/detail/2710BC93-28CD-403E-B027-7B7E3C6ADC11/"
+        }
+      ],
+      "organizer": "ULI Hong Kong",
+      "organizerType": "專業團體",
+      "regDeadline": 1800201600000,
+      "registrationUrl": "https://hongkong.uli.org/events/detail/2710BC93-28CD-403E-B027-7B7E3C6ADC11/",
+      "speakers": "Winsze Chung、Mark Cooper、Doreen Yu、Don Taylor",
+      "summary": "亞太房地產2027展望報告香港發布會。",
+      "tags": [
+        "會員優先",
+        "報告發布"
+      ],
+      "timeLabel": "1月20日下午5:00–7:00",
+      "title": "ULI Hong Kong: Emerging Trends in Real Estate Asia Pacific 2027 - Hong Kong Launch",
+      "topics": [
+        "物業",
+        "市場展望"
+      ],
+      "venue": "Blueprint, Two Taikoo Place, 979 King's Road, Quarry Bay"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800444600000,
+      "eventStart": 1800441000000,
+      "feeLabel": "會員HK$170／非會員HK$370",
+      "firstSeenAt": 1797994408853,
+      "format": "網上",
+      "id": 35,
+      "isFree": false,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994408853,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "活動頁",
+          "sourceName": "HKICPA",
+          "url": "https://mas.hkicpa.org.hk/mycpa/public/event/view/40289545a2343f4701a2358dfc211d23"
+        }
+      ],
+      "organizer": "HKICPA",
+      "organizerType": "專業團體",
+      "regDeadline": 1800288000000,
+      "registrationUrl": "https://mas.hkicpa.org.hk/mycpa/public/event/view/40289545a2343f4701a2358dfc211d23",
+      "speakers": null,
+      "summary": "探討財富傳承及會計師新角色。",
+      "tags": [
+        "會員優先",
+        "CPD"
+      ],
+      "timeLabel": "1月20日下午6:30–7:30",
+      "title": "Live webinar: From Wealth Creation to Wealth Succession: The CPA's New Role",
+      "topics": [
+        "財富傳承",
+        "家族辦公室"
+      ],
+      "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800696600000,
+      "eventStart": 1800685800000,
+      "feeLabel": null,
+      "firstSeenAt": 1797994412486,
+      "format": "實體",
+      "id": 36,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994412486,
+      "links": [
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "Poker Alliance",
+          "url": "https://www.instagram.com/p/DhJ_ubNPtAd/"
+        }
+      ],
+      "organizer": "Poker Alliance",
+      "organizerType": "保險公司",
+      "regDeadline": null,
+      "registrationUrl": "https://wa.me/85246202388",
+      "speakers": null,
+      "summary": "以年金及逆按揭活化資產製造穩定收入；費用未公布。",
+      "tags": [
+        "產品推銷型"
+      ],
+      "timeLabel": "1月23日下午2:30–5:30",
+      "title": "退休三寶：活化資產自製終身穩定長糧",
+      "topics": [
+        "退休",
+        "香港年金",
+        "物業逆按揭",
+        "保單逆按揭"
+      ],
+      "venue": "九龍匯民道1號環球匯1座"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1800763200000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994211790,
+      "format": "實體",
+      "id": 13,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994211790,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "uSMART 盈立證券",
+          "url": "https://www.facebook.com/uSMARThongkong/posts/pfbid0bNeKkYkgCkPmvLRwVtkeZz8bsFP9zu32a8zuQLypmSxJycMZ3LpUABqpm1Z3yWrcl"
+        },
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "@usmart.securities",
+          "url": "https://www.instagram.com/p/Dg6VyQovtgI/"
+        },
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "@bubbledragon_investment",
+          "url": "https://www.instagram.com/p/Dg9auqWhfIb/"
+        },
+        {
+          "platform": "Threads",
+          "postType": "帖文",
+          "sourceName": "@usmart.securities",
+          "url": "https://www.threads.com/@usmart.securities/post/DhCxycxFmWg"
+        }
+      ],
+      "organizer": "uSMART 盈立證券",
+      "organizerType": "證券行",
+      "regDeadline": null,
+      "registrationUrl": "https://hk.usmartglobal.com/zh-hk/events-and-exhibition/detail/97",
+      "speakers": "黃德几、泡泡龍、盧楚仁、李聲揚、李星宇、楊璽雅、李溢琳、梁俊仁",
+      "summary": "合辦／伙伴包括CME Group、ChinaAMC (HK)、南方東英、恒生投資；結束時間未有提及。",
+      "tags": [
+        "產品推銷型",
+        "免費",
+        "實體"
+      ],
+      "timeLabel": null,
+      "title": "2027上半年投資展望",
+      "topics": [
+        "港股",
+        "美股",
+        "匯率",
+        "ETF",
+        "資產配置",
+        "宏觀市場"
+      ],
+      "venue": "香港朗廷酒店二樓大宴會廳，九龍尖沙咀北京道8號"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1800763200000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994412486,
+      "format": "實體",
+      "id": 37,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994412486,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "uSMART",
+          "url": "https://www.facebook.com/uSMARThongkong/posts/pfbid0bNeKkYkgCkPmvLRwVtkeZz8bsFP9zu32a8zuQLypmSxJycMZ3LpUABqpm1Z3yWrcl"
+        },
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "uSMART",
+          "url": "https://www.instagram.com/p/Dg6VyQovtgI/"
+        }
+      ],
+      "organizer": "uSMART 盈立證券",
+      "organizerType": "證券行",
+      "regDeadline": null,
+      "registrationUrl": "https://hk.usmartglobal.com/zh-hk/events-and-exhibition/detail/97",
+      "speakers": "李聲揚、盧楚仁、李溢琳、梁俊仁等（海報OCR）",
+      "summary": "2027上半年投資展望免費講座。",
+      "tags": [
+        "免費",
+        "產品推銷型"
+      ],
+      "timeLabel": "1月24日中午12:00",
+      "title": "uSMART 免費講座丨2027 上半年投資展望",
+      "topics": [
+        "市場展望",
+        "港股",
+        "美股",
+        "資產配置"
+      ],
+      "venue": "香港朗廷酒店二樓大宴會廳，尖沙咀北京道8號"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1800806400000,
+      "feeLabel": null,
+      "firstSeenAt": 1797994412486,
+      "format": "實體",
+      "id": 38,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994412486,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "灼見名家",
+          "url": "https://www.master-insight.com/article/50865"
+        }
+      ],
+      "organizer": "灼見名家",
+      "organizerType": "媒體",
+      "regDeadline": null,
+      "registrationUrl": "https://www.master-insight.com/article/50865",
+      "speakers": "陳茂波（主禮致辭）",
+      "summary": "剖析2027宏觀與香港投資機遇；時間地點費用未以文字公布。",
+      "tags": [
+        "峰會",
+        "報名詳情待公布"
+      ],
+      "timeLabel": "時間待公布",
+      "title": "灼見名家2027年投資峰會──在不確定年代如何保住財富",
+      "topics": [
+        "金融市場",
+        "AI產業",
+        "物業",
+        "市場展望"
+      ],
+      "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1800806400000,
+      "feeLabel": null,
+      "firstSeenAt": 1797994415359,
+      "format": "實體",
+      "id": 39,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994415359,
+      "links": [
+        {
+          "platform": "YouTube",
+          "postType": "帖文",
+          "sourceName": "Fonia Wong / Invest4Good",
+          "url": "https://www.youtube.com/watch?v=BXf7pLQiDiY"
+        }
+      ],
+      "organizer": "黃國英 Alex Wong",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://forms.gle/oUXCNJr1WoZEfmmL9",
+      "speakers": "黃國英 Alex Wong",
+      "summary": "介紹環球股票基金、第一季策略和心水股票；費用未公布。",
+      "tags": [
+        "產品推銷型"
+      ],
+      "timeLabel": "時間待公布",
+      "title": "Alex 黃國英：2027Q1投資策略和選股講座",
+      "topics": [
+        "市場展望",
+        "股票",
+        "基金",
+        "選股"
+      ],
+      "venue": "銅鑼灣（1月20日前確認座位）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1801065540000,
+      "eventStart": 1800892800000,
+      "feeLabel": "Full Pass USD 1,400 / HKD 11,000；Standard Pass USD 1,030 / HKD 8,030；Networking Pass USD 200 / HKD 1,600",
+      "firstSeenAt": 1797994211790,
+      "format": "混合",
+      "id": 14,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994211790,
+      "links": [
+        {
+          "platform": "主辦單位網站",
+          "postType": "帖文",
+          "sourceName": "Asian Financial Forum",
+          "url": "https://www.asianfinancialforum.com/conference/aff/en/participant-registration"
+        },
+        {
+          "platform": "主辦單位網站",
+          "postType": "帖文",
+          "sourceName": "HKVCA（AFF Deal-making）",
+          "url": "https://www.hkvca.com.hk/event/aff-deal-making-2027/"
+        },
+        {
+          "platform": "LinkedIn",
+          "postType": "帖文",
+          "sourceName": "Hong Kong Trade Development Council",
+          "url": "https://www.linkedin.com/posts/hong-kong-trade-development-council_aff-economic-finance-activity-7539528621674336256-B8Up"
+        }
+      ],
+      "organizer": "香港特別行政區政府及香港貿易發展局",
+      "organizerType": "政府／貿發機構",
+      "regDeadline": 1798127940000,
+      "registrationUrl": "https://www.asianfinancialforum.com/conference/aff/en/participant-registration",
+      "speakers": null,
+      "summary": "實體論壇2027-01-26至27日，Deal-making網上延伸至1月28-29日；每日具體時間未核實，起訖時間只標日期。官方頁指報名須主辦單位最終確認；Deal-making登記截止2026-12-31。",
+      "tags": [
+        "非銷售型",
+        "收費",
+        "混合"
+      ],
+      "timeLabel": "2027年1月26至27日；每日具體時間未有提及",
+      "title": "第20屆亞洲金融論壇 Asian Financial Forum 2027",
+      "topics": [
+        "金融",
+        "投資",
+        "創新",
+        "環球投資項目對接",
+        "私募基金",
+        "家族辦公室"
+      ],
+      "venue": "香港會議展覽中心，灣仔"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800979200000,
+      "eventStart": 1800892800000,
+      "feeLabel": null,
+      "firstSeenAt": 1797994415359,
+      "format": "實體",
+      "id": 40,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994415359,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "Asian Financial Forum",
+          "url": "https://www.asianfinancialforum.com/"
+        }
+      ],
+      "organizer": "香港特區政府及香港貿易發展局",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.asianfinancialforum.com/",
+      "speakers": null,
+      "summary": "第20屆亞洲金融論壇；費用以官網為準。",
+      "tags": [
+        "業界論壇",
+        "代表報名"
+      ],
+      "timeLabel": "1月26–27日，時間待公布",
+      "title": "20th Asian Financial Forum (AFF 2027) 亞洲金融論壇",
+      "topics": [
+        "市場展望",
+        "基金",
+        "家族辦公室"
+      ],
+      "venue": "香港會議展覽中心，灣仔博覽道1號"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1801125000000,
+      "eventStart": 1801097100000,
+      "feeLabel": "非會員HK$8,700；會員價見原文",
+      "firstSeenAt": 1797994415359,
+      "format": "實體",
+      "id": 41,
+      "isFree": false,
+      "language": "英語",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994415359,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "HKVCA",
+          "url": "https://www.hkvca.com.hk/newsletters/?id=37801"
+        }
+      ],
+      "organizer": "HKVCA",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": "https://www.hkvca.com.hk/event/asia-private-equity-forum-2027/#RegisterNow",
+      "speakers": null,
+      "summary": "亞洲私募股權論壇，非會員可報名。",
+      "tags": [
+        "會員優先",
+        "業界論壇"
+      ],
+      "timeLabel": "1月28日上午8:45–下午4:30",
+      "title": "Asia Private Equity Forum 2027",
+      "topics": [
+        "私募股權",
+        "基金",
+        "家族辦公室"
+      ],
+      "venue": "香港會議展覽中心新翼，灣仔博覽道1號"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1801670340000,
+      "eventStart": 1801411200000,
+      "feeLabel": "收費（票價以官方報名頁為準，未核實金額）",
+      "firstSeenAt": 1797994211790,
+      "format": "實體",
+      "id": 15,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994211790,
+      "links": [
+        {
+          "platform": "主辦單位網站",
+          "postType": "帖文",
+          "sourceName": "etnet轉載CoinDesk新聞稿",
+          "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=index&category=globenewswire&newsid=9886413&lang=en"
+        }
+      ],
+      "organizer": "CoinDesk",
+      "organizerType": "會議主辦機構",
+      "regDeadline": null,
+      "registrationUrl": "https://consensus-hongkong.coindesk.com/register/",
+      "speakers": "陳茂波、Magnus Grimeland、Tom Farley、Joseph Lubin、Amy Oldenburg、Lily Liu、Ella Zhang、Yat Siu",
+      "summary": "2026-11-29公布，門票公開發售；每日具體時間未核實，起訖時間只標日期。Institutional Summit部分或需另行申請。",
+      "tags": [
+        "非銷售型",
+        "收費",
+        "實體"
+      ],
+      "timeLabel": "2027年2月1至3日；每日具體時間未有提及",
+      "title": "Consensus Hong Kong 2027",
+      "topics": [
+        "加密貨幣",
+        "數碼資產",
+        "代幣化",
+        "人工智能",
+        "金融"
+      ],
+      "venue": "2月1日Institutional Summit：香港君悅酒店；2月2-3日主會場：香港會議展覽中心"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1801458000000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797995320235,
+      "format": "實體",
+      "id": 56,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797995320235,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Luma",
+          "url": "https://luma.com/o8uemj3d"
+        }
+      ],
+      "organizer": "TECHUB NEWS",
+      "organizerType": "媒體",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": null,
+      "summary": "Consensus衛星論壇。",
+      "tags": [],
+      "timeLabel": null,
+      "title": "THE FUTURE OF FINANCE AI RWA",
+      "topics": [
+        "加密貨幣",
+        "RWA"
+      ],
+      "venue": "香港"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1801530000000,
+      "feeLabel": "Pro Pass US$799起",
+      "firstSeenAt": 1797994418878,
+      "format": "實體",
+      "id": 42,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994418878,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "活動頁",
+          "sourceName": "CoinDesk Consensus",
+          "url": "https://consensus-hongkong.coindesk.com/register/"
+        }
+      ],
+      "organizer": "CoinDesk",
+      "organizerType": "媒體",
+      "regDeadline": null,
+      "registrationUrl": "https://consensus-hongkong.coindesk.com/register/",
+      "speakers": null,
+      "summary": "數碼資產會議；2月1日機構峰會須另行申請。",
+      "tags": [
+        "業界論壇",
+        "收費"
+      ],
+      "timeLabel": "2月2–3日主會場",
+      "title": "Consensus Hong Kong 2027",
+      "topics": [
+        "加密貨幣",
+        "代幣化",
+        "機構金融",
+        "AI"
+      ],
+      "venue": "香港會議展覽中心，灣仔博覽道1號"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": true,
+      "eventEnd": 1801832400000,
+      "eventStart": 1801825200000,
+      "feeLabel": null,
+      "firstSeenAt": 1797994418878,
+      "format": "實體",
+      "id": 43,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994418878,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Meetup",
+          "url": "https://www.meetup.com/hong-kong-property-agency-survival-team-%e5%9c%b0%e7%94%a2%e5%90%8c%e6%a5%ad%e6%b1%82%e6%95%91%e9%9a%8a/events/kjmnvnykcdbhb/"
+        }
+      ],
+      "organizer": "地產同業拯救隊（主持Kathy L.）",
+      "organizerType": "課程機構",
+      "regDeadline": null,
+      "registrationUrl": "https://www.meetup.com/hong-kong-property-agency-survival-team-%e5%9c%b0%e7%94%a2%e5%90%8c%e6%a5%ad%e6%b1%82%e6%95%91%e9%9a%8a/events/kjmnvnykcdbhb/",
+      "speakers": "Kathy L.",
+      "summary": "外匯課程簡介會，宣傳含盈利見證及財務自由聲稱；費用未公布。",
+      "tags": [
+        "課程銷售型"
+      ],
+      "timeLabel": "2月5日下午7:00–9:00",
+      "title": "《外匯煉金術。核心課程簡介會》",
+      "topics": [
+        "衍生工具",
+        "外匯"
+      ],
+      "venue": "油麻地砵蘭街61-63號長盛中心13樓B室"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1803376800000,
+      "eventStart": 1803360600000,
+      "feeLabel": null,
+      "firstSeenAt": 1797994418878,
+      "format": "實體",
+      "id": 44,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994418878,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "活動頁",
+          "sourceName": "Endowus",
+          "url": "https://endowus.com:443/en-hk/endowus-investment-summit-hong-kong"
+        }
+      ],
+      "organizer": "Endowus",
+      "organizerType": "基金公司",
+      "regDeadline": null,
+      "registrationUrl": "https://endowus.com:443/en-hk/endowus-investment-summit-hong-kong",
+      "speakers": "Kenneth Hui、Gregory Van、Samuel Rhee等",
+      "summary": "環球資產管理領袖談2027宏觀及市場；現為Save the date，費用未公布。",
+      "tags": [
+        "峰會",
+        "報名詳情待公布"
+      ],
+      "timeLabel": "2月23日下午1:30–6:00",
+      "title": "Endowus Investment Summit 2027 | Hong Kong",
+      "topics": [
+        "市場展望",
+        "股票",
+        "債券",
+        "私募市場"
+      ],
+      "venue": "The Henderson, 2 Murray Rd, Central"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1803736800000,
+      "eventStart": 1803722400000,
+      "feeLabel": "晚宴HK$1,500+捐款；錄影HK$800+捐款",
+      "firstSeenAt": 1797994422092,
+      "format": "混合",
+      "id": 45,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994422092,
+      "links": [
+        {
+          "platform": "YouTube",
+          "postType": "帖文",
+          "sourceName": "Fonia Wong / Invest4Good",
+          "url": "https://www.youtube.com/watch?v=eIn-Ds2dUdw"
+        }
+      ],
+      "organizer": "蔡金強 Oscar Choi",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://forms.gle/GV2zBVteqYFFv7Cb9",
+      "speakers": "蔡金強",
+      "summary": "慈善晚宴暨投資講座，可選錄影。",
+      "tags": [
+        "慈善",
+        "收費"
+      ],
+      "timeLabel": "2月27日下午6:00–10:00",
+      "title": "Oscar Choi 蔡金強：2027慈善晚宴暨講座錄影",
+      "topics": [
+        "市場展望",
+        "資產配置"
+      ],
+      "venue": "中環IFC商場二期3樓國金軒"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1804033800000,
+      "feeLabel": "GBP500",
+      "firstSeenAt": 1797995320235,
+      "format": "實體",
+      "id": 57,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797995320235,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Luma",
+          "url": "https://luma.com/dawasia"
+        }
+      ],
+      "organizer": "Juliet Media",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": null,
+      "summary": "鏈上資本市場論壇。",
+      "tags": [],
+      "timeLabel": null,
+      "title": "DAW Asia Hong Kong",
+      "topics": [
+        "加密貨幣"
+      ],
+      "venue": "K11 Art Mall"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1804923000000,
+      "eventStart": 1804919400000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994211790,
+      "format": "實體",
+      "id": 16,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994211790,
+      "links": [
+        {
+          "platform": "主辦單位網站",
+          "postType": "帖文",
+          "sourceName": "中銀國際英國保誠資產管理",
+          "url": "https://www.boci-pru.com.hk/Doc/MPF_Seminar_Poster/MPF_Seminar_Poster.pdf"
+        }
+      ],
+      "organizer": "中銀國際英國保誠資產管理有限公司",
+      "organizerType": "資產管理公司",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": null,
+      "summary": "以熱線電話報名，無報名連結；海報刊登日期未有提及，宣傳是否在回望期內未能核實。",
+      "tags": [
+        "產品推銷型",
+        "免費",
+        "實體",
+        "廣東話"
+      ],
+      "timeLabel": null,
+      "title": "強積金「全自由行」新時代：開創更自主的退休未來（實體場）",
+      "topics": [
+        "MPF",
+        "退休規劃",
+        "帳戶整合"
+      ],
+      "venue": "新界葵芳新都會廣場第1座23樓2306B-2316室"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1804923000000,
+      "eventStart": 1804919400000,
+      "feeLabel": "免費（電話登記）",
+      "firstSeenAt": 1797994422092,
+      "format": "實體",
+      "id": 46,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994422092,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "中銀國際英國保誠",
+          "url": "https://www.boci-pru.com.hk/Doc/MPF_Seminar_Poster/MPF_Seminar_Poster.pdf"
+        }
+      ],
+      "organizer": "中銀國際英國保誠資產管理",
+      "organizerType": "基金公司",
+      "regDeadline": null,
+      "registrationUrl": "https://www.boci-pru.com.hk/Doc/MPF_Seminar_Poster/MPF_Seminar_Poster.pdf",
+      "speakers": null,
+      "summary": "免費強積金講座，講退休規劃及整合帳戶。",
+      "tags": [
+        "免費",
+        "產品推銷型"
+      ],
+      "timeLabel": "3月13日下午2:30–3:30",
+      "title": "強積金「全自由行」新時代：開創更自主的退休未來（實體場）",
+      "topics": [
+        "MPF",
+        "退休"
+      ],
+      "venue": "葵芳新都會廣場第1座23樓2306B-2316室"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1805126400000,
+      "feeLabel": null,
+      "firstSeenAt": 1797995314298,
+      "format": "實體",
+      "id": 50,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797995314298,
+      "links": [
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "cfainstitute",
+          "url": "https://www.instagram.com/p/DhCDjLUD3HV/"
+        }
+      ],
+      "organizer": "CFA Institute",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": null,
+      "summary": "亞太年會。",
+      "tags": [],
+      "timeLabel": "時間待公布",
+      "title": "CFA Institute LIVE 2027 Hong Kong",
+      "topics": [
+        "投資"
+      ],
+      "venue": "香港"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1805248800000,
+      "feeLabel": "US$79起",
+      "firstSeenAt": 1797995320235,
+      "format": "實體",
+      "id": 58,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1797995320235,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Luma",
+          "url": "https://luma.com/1m4fxhgq"
+        }
+      ],
+      "organizer": "主辦未明示",
+      "organizerType": "加密貨幣",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": null,
+      "summary": "數碼資產節。",
+      "tags": [],
+      "timeLabel": "日期待確認",
+      "title": "Hong Kong Crypto Festival 2027",
+      "topics": [
+        "加密貨幣"
+      ],
+      "venue": "香港"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1814270400000,
+      "eventStart": 1814266800000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1797994211790,
+      "format": "網上",
+      "id": 17,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994211790,
+      "links": [
+        {
+          "platform": "主辦單位網站",
+          "postType": "帖文",
+          "sourceName": "中銀國際英國保誠資產管理",
+          "url": "https://www.boci-pru.com.hk/Doc/MPF_Seminar_Poster/MPF_Seminar_Poster.pdf"
+        }
+      ],
+      "organizer": "中銀國際英國保誠資產管理有限公司",
+      "organizerType": "資產管理公司",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": null,
+      "summary": "以熱線電話報名，無報名連結；海報刊登日期未有提及，宣傳是否在回望期內未能核實。",
+      "tags": [
+        "產品推銷型",
+        "免費",
+        "網上",
+        "廣東話"
+      ],
+      "timeLabel": null,
+      "title": "強積金「全自由行」新時代：開創更自主的退休未來（網上講座）",
+      "topics": [
+        "MPF",
+        "退休規劃",
+        "帳戶整合"
+      ],
+      "venue": "網上講座（webinar）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1814270400000,
+      "eventStart": 1814266800000,
+      "feeLabel": "免費（電話登記）",
+      "firstSeenAt": 1797994422092,
+      "format": "網上",
+      "id": 47,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1797994422092,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "中銀國際英國保誠",
+          "url": "https://www.boci-pru.com.hk/Doc/MPF_Seminar_Poster/MPF_Seminar_Poster.pdf"
+        }
+      ],
+      "organizer": "中銀國際英國保誠資產管理",
+      "organizerType": "基金公司",
+      "regDeadline": null,
+      "registrationUrl": "https://www.boci-pru.com.hk/Doc/MPF_Seminar_Poster/MPF_Seminar_Poster.pdf",
+      "speakers": null,
+      "summary": "網上講退休規劃及整合強積金帳戶。",
+      "tags": [
+        "免費",
+        "產品推銷型"
+      ],
+      "timeLabel": "6月29日晚上7:00–8:00",
+      "title": "強積金「全自由行」新時代：開創更自主的退休未來（網上場）",
+      "topics": [
+        "MPF",
+        "退休"
+      ],
+      "venue": "網上講座"
+    }
+  ],
+  "runs": [
+    {
+      "finishedAt": 1797995320235,
+      "foundNew": 6,
+      "highlights": [
+        "Licensed to Operate VA Services Regime｜7/1（週四） 上午10:00｜W3H｜加密貨幣｜免費｜網上",
+        "No Unicorns Required SME Investing｜14/1（週四） 下午6:00｜Minds Capital｜私募市場｜免費｜實體",
+        "THE FUTURE OF FINANCE AI RWA｜1/2（週一） 下午1:00｜TECHUB NEWS｜加密貨幣／RWA｜免費｜實體",
+        "DAW Asia Hong Kong｜3/3（週三） 上午8:30｜Juliet Media｜加密貨幣｜GBP500｜實體",
+        "Hong Kong Crypto Festival 2027｜17/3（週三） 上午10:00｜主辦未明示｜加密貨幣｜US$79起｜實體",
+        "Family Office Succession Online Seminar｜19/1（週二） 下午1:00｜HKU SPACE｜家族辦公室｜免費｜網上"
+      ],
+      "id": 2,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 8,
+      "startedAt": 1797995133292,
+      "status": "done",
+      "summary": "日常檢查完成：新發現12項講座（分兩批回寫因單次參數大小限制），覆核已知TC Sir、郭Sir、01智勝、iFAST、ULI仍宣傳無重要變更，ULI截止1月18日。限制：Meta廣告庫403覆蓋為零、六間種子媒體FB timeline不能讀靠關鍵字搜尋、AAStocks官方IG未核實、活動平台及搜尋索引不完整，可能遺漏。",
+      "updatedCount": 0
+    },
+    {
+      "finishedAt": 1797994424958,
+      "foundNew": 0,
+      "highlights": [],
+      "id": 1,
+      "mode": "baseline",
+      "sourcesChecked": 11,
+      "sourcesFailed": 6,
+      "startedAt": 1797994125170,
+      "status": "done",
+      "summary": "首次基準收集核實30項未舉行、公眾可報名或已公開宣傳的香港／面向香港投資理財講座，涵蓋種子媒體FB/IG、全港公開帖文搜尋、Eventbrite、Meetup、Luma及主辦網站，逐項開原文核實。限制：Meta廣告庫未能操作介面以香港投放關鍵字搜尋，標failed；五間種子媒體FB專頁timeline未能以connector讀取，標failed；IG及全港帖文屬關鍵字搜尋加原文核實，非逐帖全覽，可能遺漏。部分峰會費用／場地／報名詳情未公布，已留null；邀請制、只限客戶／成員、純產品廣告及已舉行活動已排除。",
+      "updatedCount": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "kind": "seed_media",
+      "lastCheckedAt": 1797995320235,
+      "lastNote": "timeline不可讀",
+      "lastStatus": "failed",
+      "name": "HKET 香港經濟日報",
+      "platform": "Facebook",
+      "url": null
+    },
+    {
+      "id": 2,
+      "kind": "seed_media",
+      "lastCheckedAt": 1797995320235,
+      "lastNote": "無講座",
+      "lastStatus": "ok",
+      "name": "HKET 香港經濟日報",
+      "platform": "Instagram",
+      "url": null
+    },
+    {
+      "id": 3,
+      "kind": "seed_media",
+      "lastCheckedAt": 1797995320235,
+      "lastNote": "timeline不可讀",
+      "lastStatus": "failed",
+      "name": "etnet 經濟通",
+      "platform": "Facebook",
+      "url": null
+    },
+    {
+      "id": 4,
+      "kind": "seed_media",
+      "lastCheckedAt": 1797995320235,
+      "lastNote": "無講座",
+      "lastStatus": "ok",
+      "name": "etnet 經濟通",
+      "platform": "Instagram",
+      "url": null
+    },
+    {
+      "id": 5,
+      "kind": "seed_media",
+      "lastCheckedAt": 1797995320235,
+      "lastNote": "timeline不可讀",
+      "lastStatus": "failed",
+      "name": "HK01 香港01",
+      "platform": "Facebook",
+      "url": null
+    },
+    {
+      "id": 6,
+      "kind": "seed_media",
+      "lastCheckedAt": 1797995320235,
+      "lastNote": "非全覽",
+      "lastStatus": "ok",
+      "name": "HK01 香港01",
+      "platform": "Instagram",
+      "url": null
+    },
+    {
+      "id": 7,
+      "kind": "seed_media",
+      "lastCheckedAt": 1797995320235,
+      "lastNote": "timeline不可讀",
+      "lastStatus": "failed",
+      "name": "HKEJ 信報",
+      "platform": "Facebook",
+      "url": null
+    },
+    {
+      "id": 8,
+      "kind": "seed_media",
+      "lastCheckedAt": 1797995320235,
+      "lastNote": "無講座",
+      "lastStatus": "ok",
+      "name": "HKEJ 信報",
+      "platform": "Instagram",
+      "url": null
+    },
+    {
+      "id": 9,
+      "kind": "seed_media",
+      "lastCheckedAt": 1797995320235,
+      "lastNote": "timeline不可讀",
+      "lastStatus": "failed",
+      "name": "Business Focus",
+      "platform": "Facebook",
+      "url": null
+    },
+    {
+      "id": 10,
+      "kind": "seed_media",
+      "lastCheckedAt": 1797995320235,
+      "lastNote": "無講座",
+      "lastStatus": "ok",
+      "name": "Business Focus",
+      "platform": "Instagram",
+      "url": null
+    },
+    {
+      "id": 11,
+      "kind": "seed_media",
+      "lastCheckedAt": 1797995320235,
+      "lastNote": "timeline不可讀",
+      "lastStatus": "failed",
+      "name": "AAStocks",
+      "platform": "Facebook",
+      "url": null
+    },
+    {
+      "id": 12,
+      "kind": "seed_media",
+      "lastCheckedAt": 1797995320235,
+      "lastNote": "handle未核實",
+      "lastStatus": "failed",
+      "name": "AAStocks",
+      "platform": "Instagram",
+      "url": null
+    },
+    {
+      "id": 13,
+      "kind": "ad_library",
+      "lastCheckedAt": 1797995320235,
+      "lastNote": "403",
+      "lastStatus": "failed",
+      "name": "Meta 廣告庫（全港關鍵字搜尋）",
+      "platform": "Meta廣告庫",
+      "url": null
+    },
+    {
+      "id": 14,
+      "kind": "keyword_search",
+      "lastCheckedAt": 1797995320235,
+      "lastNote": "排名搜尋",
+      "lastStatus": "ok",
+      "name": "Facebook／Instagram 全港公開帖文搜尋",
+      "platform": "Facebook",
+      "url": null
+    },
+    {
+      "id": 15,
+      "kind": "event_platform",
+      "lastCheckedAt": 1797995320235,
+      "lastNote": "部分覆蓋",
+      "lastStatus": "ok",
+      "name": "Eventbrite 香港",
+      "platform": "活動平台",
+      "url": null
+    },
+    {
+      "id": 16,
+      "kind": "event_platform",
+      "lastCheckedAt": 1797995320235,
+      "lastNote": "部分覆蓋",
+      "lastStatus": "ok",
+      "name": "其他活動平台搜尋（Meetup 等）",
+      "platform": "活動平台",
+      "url": null
+    },
+    {
+      "id": 17,
+      "kind": "organizer_sites",
+      "lastCheckedAt": 1797995320235,
+      "lastNote": "部分覆蓋",
+      "lastStatus": "ok",
+      "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
+      "platform": "主辦網站",
+      "url": null
+    }
+  ]
+}
