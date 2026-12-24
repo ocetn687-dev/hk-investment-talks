@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T04:11:37.258772Z",
+  "updatedAt": "2026-12-24T07:06:39.529777Z",
   "seminars": [
     {
       "changedNote": null,
@@ -291,44 +291,96 @@
       "venue": "香港九龍尖沙咀廣東道33號 中港城第六座16樓"
     },
     {
-      "changedNote": null,
+      "changedNote": "地點有變、費用有變",
       "claimWarning": false,
       "eventEnd": 1798952400000,
       "eventStart": 1798941600000,
-      "feeLabel": "免費入場，名額30位",
+      "feeLabel": "免費（名額30位）",
       "firstSeenAt": 1798080877035,
       "format": "實體",
       "id": 69,
       "isFree": true,
       "language": null,
-      "lastChangedAt": null,
-      "lastSeenAt": 1798080877035,
+      "lastChangedAt": 1798095602419,
+      "lastSeenAt": 1798095602419,
       "links": [
         {
           "platform": "Instagram",
           "postType": "帖文",
           "sourceName": "安樂窩｜退休及家庭保障",
           "url": "https://www.instagram.com/p/DhSzVRej4Fk/"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "安樂窩｜退休及家庭保障",
+          "url": "https://www.facebook.com/61597991489802/posts/pfbid02xbtE7Vh4xkAoifw2GJDAJ66UBxpoy6mgti2vvciScAdFMvrYoKxNtfmNuV7M4dL8l/"
         }
       ],
       "organizer": "安樂窩｜退休及家庭保障",
       "organizerType": "其他",
       "regDeadline": null,
-      "registrationUrl": null,
+      "registrationUrl": "https://wa.me/85254891594?text=%E6%88%91%E6%83%B3%E5%A0%B1%E5%90%8D1%E6%9C%883%E6%97%A5%E5%AE%89%E6%A8%82%E7%AA%A9%E9%80%80%E4%BC%91%E8%AC%9B%E5%BA%A7",
       "speakers": "游紹揚律師（周啟邦律師事務所）",
-      "summary": "講解長生津申請條件與資產審查、香港年金建立終身穩定收入，以及律師分享平安紙、持久授權書與資產傳承；WhatsApp報名。",
+      "summary": "長者退休理財講座，講清長生津申請與資產審查、香港年金建立終身穩定收入，及律師分享平安紙、持久授權書與資產傳承。資料與已知一致，無變更。",
       "tags": [
         "長者",
-        "產品推銷型（香港年金）"
+        "產品推銷型（香港年金）",
+        "免費"
       ],
-      "timeLabel": "2027年1月3日（星期日）上午10:00–下午1:00",
+      "timeLabel": "2027年1月3日 10:00–13:00",
       "title": "退休後，點先有穩定收入？（長者退休理財講座）",
       "topics": [
         "退休",
         "保險理財",
-        "財富傳承"
+        "財富傳承",
+        "長生津",
+        "香港年金",
+        "平安紙",
+        "資產傳承"
       ],
-      "venue": "尖沙咀港威大廈（準確樓層及房號於成功報名後通知）"
+      "venue": "尖沙咀港威大廈（確實樓層及房間將於報名成功後以WhatsApp通知）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1798972200000,
+      "eventStart": 1798966800000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798095617162,
+      "format": "網上",
+      "id": 81,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798095617162,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "MOTIVATE Community: HongKong!（Meetup）",
+          "url": "https://www.meetup.com/motivatehongkong"
+        }
+      ],
+      "organizer": "MOTIVATE Community",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.meetup.com/motivatehongkong",
+      "speakers": "Adrian Cahill",
+      "summary": "Meetup 群組頁另列2027年1月3日場次（已知清單只有12月27日場）；活動描述仍寫系列於12月舉行，未更新1月場次內容，可能是系列延續或平台自動延伸場次。",
+      "tags": [
+        "免費",
+        "工作坊系列"
+      ],
+      "timeLabel": "2027年1月3日 下午5:00–6:30（GMT+8）",
+      "title": "Exploring Money, Mindset & Financial Freedom | Free 4-Part Sunday Workshop",
+      "topics": [
+        "理財基礎",
+        "投資基礎",
+        "現金流",
+        "主動及被動收入"
+      ],
+      "venue": "Zoom（網上）"
     },
     {
       "changedNote": null,
@@ -573,6 +625,47 @@
         "現金流規劃"
       ],
       "venue": "觀塘 apm（詳細地點見原文海報）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799242200000,
+      "eventStart": 1799235000000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798095602419,
+      "format": "實體",
+      "id": 79,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798095602419,
+      "links": [
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "aitradecafe",
+          "url": "https://www.instagram.com/p/DhRy35Mjh0r/"
+        }
+      ],
+      "organizer": "AI Trade Cafe",
+      "organizerType": "課程機構",
+      "regDeadline": null,
+      "registrationUrl": "https://tally.so/r/LD0YDJ",
+      "speakers": null,
+      "summary": "免費 AI 交易分享會，教用 AI 輔助交易決策，包括分析宏觀、評估風險、審查入市邏輯；唔需要識寫程式，全程廣東話。原文註明教育分享、不構成投資建議。",
+      "tags": [
+        "免費",
+        "零基礎"
+      ],
+      "timeLabel": "2027年1月6日 19:30–21:30",
+      "title": "AI TRADE CAFE 免費 AI 交易分享會",
+      "topics": [
+        "AI交易",
+        "宏觀分析",
+        "風險評估",
+        "入市邏輯"
+      ],
+      "venue": "荔枝角道888號南商金融創新中心 10樓 A7室"
     },
     {
       "changedNote": null,
@@ -1015,6 +1108,47 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1799577000000,
+      "eventStart": 1799571600000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798095617162,
+      "format": "網上",
+      "id": 82,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798095617162,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "MOTIVATE Community: HongKong!（Meetup）",
+          "url": "https://www.meetup.com/motivatehongkong"
+        }
+      ],
+      "organizer": "MOTIVATE Community",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.meetup.com/motivatehongkong",
+      "speakers": "Adrian Cahill",
+      "summary": "Meetup 群組頁另列2027年1月10日場次；描述仍只提12月四場，1月場次性質未有說明，可能是系列延續或平台自動延伸。",
+      "tags": [
+        "免費",
+        "工作坊系列"
+      ],
+      "timeLabel": "2027年1月10日 下午5:00–6:30（GMT+8）",
+      "title": "Exploring Money, Mindset & Financial Freedom | Free 4-Part Sunday Workshop",
+      "topics": [
+        "理財基礎",
+        "投資基礎",
+        "現金流",
+        "主動及被動收入"
+      ],
+      "venue": "Zoom（網上）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": null,
       "eventStart": 1799665200000,
       "feeLabel": "HK$1300",
@@ -1385,6 +1519,47 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1800019800000,
+      "eventStart": 1800012600000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798095602419,
+      "format": "實體",
+      "id": 80,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798095602419,
+      "links": [
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "aitradecafe",
+          "url": "https://www.instagram.com/p/DhRy35Mjh0r/"
+        }
+      ],
+      "organizer": "AI Trade Cafe",
+      "organizerType": "課程機構",
+      "regDeadline": null,
+      "registrationUrl": "https://tally.so/r/LD0YDJ",
+      "speakers": null,
+      "summary": "免費 AI 交易分享會第二場，教用 AI 輔助交易決策；免費、座位有限先到先得，原文註明教育分享、不構成投資建議。",
+      "tags": [
+        "免費",
+        "零基礎"
+      ],
+      "timeLabel": "2027年1月15日 19:30–21:30",
+      "title": "AI TRADE CAFE 免費 AI 交易分享會",
+      "topics": [
+        "AI交易",
+        "宏觀分析",
+        "風險評估",
+        "入市邏輯"
+      ],
+      "venue": "銅鑼灣皇室堡 26樓"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1800090000000,
       "eventStart": 1800068400000,
       "feeLabel": "會員優惠價 HK$1,580（正價 HK$1,680）",
@@ -1612,18 +1787,18 @@
       "venue": "Zoom"
     },
     {
-      "changedNote": null,
+      "changedNote": "地點有變、費用有變",
       "claimWarning": false,
       "eventEnd": 1800442800000,
       "eventStart": 1800435600000,
-      "feeLabel": "會員HK$180／非會員HK$380",
+      "feeLabel": "會員 HKD 180；非會員 HKD 380（包茶點）",
       "firstSeenAt": 1797994408853,
       "format": "實體",
       "id": 34,
       "isFree": false,
       "language": null,
-      "lastChangedAt": null,
-      "lastSeenAt": 1797994408853,
+      "lastChangedAt": 1798095617162,
+      "lastSeenAt": 1798095617162,
       "links": [
         {
           "platform": "主辦網站",
@@ -1636,19 +1811,23 @@
       "organizerType": "專業團體",
       "regDeadline": 1800201600000,
       "registrationUrl": "https://hongkong.uli.org/events/detail/2710BC93-28CD-403E-B027-7B7E3C6ADC11/",
-      "speakers": "Winsze Chung、Mark Cooper、Doreen Yu、Don Taylor",
-      "summary": "亞太房地產2027展望報告香港發布會。",
+      "speakers": "Winsze Chung、Mark Cooper、Doreen Yu、Don Taylor、Ms. Li（Oaktree）",
+      "summary": "與已知清單同一場，日期時間無變更；今次核實補充費用（會員180／非會員380港元）及報名截止2027年1月18日。",
       "tags": [
         "會員優先",
-        "報告發布"
+        "報告發布",
+        "會員優惠",
+        "非會員可報名"
       ],
-      "timeLabel": "1月20日下午5:00–7:00",
+      "timeLabel": "2027年1月20日下午5:00–7:00",
       "title": "ULI Hong Kong: Emerging Trends in Real Estate Asia Pacific 2027 - Hong Kong Launch",
       "topics": [
         "物業",
-        "市場展望"
+        "市場展望",
+        "亞太房地產",
+        "物業投資展望"
       ],
-      "venue": "Blueprint, Two Taikoo Place, 979 King's Road, Quarry Bay"
+      "venue": "Two Taikoo Place（Blueprint／The Dock，鰂魚涌英皇道979號太古坊）"
     },
     {
       "changedNote": null,
@@ -1773,7 +1952,7 @@
       "venue": null
     },
     {
-      "changedNote": null,
+      "changedNote": "地點有變",
       "claimWarning": false,
       "eventEnd": 1800696600000,
       "eventStart": 1800685800000,
@@ -1783,14 +1962,20 @@
       "id": 36,
       "isFree": null,
       "language": null,
-      "lastChangedAt": null,
-      "lastSeenAt": 1797994412486,
+      "lastChangedAt": 1798095602419,
+      "lastSeenAt": 1798095602419,
       "links": [
         {
           "platform": "Instagram",
           "postType": "帖文",
           "sourceName": "Poker Alliance",
           "url": "https://www.instagram.com/p/DhJ_ubNPtAd/"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "銀齡智富學堂",
+          "url": "https://www.facebook.com/100021343253009/posts/pfbid02p4HfWZ4iBTLrVNuP4PGHUHPoakBzjeoPaAScW5FEvZxQHxLXhD5PnznpJh4T4BTcl/"
         }
       ],
       "organizer": "Poker Alliance",
@@ -1798,19 +1983,21 @@
       "regDeadline": null,
       "registrationUrl": "https://wa.me/85246202388",
       "speakers": null,
-      "summary": "以年金及逆按揭活化資產製造穩定收入；費用未公布。",
+      "summary": "講解退休三寶：香港年金、物業逆按揭及保單逆按揭計劃，如何活化資產自製終身穩定收入。海報主辦寫法為 Portfolio Management Group。",
       "tags": [
         "產品推銷型"
       ],
-      "timeLabel": "1月23日下午2:30–5:30",
+      "timeLabel": "2027年1月23日 14:30–17:30",
       "title": "退休三寶：活化資產自製終身穩定長糧",
       "topics": [
         "退休",
         "香港年金",
         "物業逆按揭",
-        "保單逆按揭"
+        "保單逆按揭",
+        "逆按揭",
+        "資產活化"
       ],
-      "venue": "九龍匯民道1號環球匯1座"
+      "venue": "九龍匯民道1號 環球匯1座"
     },
     {
       "changedNote": null,
@@ -2856,6 +3043,28 @@
   ],
   "runs": [
     {
+      "finishedAt": 1798095617162,
+      "foundNew": 4,
+      "highlights": [
+        "AI TRADE CAFE 免費 AI 交易分享會｜6/1（週三） 下午7:30｜AI Trade Cafe｜AI交易／宏觀分析／風險評估｜免費｜實體",
+        "AI TRADE CAFE 免費 AI 交易分享會｜15/1（週五） 下午7:30｜AI Trade Cafe｜AI交易／宏觀分析／風險評估｜免費｜實體",
+        "【變更】退休三寶：活化資產自製終身穩定長糧｜23/1（週六） 下午2:30｜Portfolio Management Group｜退休／香港年金／逆按揭｜實體（地點有變）",
+        "【變更】退休後，點先有穩定收入？（長者退休理財講座）｜3/1（週日） 上午10:00｜安樂窩｜退休及家庭保障｜退休／長生津／香港年金｜免費（名額30位）｜實體（地點有變、費用有變）",
+        "Exploring Money, Mindset & Financial Freedom | Free 4-Part Sunday Workshop｜3/1（週日） 下午5:00｜MOTIVATE Community｜理財基礎／投資基礎／現金流｜免費｜網上",
+        "Exploring Money, Mindset & Financial Freedom | Free 4-Part Sunday Workshop｜10/1（週日） 下午5:00｜MOTIVATE Community｜理財基礎／投資基礎／現金流｜免費｜網上",
+        "【變更】ULI Hong Kong: Emerging Trends in Real Estate Asia Pacific 2027 - Hong Kong Launch｜20/1（週三） 下午5:00｜ULI Hong Kong｜亞太房地產／物業投資展望｜會員 HKD 180；非會員 HKD 380（包茶點）｜實體（地點有變、費用有變）"
+      ],
+      "id": 10,
+      "lastActivityAt": 1798095617162,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 8,
+      "startedAt": 1798095480061,
+      "status": "done",
+      "summary": "今次日常檢查（run 10）覆蓋17個來源：種子媒體 Instagram 五個帳號可直接讀取，今日中午後無新講座帖文；Facebook 六個種子專頁 connector 回403，只能靠關鍵字索引（回0項但未能確認完整），AAStocks IG 官方帳號仍未核實，Meta 廣告庫今次完全未能讀取（覆蓋為零，唔代表無新廣告）。全港公開帖文搜尋發現2場新 AI TRADE CAFE 免費 AI 交易分享會（1月6日及15日），Meetup 發現 MOTIVATE 工作坊1月3日及10日新增場次（描述未同步，可能是系列延續或平台自動延伸）；已知講座方面，退休三寶及安樂窩退休講座仍在宣傳並已合併連結，ULI 房地產展望補充費用及報名截止，未見其他日期／地點／費用重要變更。活動平台及主辦網站搜尋靠索引，覆蓋唔保證完整。",
+      "updatedCount": 3
+    },
+    {
       "finishedAt": 1798084970822,
       "foundNew": 6,
       "highlights": [
@@ -3018,8 +3227,8 @@
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1798084970822,
-      "lastNote": "facebook-cli 對 @hketpage 回 HTTP 403 Profile Not Accessible，無法直接讀專頁帖文；social.search 作者過濾回0、名稱搜尋未見講座帖。僅搜尋覆蓋，不能確認無新宣傳。",
+      "lastCheckedAt": 1798095602419,
+      "lastNote": "facebook-cli profile info 回 403 Profile Not Accessible（專頁非好友，connector 讀唔到）；改用 social.search 按 @hketpage 查 2026-12-24 起投資/理財講座帖文回 0 項。索引可能有延遲，未能確認完整。",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -3028,8 +3237,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1798084970822,
-      "lastNote": "instagram-cli posts @hket_news since 2026-12-23 共6帖，全部新聞/生活，無講座宣傳。",
+      "lastCheckedAt": 1798095602419,
+      "lastNote": "instagram-cli 查 @hket_news，2026-12-24 起回 0 項；最新帖文 2026-12-23 18:41（FIRE 退休故事，非講座宣傳），無新講座。",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -3038,8 +3247,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1798084970822,
-      "lastNote": "FB專頁 timeline 無法直接讀取（403）；social.search 作者過濾回0、名稱搜尋未見講座帖。僅搜尋覆蓋，不能確認無新宣傳。",
+      "lastCheckedAt": 1798095602419,
+      "lastNote": "facebook-cli profile info 回 403 Profile Not Accessible；social.search 按 @etnet.com.hk 查 2026-12-24 起講座帖文回 0 項，未能確認完整。",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -3048,8 +3257,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1798084970822,
-      "lastNote": "instagram-cli posts @etnet.hk since 2026-12-23 共5帖，無講座宣傳。",
+      "lastCheckedAt": 1798095602419,
+      "lastNote": "instagram-cli 查 @etnet.hk，2026-12-24 起回 0 項；最新帖文 2026-12-23 21:07（港股收市新聞），無新講座。",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -3058,9 +3267,9 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1798084970822,
-      "lastNote": "social.search 定位香港01帖文（hk01wemedia），開原文核實為已知01智勝投資講座（2027-01-09 14:00-16:00尖沙咀美麗華酒店免費），無重要變更。專頁 timeline 本身不可直接讀，覆蓋以搜尋為限。",
-      "lastStatus": "ok",
+      "lastCheckedAt": 1798095602419,
+      "lastNote": "FB handle 未核實；social.search 按「香港01」查 2026-12-24 起講座帖文（含01智勝關鍵字）回 0 項，未能確認完整。",
+      "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
       "url": null
@@ -3068,8 +3277,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1798084970822,
-      "lastNote": "instagram-cli posts @hk01_hk since 2026-12-23 共13帖讀完，無講座宣傳。",
+      "lastCheckedAt": 1798095602419,
+      "lastNote": "instagram-cli 查 @hk01_hk，2026-12-24 起回 0 項；最新帖文 2026-12-23 22:00（娛樂新聞），無新講座或已知講座變更宣傳。",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -3078,8 +3287,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1798084970822,
-      "lastNote": "FB專頁 timeline 無法直接讀取（403）；social.search 作者及名稱搜尋回0。僅搜尋覆蓋，不能確認無新宣傳。",
+      "lastCheckedAt": 1798095602419,
+      "lastNote": "facebook-cli profile info 回 403 Profile Not Accessible；social.search 按 @hongkongeconomicjournal 查 2026-12-24 起講座帖文回 0 項，未能確認完整。",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -3088,8 +3297,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1798084970822,
-      "lastNote": "instagram-cli posts @hkej1973 since 2026-12-23 共6帖，全部新聞/專欄，無講座宣傳。",
+      "lastCheckedAt": 1798095602419,
+      "lastNote": "instagram-cli 查 @hkej1973，2026-12-24 起回 0 項；最新帖文 2026-12-23 20:30（專欄文章），無新講座。",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -3098,8 +3307,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1798084970822,
-      "lastNote": "FB專頁 timeline 無法直接讀取（403）；social.search 作者過濾回0、名稱搜尋未見其專頁講座帖。僅搜尋覆蓋，不能確認無新宣傳。",
+      "lastCheckedAt": 1798095602419,
+      "lastNote": "facebook-cli profile info 回 403 Profile Not Accessible；social.search 按 @businessfocus.io 查 2026-12-24 起講座帖文回 0 項，未能確認完整。",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -3108,8 +3317,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1798084970822,
-      "lastNote": "instagram-cli posts @businessfocus.io since 2026-12-23 共3帖，無講座宣傳。",
+      "lastCheckedAt": 1798095602419,
+      "lastNote": "instagram-cli 查 @businessfocus.io，2026-12-24 起回 0 項；最新帖文 2026-12-23 21:46（基金教育 reel，非講座宣傳），無新講座。",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -3118,8 +3327,8 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1798084970822,
-      "lastNote": "FB專頁 timeline 無法直接讀取（403）；social.search 作者過濾回0、名稱/TC Sir搜尋未見新講座帖。僅搜尋覆蓋，不能確認無新宣傳。",
+      "lastCheckedAt": 1798095602419,
+      "lastNote": "facebook-cli profile info 回 403；social.search 按 @AAStocks.com.Limited 查 2026-12-24 起回 0 項；抽查只見已知 TC Sir 講座帖文（2027-01-16 14:00–16:00 觀塘，與已知一致，無變更），未能確認今日完整。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
@@ -3128,8 +3337,8 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1798084970822,
-      "lastNote": "官方 handle 未能核實：候選 @aastocks 為私人個人帳戶、@aa_stocks_ 為 Montreal 商店、@aa.stocks 為美國鞋履店，均非官方，未猜測查閱。",
+      "lastCheckedAt": 1798095602419,
+      "lastNote": "官方 IG handle 未核實；候選 @aastocks 經核實為私人帳號，非官方，唔採用；其餘候選無證據係官方。今次未能檢查。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Instagram",
@@ -3138,8 +3347,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1798084941317,
-      "lastNote": "browser.open 開啟 Meta Ad Library 香港投放關鍵字「投資講座」遭 HTTP 403；browser.search site:facebook.com/ads/library 無結果。其餘關鍵字無法經文字擷取逐一讀取廣告，未能核實任何廣告，未砌造連結。今次廣告庫覆蓋失敗，需可互動瀏覽器另行檢查。",
+      "lastCheckedAt": 1798095602419,
+      "lastNote": "browser.search 只搵到 Meta Ad Library 使用指南，無香港廣告結果；嘗試開啟廣告庫公開頁失敗（URL 解析錯誤），未能以香港地區＋投資講座等關鍵字讀取任何廣告。今次廣告庫覆蓋為零，唔可以當作無新廣告。",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -3148,8 +3357,8 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1798084941317,
-      "lastNote": "social.search since=2026-12-20 top=25：FB三批及IG兩批多關鍵字搜尋並開原文核實。大部分命中為已知講座未見重要變更；台灣實體場及無具體場次/純招生/日常直播已排除。回報5項新講座。搜尋非全量列舉，圖片內文部分細節未能完整讀取。",
+      "lastCheckedAt": 1798095602419,
+      "lastNote": "social.search 多組關鍵字（投資講座、理財講座、投資展望、MPF、加密貨幣、退休理財等）搜尋，排除台灣/新加坡/馬來西亞非香港場次後逐個核實；發現2場新 AI TRADE CAFE 分享會，另2場已知講座仍在宣傳供合併。語意搜尋覆蓋唔保證完整。",
       "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
@@ -3158,8 +3367,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1798084941317,
-      "lastNote": "中英文多角度搜尋並掃描 Eventbrite 香港目錄。無符合準則新講座：Institutional Intelligence Summit 為申請制需批准已排除；其餘多為已知、已完結、純海外或非財經。目錄只掃首頁熱門，未逐頁翻全部類別，索引延遲可能漏新上架。",
+      "lastCheckedAt": 1798095617162,
+      "lastNote": "以投資／理財／finance／seminar 等關鍵字搜尋 Eventbrite 香港；結果多為已舉行、海外或專業投資者專場，未發現新公布公眾可報名香港投資講座。限制：靠搜尋索引，未能逐頁瀏覽分類頁，索引未收錄新活動可能漏檢。",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -3168,8 +3377,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1798084941317,
-      "lastNote": "搜尋 Meetup、Luma、StartmeupHK。符合準則1項 MOTIVATE Community 免費理財工作坊（2026-12-27）；純社交/申請制/非投資理財已排除。Meetup 個別活動頁索引不全。",
+      "lastCheckedAt": 1798095617162,
+      "lastNote": "搜尋 Meetup 香港投資／理財群組及活動，發現 MOTIVATE Community 新增2027年1月3日及1月10日場次（描述未同步更新）；其餘為已知場次、海外場、純社交或創業活動，已排除。",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -3178,8 +3387,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1798084970822,
-      "lastNote": "19組多角度搜尋涵蓋銀行證券基金保險HKEX免費講座物業MPF退休加密家族辦公室及2027年1-2月，並開原文核實。結果主要為已知、已舉行、長期招生、只限會員/客戶/學生/專業人士或資料不足，未有新公眾可報名未舉行講座。搜尋索引未必即時涵蓋剛發布活動頁。",
+      "lastCheckedAt": 1798095617162,
+      "lastNote": "搜尋銀行、證券行、基金、保險及課程機構2027年投資展望／理財講座；核實已知 ULI 場次費用及截止日期。HKVCA 1月27日私募市場講座報名資格及費用未能核實（報名頁讀取逾時），未入庫。銀行／證券行結果多為展望報告新聞或已舉行活動；HKU SPACE 多為長期課程招生已排除。",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
