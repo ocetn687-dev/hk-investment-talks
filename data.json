@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T01:00:48.962977Z",
+  "updatedAt": "2026-12-25T04:01:17.590670Z",
   "seminars": [
     {
       "changedNote": null,
@@ -595,6 +595,50 @@
         "網絡安全"
       ],
       "venue": "仁濟醫院第二中學（屯門楊青路）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799208900000,
+      "eventStart": 1799204400000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798171139478,
+      "format": "實體",
+      "id": 88,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798171139478,
+      "links": [
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "DREAM Support Service Centre for Ethnic Minorities",
+          "url": "https://www.instagram.com/p/DhVAKM7znp7/"
+        }
+      ],
+      "organizer": "DREAM Support Service Centre for Ethnic Minorities",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": "Finance professional from HSBC",
+      "summary": "面向40歲或以上少數族裔人士的免費工作坊，講解銀行應用程式無障礙功能、數碼安全及防騙意識，設現場翻譯及由九龍城出發的免費來回巴士。",
+      "tags": [
+        "免費",
+        "少數族裔",
+        "40歲或以上",
+        "50歲或以上優先",
+        "現場翻譯",
+        "出席證書"
+      ],
+      "timeLabel": "2027年1月6日（星期三）上午11:00–下午12:15",
+      "title": "Digital Banking and Financial Management",
+      "topics": [
+        "理財",
+        "銀行服務",
+        "防騙"
+      ],
+      "venue": "Yan Chai Hospital No. 2 Secondary School, Tuen Mun"
     },
     {
       "changedNote": null,
@@ -1366,6 +1410,49 @@
         "量化交易"
       ],
       "venue": "網上"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799915400000,
+      "eventStart": 1799910000000,
+      "feeLabel": "Free admission, while seats last",
+      "firstSeenAt": 1798171151698,
+      "format": "網上",
+      "id": 89,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798171151698,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "Motiv Digital Limited",
+          "url": "https://www.motiv-digital.com/event/live-replay-institutionalizing-the-family-office-asset-management-dashboard/"
+        }
+      ],
+      "organizer": "Motiv Digital Limited",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": null,
+      "summary": "面向CFO及財務領袖的免費廣東話網上重播，講多資產追蹤、私募及地產項目盈虧分析與AI數據清理，並提供Oracle NetSuite試用。",
+      "tags": [
+        "產品推銷型",
+        "專業人士",
+        "Live Replay",
+        "Oracle NetSuite試用"
+      ],
+      "timeLabel": "2027年1月14日（四）下午3:00–4:30 HKT",
+      "title": "[Live Replay] Institutionalizing the Family Office & Asset Management Dashboard",
+      "topics": [
+        "家族辦公室",
+        "資產管理",
+        "私募股權",
+        "物業投資"
+      ],
+      "venue": "Online via Microsoft Teams"
     },
     {
       "changedNote": null,
@@ -2325,6 +2412,51 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1800856800000,
+      "eventStart": 1800849600000,
+      "feeLabel": "個人會員HK$660；企業會員員工HK$800；非會員HK$880",
+      "firstSeenAt": 1798171151698,
+      "format": "混合",
+      "id": 90,
+      "isFree": false,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798171151698,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "香港銀行學會 HKIB",
+          "url": "https://www.hkib.org/storage/files/254/THRFT00P27011V Banking 2030 AI, Tokenised Money and the Next Financial Infrastructure 20270125.pdf"
+        }
+      ],
+      "organizer": "香港銀行學會 HKIB",
+      "organizerType": "專業團體",
+      "regDeadline": 1800201600000,
+      "registrationUrl": "https://hkib.org/page/284",
+      "speakers": null,
+      "summary": "HKIB專業講座，混合Zoom及實體形式，探討穩定幣、代幣化存款與基金、數碼債券、RWA及AI金融風險；非會員可付費報名。",
+      "tags": [
+        "專業人士",
+        "CPD",
+        "會員優惠價",
+        "非會員可報名"
+      ],
+      "timeLabel": "2027年1月25日（一）中午12:00–下午2:00",
+      "title": "Banking 2030: AI, Tokenised Money and the Next Financial Infrastructure",
+      "topics": [
+        "加密貨幣",
+        "穩定幣",
+        "代幣化資產",
+        "債券",
+        "基金",
+        "金融科技"
+      ],
+      "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1801065540000,
       "eventStart": 1800892800000,
       "feeLabel": "Full Pass USD 1,400 / HKD 11,000；Standard Pass USD 1,030 / HKD 8,030；Networking Pass USD 200 / HKD 1,600",
@@ -3254,6 +3386,24 @@
   ],
   "runs": [
     {
+      "finishedAt": 1798171151698,
+      "foundNew": 3,
+      "highlights": [
+        "Digital Banking and Financial Management｜6/1（週三） 上午11:00｜DREAM Support Service Centre for Ethnic Minorities｜理財／銀行服務／防騙｜免費｜實體",
+        "[Live Replay] Institutionalizing the Family Office & Asset Management Dashboard｜14/1（週四） 下午3:00｜Motiv Digital Limited｜家族辦公室／資產管理／私募股權｜Free admission, while seats last｜網上",
+        "Banking 2030: AI, Tokenised Money and the Next Financial Infrastructure｜25/1（週一） 下午12:00｜香港銀行學會 HKIB｜加密貨幣／穩定幣／代幣化資產｜個人會員HK$660；企業會員員工HK$800；非會員HK$880｜混合"
+      ],
+      "id": 12,
+      "lastActivityAt": 1798171151698,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 8,
+      "startedAt": 1798170991350,
+      "status": "done",
+      "summary": "今次日常檢查共核實3項新講座：DREAM少數族裔數碼銀行及理財管理工作坊（1月6日）、Motiv Digital家族辦公室資產管理網上重播（1月14日）、HKIB Banking 2030（1月25日）。已知講座覆核未見重要日期、地點、費用或報名截止變更。覆蓋限制：5個種子媒體Instagram帳號、全港公開帖文搜尋、活動平台及主辦網站索引式搜尋已查；6個種子媒體Facebook專頁因connector無法讀取非用戶管理專頁、AAStocks Instagram官方handle未核實、Meta廣告庫回傳403，均如實標failed，不能視為已查晒該等來源。活動平台及主辦網站為索引式搜尋，非窮盡。",
+      "updatedCount": 0
+    },
+    {
       "finishedAt": 1798160393874,
       "foundNew": 5,
       "highlights": [
@@ -3459,8 +3609,8 @@
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1798160393874,
-      "lastNote": "facebook connector查@hketpage回HTTP 403 Profile Not Accessible，無法直接讀專頁時間線；social.search及browser.search輔助未見投資講座宣傳，但覆蓋不完整，不能視為查晒。",
+      "lastCheckedAt": 1798171139478,
+      "lastNote": "Facebook connector 只可讀取用戶管理專頁及朋友資料；嘗試讀取 @hketpage 時回傳 HTTP 403 PROFILE_NOT_ACCESSIBLE。輔助網頁搜尋及 Facebook 香港「投資講座」活動搜尋未見新講座，但不能確認已查閱專頁全部帖文。",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -3469,8 +3619,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1798160393874,
-      "lastNote": "@hket_news自2026-12-24起共4帖，均新聞/生活內容，無投資講座宣傳。",
+      "lastCheckedAt": 1798171139478,
+      "lastNote": "已讀取 @hket_news 自 2026-12-24 起共4帖，內容為新聞及生活資訊，未見投資理財講座宣傳。",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -3479,8 +3629,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1798160393874,
-      "lastNote": "facebook connector查@etnet.com.hk回HTTP 403，無法直接讀時間線；輔助搜尋未見新投資講座宣傳，覆蓋不完整。",
+      "lastCheckedAt": 1798171139478,
+      "lastNote": "Facebook connector 無法讀取非用戶管理公開專頁的帖文。輔助網頁搜尋只見已舉行的東亞證券講座報道及一般投資文章，未見新講座；不能確認已查閱專頁全部帖文。",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -3489,8 +3639,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1798160393874,
-      "lastNote": "@etnet.hk自2026-12-24起共4帖，均聖誕生活/打卡內容，無投資講座宣傳。",
+      "lastCheckedAt": 1798171139478,
+      "lastNote": "已讀取 @etnet.hk 自 2026-12-24 起共5帖，內容為聖誕及生活資訊，未見投資理財講座宣傳。",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -3499,9 +3649,9 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1798160393874,
-      "lastNote": "主頁handle核實為hk01wemedia；找到2026-12-22帖文並開原文核實，為已知01智勝投資講座（2027-01-09），無重要變更；自2026-12-24起未見新講座宣傳。專頁時間線無法直接讀取，覆蓋靠搜尋輔助。",
-      "lastStatus": "ok",
+      "lastCheckedAt": 1798171139478,
+      "lastNote": "Facebook handle 仍待核實，且 connector 無法讀取非用戶管理公開專頁帖文。輔助搜尋只見已舉行的2027經濟前瞻講座報道、新聞及節目，未見新講座宣傳；不能確認專頁帖文覆蓋完整。",
+      "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
       "url": null
@@ -3509,8 +3659,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1798160393874,
-      "lastNote": "@hk01_hk自2026-12-24起共8帖，均新聞/娛樂內容，無投資講座宣傳。",
+      "lastCheckedAt": 1798171139478,
+      "lastNote": "已讀取 @hk01_hk 自 2026-12-24 起共12帖，另有1帖聯乘內容；均為新聞或娛樂內容，未見投資理財講座宣傳。",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -3519,8 +3669,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1798160393874,
-      "lastNote": "facebook connector查@hongkongeconomicjournal回HTTP 403，無法直接讀時間線；輔助搜尋未見投資講座宣傳，覆蓋不完整。",
+      "lastCheckedAt": 1798171139478,
+      "lastNote": "Facebook connector 無法讀取非用戶管理公開專頁的帖文。輔助搜尋只見已播出的財經直播及一般課程／活動資料，未見信報新發布講座；不能確認已查閱專頁全部帖文。",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -3529,8 +3679,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1798160393874,
-      "lastNote": "@hkej1973自2026-12-24起共3帖，均信報專欄，無投資講座宣傳。",
+      "lastCheckedAt": 1798171139478,
+      "lastNote": "已讀取 @hkej1973 自 2026-12-24 起共3帖，均為專欄文章，未見投資理財講座宣傳。",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -3539,8 +3689,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1798160393874,
-      "lastNote": "facebook connector查@businessfocus.io回HTTP 403，無法直接讀時間線；輔助搜尋未見投資講座宣傳，覆蓋不完整。",
+      "lastCheckedAt": 1798171139478,
+      "lastNote": "Facebook connector 無法讀取非用戶管理公開專頁的帖文。輔助搜尋未見 Business Focus 新發布的投資講座，只見其他機構已舉行或已知活動；不能確認已查閱專頁全部帖文。",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -3549,8 +3699,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1798160393874,
-      "lastNote": "@businessfocus.io自2026-12-24起共2帖，為新聞/創業故事，無投資講座宣傳。",
+      "lastCheckedAt": 1798171139478,
+      "lastNote": "已讀取 @businessfocus.io 自 2026-12-24 起共3帖，另有1帖聯乘內容；均為新聞、專欄或創業故事，未見投資理財講座宣傳。",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -3559,8 +3709,8 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1798160393874,
-      "lastNote": "facebook connector查@AAStocks.com.Limited回HTTP 403，無法直接讀時間線；輔助搜尋只見aacat於2026-12-23宣傳已知TC Sir講座（2027-01-16），覆蓋不完整。",
+      "lastCheckedAt": 1798171139478,
+      "lastNote": "Facebook connector 無法讀取非用戶管理公開專頁的帖文。輔助搜尋只見已知 TC Sir 講座於 AAStocks YouTube 節目簡介中的舊宣傳，未見 Facebook 新帖或資料變更；不能確認已查閱專頁全部帖文。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
@@ -3569,8 +3719,8 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1798160393874,
-      "lastNote": "官方handle仍未核實，候選帳號無證據屬官方，按指示不估、不採用，故未能檢查。",
+      "lastCheckedAt": 1798171139478,
+      "lastNote": "官方 handle 未核實。account-search 找到的 @aastocks 為私人個人帳號，只有55名追蹤者，並非可確認的 AAStocks 官方帳號；其他候選帳號亦未能核實，故沒有猜測或讀取冒充帳號。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Instagram",
@@ -3579,8 +3729,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1798160378222,
-      "lastNote": "開 Meta Ad Library 公開頁回 HTTP 403（access denied），未能讀取任何廣告內容；關鍵字（投資講座／財經講座／研討會／分享會／投資展望／市場展望／理財講座／webinar／seminar）未能實際搜尋，唔可視為查晒無新廣告。只投廣告、無公開帖文嘅講座今次會漏。",
+      "lastCheckedAt": 1798171139478,
+      "lastNote": "嘗試經搜尋結果開啟 Meta Ad Library，原文頁面回傳 HTTP 403 access denied，未能讀取以香港為投放地區的關鍵字廣告結果；今次不能聲稱已查晒廣告庫。",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -3589,8 +3739,8 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1798160378222,
-      "lastNote": "social.search 分開查 FB/IG，since=2026-12-20，兩輪關鍵字涵蓋投資講座、2027展望、免費分享會、理財/市場展望研討會、證券/銀行webinar、強積金退休、物業按揭、加密貨幣、保險理財。大部分命中係已知講座仍宣傳、台灣主辦、長期課程或已舉行活動而排除；新發現3項。搜尋受索引及關鍵字覆蓋限制，海報圖內日期費用無文字寫明一律唔臆測。",
+      "lastCheckedAt": 1798171139478,
+      "lastNote": "以2026-12-24起的公開帖文為範圍，用投資講座、理財講座、分享會、市場展望、投資展望、webinar、seminar、強積金、物業投資及加密貨幣等中英文關鍵字搜尋 Facebook／Instagram，並開原文核實候選項目；新核實1項，其餘為已知、邀請制、海外或不符合收錄準則。",
       "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
@@ -3599,8 +3749,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1798160344202,
-      "lastNote": "以中英文關鍵字及 site:eventbrite.com 多組搜尋；只見已知 iGM 2027-01-16、Algorithmic Trading 等舊/已知活動，未見新發布而未收錄的香港投資理財講座。搜尋索引覆蓋有限，未能逐頁瀏覽 Eventbrite 全站分類。",
+      "lastCheckedAt": 1798171151698,
+      "lastNote": "以索引式搜尋Eventbrite Hong Kong投資、理財、finance及site:eventbrite.hk等關鍵字，非平台內窮盡瀏覽。只見已知iGM 2027投資市場前瞻（1月16日）等已知項目，以及已過期、專業投資者限定或非投資活動；未發現自2026-12-24下午以來新發布且符合準則的新講座。",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -3609,8 +3759,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1798160344202,
-      "lastNote": "Meetup 只見已知《外匯煉金術。核心課程簡介會》2027-02-05 及其後每月場次；Accupass／活動通搜尋未見香港投資理財活動。未見新發現。",
+      "lastCheckedAt": 1798171151698,
+      "lastNote": "索引式搜尋Meetup Hong Kong investing/finance、site:meetup.com及Luma香港金融活動，非窮盡。Meetup主要見已知MOTIVATE Community工作坊及其他無即將場次的投資群組；Luma未見符合準則的新香港投資講座。未發現新項目。",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -3619,8 +3769,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1798160344202,
-      "lastNote": "多組查詢核實後新增2項。已排除：HKU SPACE長期課程、CUHK只限學生、Marketing Society只限資深營銷人員審核、Fitch限獲批參與者、Family Office Gala邀請制、Hubbis/SuperReturn限專業人士審核、HKIOD原文抽取不到日期、女財有道報名頁未能載入核實。",
+      "lastCheckedAt": 1798171151698,
+      "lastNote": "索引式搜尋銀行、證券、基金、保險、交易所、專業團體及課程機構活動頁，包括滙豐、中銀、恒生、富途、老虎、耀才、uSMART、iFAST、HKEX、HKICPA、CFA、HKU SPACE、CUHK、HKIB等，非逐站窮盡。新核實Motiv Digital家族辦公室資產管理網上重播及HKIB Banking 2030。只限學生／成員／會員的活動已排除；其餘多為已知講座、長期課程招生、純新聞或已結束活動。",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
