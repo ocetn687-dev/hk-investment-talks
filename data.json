@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T04:01:40.947036Z",
+  "updatedAt": "2026-12-26T07:04:46.487944Z",
   "seminars": [
     {
       "changedNote": null,
@@ -1076,7 +1076,7 @@
       "venue": "屯門啟民徑18號仁愛堂賽馬會社區及體育中心2樓「仁愛堂賽馬會職涯發展及創業支援中心」"
     },
     {
-      "changedNote": "費用有變",
+      "changedNote": "地點有變",
       "claimWarning": false,
       "eventEnd": 1799481600000,
       "eventStart": 1799470800000,
@@ -1086,8 +1086,8 @@
       "id": 6,
       "isFree": true,
       "language": null,
-      "lastChangedAt": 1798182125478,
-      "lastSeenAt": 1798182125478,
+      "lastChangedAt": 1798268525736,
+      "lastSeenAt": 1798268525736,
       "links": [
         {
           "platform": "Facebook",
@@ -1124,21 +1124,28 @@
           "postType": "帖文",
           "sourceName": "方德智投",
           "url": "https://www.instagram.com/p/DhUnf36hnar/"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "方德智投",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0wGLzMb69Qo75gX3GYsfgmMyeGZPsN3Zr1DbiP7ik3DTC3yx9uRS5ZVaDhgX45cp1l&id=61591730888504"
         }
       ],
       "organizer": "方德證券／方德智投",
       "organizerType": "證券行",
       "regDeadline": null,
       "registrationUrl": "https://forms.gle/Cb2yzD8QZ5bK6zWw5",
-      "speakers": "陳刀仔、李聲揚、張建泰、黃偉豪、K. Ho、李溢琳、趙善德、梁俊仁",
-      "summary": "已知講座於2026-12-24再宣傳，新增現場遊戲贏智能投資平板及入場禮遇，日期地點費用未見變更；回報以合併新連結。",
+      "speakers": "陳刀仔、李聲揚、張建泰、黃偉豪、K. Ho",
+      "summary": "方德證券／方德智投免費實體投資講座，分享2027年攻守兼備的投資策略；現場設遊戲、禮品及開戶優惠。",
       "tags": [
         "產品推銷型",
         "免費",
         "實體",
-        "已知講座仍在宣傳"
+        "已知講座仍在宣傳",
+        "免費講座"
       ],
-      "timeLabel": "2027年1月9日（星期六）下午1時至4時（中午12時開始恭候）",
+      "timeLabel": "2027年1月9日（星期六）下午1時至4時",
       "title": "陳李張黃何：2027年宜守．宜攻策略",
       "topics": [
         "宏觀市場",
@@ -1148,9 +1155,11 @@
         "家族辦公室",
         "資產配置",
         "市場展望",
-        "股票"
+        "股票",
+        "基金",
+        "宏觀／市場展望"
       ],
-      "venue": "旺角帝京酒店6樓喜宴堂"
+      "venue": "旺角帝京酒店 6 樓喜宴堂"
     },
     {
       "changedNote": "費用有變",
@@ -2686,6 +2695,47 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1801065600000,
+      "feeLabel": "網上參加免費開放公眾；實體座位只限受邀嘉賓／高層並須審批",
+      "firstSeenAt": 1798268585072,
+      "format": "混合",
+      "id": 95,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798268585072,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "Canadian Chamber of Commerce Vietnam（支持機構）",
+          "url": "https://canchamvietnam.org/supporting-partner-the-13th-transpacific-entrepreneurial-conference/"
+        }
+      ],
+      "organizer": "CanChamHK 加拿大商會（香港）× Hong Kong-Canada Business Association (HKCBA)",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": null,
+      "summary": "探討加拿大與香港在全球分散投資中的資本流角色，涵蓋貿易投資機會、科技、財富管理；網上參加免費開放所有人，香港實體座位只限受邀者。",
+      "tags": [
+        "會員優先",
+        "實體邀請制"
+      ],
+      "timeLabel": "時間待公布",
+      "title": "The 13th TransPacific Entrepreneurial Conference: Capital Flows: Canada and Hong Kong as Key Players in Global Diversification",
+      "topics": [
+        "宏觀／市場展望",
+        "跨境資本",
+        "財富管理",
+        "全球分散投資"
+      ],
+      "venue": "香港實體（邀請制）及網上直播"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1801125000000,
       "eventStart": 1801097100000,
       "feeLabel": "非會員HK$8,700；會員價見原文",
@@ -2969,6 +3019,48 @@
         "AI"
       ],
       "venue": "香港會議展覽中心，灣仔博覽道1號"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1801648800000,
+      "eventStart": 1801531800000,
+      "feeLabel": "General Admission：US$0（須申請 Accelerate 通行證）",
+      "firstSeenAt": 1798268585072,
+      "format": "實體",
+      "id": 94,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798268585072,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Luma／Solana Accelerate Hong Kong",
+          "url": "https://luma.com/acc-hk?locale=zh-HK"
+        }
+      ],
+      "organizer": "Solana",
+      "organizerType": "加密貨幣",
+      "regDeadline": null,
+      "registrationUrl": "https://luma.com/acc-hk?locale=zh-HK",
+      "speakers": null,
+      "summary": "於 Consensus Hong Kong 2027 期間舉行，聚焦機構金融、鏈上資本、穩定幣、代幣化資產、人工智能及全球支付基建；須另行申請 Accelerate 通行證，與 Consensus 分開門票。",
+      "tags": [
+        "需申請通行證"
+      ],
+      "timeLabel": "2027年2月2日上午9:30至2月3日下午6:00",
+      "title": "Solana Accelerate Hong Kong",
+      "topics": [
+        "加密貨幣",
+        "機構金融",
+        "穩定幣",
+        "代幣化資產",
+        "人工智能",
+        "支付"
+      ],
+      "venue": "香港島（具體場地待公布）"
     },
     {
       "changedNote": null,
@@ -3526,6 +3618,24 @@
   ],
   "runs": [
     {
+      "finishedAt": 1798268585072,
+      "foundNew": 2,
+      "highlights": [
+        "【變更】陳李張黃何：2027年宜守．宜攻策略｜9/1（週六） 下午1:00｜方德證券／方德智投｜股票／ETF／基金｜免費入場｜實體（地點有變）",
+        "Solana Accelerate Hong Kong｜2/2（週二） 上午9:30｜Solana｜加密貨幣／機構金融／穩定幣｜General Admission：US$0（須申請 Accelerate 通行證）｜實體",
+        "The 13th TransPacific Entrepreneurial Conference: Capital Flows: Canada and Hong Kong as Key Players in Global Diversification｜28/1（週四） 上午12:00｜CanChamHK 加拿大商會（香港）× Hong Kong-Canada Business Association (HKCBA)｜宏觀／市場展望／跨境資本／財富管理｜網上參加免費開放公眾；實體座位只限受邀嘉賓／高層並須審批｜混合"
+      ],
+      "id": 16,
+      "lastActivityAt": 1798268585072,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 8,
+      "startedAt": 1798268346322,
+      "status": "done",
+      "summary": "今次 routine 檢查（2026-12-26下午）覆蓋17個來源：Instagram種子帳號、全港社交帖文搜尋、活動平台及主辦網站搜尋完成；新發現 Solana Accelerate Hong Kong 及 TransPacific Entrepreneurial Conference（網上免費），並覆核方德證券已知講座仍宣傳（地點資料更新）。限制：Meta廣告庫403未能查、6個種子Facebook專頁403未能逐帖讀、AAStocks Instagram官方帳號未核實、Instagram最新帖只到12-25，故無新發現不等於確無新宣傳。",
+      "updatedCount": 1
+    },
+    {
       "finishedAt": 1798257568470,
       "foundNew": 1,
       "highlights": [
@@ -3802,8 +3912,8 @@
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1798257568470,
-      "lastNote": "Facebook connector讀專頁回HTTP 403 Profile Not Accessible，讀不到公開媒體專頁timeline；social.search及web搜尋補查無新講座帖文，但不能確認覆蓋完整。",
+      "lastCheckedAt": 1798268585072,
+      "lastNote": "facebook-cli 讀 Page 回 HTTP 403 PROFILE_NOT_ACCESSIBLE，未能逐帖讀 timeline；改用 social.search 作者+關鍵字 since=2026-12-24 代替回傳0帖，0結果不代表無新帖，覆蓋不完整。",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -3812,8 +3922,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1798257568470,
-      "lastNote": "@hket_news自2026-12-25起共2帖（飲食/旅遊），無投資理財講座宣傳或已知講座變更。",
+      "lastCheckedAt": 1798268585072,
+      "lastNote": "@hket_news 查到12-24至12-25共6帖，全為生活/新聞，無講座宣傳；connector 最新帖只到12-25，未能確認12-26帖文。",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -3822,8 +3932,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1798257568470,
-      "lastNote": "專頁timeline不可讀（403）；補查只見已舉行講座報道，無新宣傳，不能確認完整。",
+      "lastCheckedAt": 1798268585072,
+      "lastNote": "Page timeline 403 讀不到；social.search 作者+關鍵字代替回傳0帖，不代表無新帖。",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -3832,8 +3942,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1798257568470,
-      "lastNote": "@etnet.hk自2026-12-25起共3帖/Reels（聖誕打卡/飲食），無講座宣傳。",
+      "lastCheckedAt": 1798268585072,
+      "lastNote": "@etnet.hk 查到12-24至12-25共12帖，全為節日/生活資訊，無講座宣傳；最新帖只到12-25。",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -3842,8 +3952,8 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1798257568470,
-      "lastNote": "FB handle未核實且connector讀不到專頁；補查搜尋無新宣傳帖文，不能確認完整。",
+      "lastCheckedAt": 1798268585072,
+      "lastNote": "主頁 handle 仍未能核實（未有估測）；social.search 作者篩選回傳0帖；已知01智勝講座未見種子專頁新帖。",
       "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
@@ -3852,8 +3962,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1798257568470,
-      "lastNote": "@hk01_hk自2026-12-25起共15帖全為新聞/娛樂，無講座宣傳；已知01智勝投資講座未見新帖或變更。",
+      "lastCheckedAt": 1798268585072,
+      "lastNote": "@hk01_hk 查到12-24至12-25共11帖，全為新聞，無講座宣傳；最新帖只到12-25。",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -3862,8 +3972,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1798257568470,
-      "lastNote": "專頁timeline不可讀（403）；補查搜尋無新講座宣傳，不能確認完整。",
+      "lastCheckedAt": 1798268585072,
+      "lastNote": "Page timeline 403 讀不到；social.search 作者+關鍵字代替回傳0帖，不代表無新帖。",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -3872,8 +3982,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1798257568470,
-      "lastNote": "@hkej1973自2026-12-25起1條Reel（企業AI訪問精華），無講座宣傳。",
+      "lastCheckedAt": 1798268585072,
+      "lastNote": "@hkej1973 查到12-24至12-25共4帖，全為專欄/訪問，無講座宣傳。",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -3882,8 +3992,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1798257568470,
-      "lastNote": "專頁timeline不可讀（403）；補查搜尋無新講座宣傳，不能確認完整。",
+      "lastCheckedAt": 1798268585072,
+      "lastNote": "Page timeline 403 讀不到；social.search 作者+關鍵字代替回傳0帖，不代表無新帖。",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -3892,8 +4002,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1798257568470,
-      "lastNote": "@businessfocus.io自2026-12-25起2帖財經/社會熱話，無講座宣傳。",
+      "lastCheckedAt": 1798268585072,
+      "lastNote": "@businessfocus.io 查到5帖（另聯乘帖），全為新聞/專欄，無講座宣傳。",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -3902,8 +4012,8 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1798257568470,
-      "lastNote": "專頁timeline不可讀（403）；web搜尋只見已知TC Sir講座（2027-01-16）仍在宣傳，資料一致無重要變更；不能確認FB覆蓋完整。",
+      "lastCheckedAt": 1798268585072,
+      "lastNote": "Page timeline 403 讀不到；關鍵字搜尋（含TC Sir/aacat）0帖。已知TC Sir講座2027-01-16仍在YouTube簡介宣傳，資料與已知一致無變更，但非Facebook原文。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
@@ -3912,8 +4022,8 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1798257568470,
-      "lastNote": "IG handle仍未核實，候選帳號經核實非官方，不猜測，無法檢查。",
+      "lastCheckedAt": 1798268585072,
+      "lastNote": "官方 handle 未能核實：account-search 候選均非官方帳號，未有估測，故未能檢查。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Instagram",
@@ -3922,8 +4032,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1798257496637,
-      "lastNote": "關鍵字搜尋公開索引未能取得香港投放廣告原文；直接讀取 Meta Ad Library 公開頁失敗（URL 解析失敗），無法在廣告庫介面內按香港地區逐個關鍵字核實廣告原文，未能確認有否新投放廣告，不應視為查無新廣告。",
+      "lastCheckedAt": 1798268525736,
+      "lastNote": "嘗試開啟 Meta Ad Library 公開入口回覆 HTTP 403 access denied，未能以香港投放地區及投資講座等關鍵字完成檢索，今次不能聲稱已查核廣告庫。",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -3932,8 +4042,8 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1798257496637,
-      "lastNote": "已用投資講座/財經講座/研討會/分享會/投資展望/市場展望/理財講座/webinar/seminar 等關鍵字及 site:facebook.com、site:instagram.com 限定搜尋公開帖文索引，只找到已知講座，未見重要變更新連結；限制：公開搜尋索引查閱，未能直接讀取原生搜尋全部帖文，覆蓋不完整。",
+      "lastCheckedAt": 1798268525736,
+      "lastNote": "已用 social.search since=2026-12-24 分開搜尋 Facebook 及 Instagram 多組關鍵字（投資講座、投資展望、理財、退休、加密貨幣、強積金、物業、保險、家族辦公室等），候選逐一開原文核實；未發現新的合資格講座，內部同事活動、海外/無香港關聯、資料不全者已排除；索引式搜尋非 exhaustive。",
       "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
@@ -3942,8 +4052,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1798257530496,
-      "lastNote": "以投資講座、理財講座、2027投資展望、加密貨幣/虛擬資產/強積金/家族辦公室、物業/按揭/退休等關鍵字搜尋並開啟香港活動列表覆核，未發現新上架合資格新講座；已知iGM講座日期地點未見重要變更。搜尋索引有延遲，未能保證即時上架未被索引活動全覆蓋。",
+      "lastCheckedAt": 1798268585072,
+      "lastNote": "以 Eventbrite 香港列表及 site 關鍵字搜尋，未發現符合準則仍可報名的新講座；索引搜尋非全站 exhaustive，未被索引活動可能遺漏。",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -3952,8 +4062,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1798257530496,
-      "lastNote": "搜尋Meetup、Accupass、EventX、Luma。Meetup/Accupass/EventX未見新合資格講座，已知講座未見重要變更；Luma發現1項未在已知清單的Hong Kong 2027 Venture Capital World Summit（索引約19日前抓取，未能證實今次新上架，屬新發現補錄）。",
+      "lastCheckedAt": 1798268585072,
+      "lastNote": "搜尋 Meetup 香港 investing/finance 及 Luma 香港投資/加密貨幣活動，發現 Solana Accelerate Hong Kong；定向邀約/審批活動未收錄。平台搜尋受索引限制，非 exhaustive。",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -3962,8 +4072,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1798257530496,
-      "lastNote": "多組關鍵字搜尋銀行、證券、基金、保險、交易所、專業團體及課程機構網站，未發現合資格新講座或已知講座重要變更；結果多為已知講座、已舉行、長期課程、會員/客戶限定或欠具體日期。已知ULI講座主辦網站連結供合併。",
+      "lastCheckedAt": 1798268585072,
+      "lastNote": "中英文搜尋2027投資展望及銀行/證券/基金/保險/課程機構網站；發現 TransPacific Entrepreneurial Conference（網上免費開放）。只限成員/學生/資深人員活動未收錄；HFA香港研討會未能確認公眾可報名、HKIOD講座日期抽取不到，均未回報。索引搜尋非 exhaustive。",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
