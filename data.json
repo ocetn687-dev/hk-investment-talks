@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T07:06:47.242467Z",
+  "updatedAt": "2026-12-26T01:01:02.963663Z",
   "seminars": [
     {
       "changedNote": null,
@@ -1253,6 +1253,45 @@
         "港美股"
       ],
       "venue": "尖沙咀美麗華酒店"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799483400000,
+      "eventStart": 1799474400000,
+      "feeLabel": null,
+      "firstSeenAt": 1798246773070,
+      "format": "實體",
+      "id": 92,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798246773070,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "FSM Global HK / Fundsupermart Hong Kong",
+          "url": "https://secure.fundsupermart.com.hk/fsm/article/view/rcms414440?locale=en_us"
+        }
+      ],
+      "organizer": "FSM Global HK（iFAST FINANCIAL (HK) LIMITED）",
+      "organizerType": "基金公司",
+      "regDeadline": null,
+      "registrationUrl": "https://secure.fundsupermart.com.hk/fsm/article/view/rcms414440?locale=en_us",
+      "speakers": "Jackson Chan（General Manager, FSM Global HK）；Derrick Li（Senior Research Analyst, FSM Global HK）；Kenny Chang（Vice President, Sales and Marketing, CSOP Asset Management）；Polly Yeung（ETF Sales, Global X ETFs HK, Mirae Asset Global Investments）；Davy Yuen（Head of Wholesale HK, Nomura Asset Management）",
+      "summary": "探討2027年AI投資盈利考驗、高息環境下具潛力市場、債券避險角色及ETF資產配置機會。與已知1月16日iFAST場日期不同，屬同一系列不同場次。",
+      "tags": [],
+      "timeLabel": "2027年1月9日（星期六）下午2:00–4:30（下午1:30開始登記）",
+      "title": "FSM Global HK “What & Where to Invest 2027” Seminar",
+      "topics": [
+        "市場展望",
+        "ETF",
+        "債券",
+        "AI投資",
+        "資產配置"
+      ],
+      "venue": "Regency Ballroom, Hyatt Regency Hong Kong, Tsim Sha Tsui, 18 Hanoi Road, Tsim Sha Tsui, Kowloon"
     },
     {
       "changedNote": null,
@@ -3446,6 +3485,22 @@
   ],
   "runs": [
     {
+      "finishedAt": 1798246839559,
+      "foundNew": 1,
+      "highlights": [
+        "FSM Global HK “What & Where to Invest 2027” Seminar｜9/1（週六） 下午2:00｜FSM Global HK（iFAST FINANCIAL (HK) LIMITED）｜市場展望／ETF／債券｜實體"
+      ],
+      "id": 14,
+      "lastActivityAt": 1798246839559,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 7,
+      "startedAt": 1798246639902,
+      "status": "done",
+      "summary": "今次日常檢查覆蓋17個來源：活動平台及主辦網站、全港公開帖文搜尋、種子媒體Instagram（HKET、etnet、HK01、HKEJ、Business Focus）均已查，發現1項新講座FSM Global HK「What & Where to Invest 2027」2027年1月9日場（與已知1月16日iFAST場為不同場次）。已知講座仍在宣傳者未見日期、地點、費用或截止重要變更。限制：Meta廣告庫回HTTP 403未能讀取，廣告投放型講座可能漏檢；種子媒體Facebook專頁connector回403、HK01 FB handle未核實，只能以語意搜尋補位，非完整timeline；AAStocks Instagram handle未核實今次未查。公開帖文及活動平台搜尋屬索引式，未被索引或只以圖片海報宣傳者可能漏檢。",
+      "updatedCount": 0
+    },
+    {
       "finishedAt": 1798182193105,
       "foundNew": 1,
       "highlights": [
@@ -3689,8 +3744,8 @@
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1798182193105,
-      "lastNote": "facebook-cli profile info @hketpage回403 Profile Not Accessible，專頁timeline讀不到；social.search補查只見日常市況節目帖文，無講座帖文，覆蓋不完整，不能確認無遺漏。",
+      "lastCheckedAt": 1798246839559,
+      "lastNote": "facebook connector對@hketpage回HTTP 403 Profile Not Accessible；social.search語意搜尋補位只見非講座帖，非完整timeline，不能確認無遺漏。",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -3699,8 +3754,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1798182193105,
-      "lastNote": "讀@hket_news 2026-12-23至24最近5帖均為新聞/生活，無講座宣傳；關鍵字補查亦無。只讀最近一頁。",
+      "lastCheckedAt": 1798246839559,
+      "lastNote": "讀@hket_news 2026-12-23後10帖，無投資理財講座宣傳。",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -3709,8 +3764,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1798182193105,
-      "lastNote": "專頁timeline經connector讀不到（403限制）；搜尋無etnet講座帖文，覆蓋不完整。",
+      "lastCheckedAt": 1798246839559,
+      "lastNote": "@etnet.com.hk HTTP 403 Profile Not Accessible；語意搜尋未見講座帖，覆蓋不完整。",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -3719,8 +3774,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1798182193105,
-      "lastNote": "讀@etnet.hk 2026-12-24最近7帖均為生活/聖誕帖文，無投資講座宣傳。",
+      "lastCheckedAt": 1798246839559,
+      "lastNote": "讀@etnet.hk 2026-12-23後13帖，無講座報名宣傳。",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -3729,8 +3784,8 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1798182193105,
-      "lastNote": "主專頁handle未核實、connector讀不到timeline；搜尋找到Money Flow財策薈宣傳01智勝講座帖文已核實合併，未能直接查主專頁。",
+      "lastCheckedAt": 1798246839559,
+      "lastNote": "FB主頁handle未核實無法以connector讀取；語意搜尋未見投資講座新帖，覆蓋不完整。",
       "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
@@ -3739,8 +3794,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1798182193105,
-      "lastNote": "核實@hk01_hk 01智勝講座帖文並讀最近帖文，無新講座；發帖量大只讀最近數帖加關鍵字搜尋，覆蓋部分。",
+      "lastCheckedAt": 1798246839559,
+      "lastNote": "讀@hk01_hk 2026-12-23後14帖，無投資講座宣傳，未見01智勝再宣傳。",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -3749,8 +3804,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1798182193105,
-      "lastNote": "專頁timeline經connector讀不到（403限制）；搜尋無信報講座帖文，覆蓋不完整。",
+      "lastCheckedAt": 1798246839559,
+      "lastNote": "@hongkongeconomicjournal HTTP 403 Profile Not Accessible；語意搜尋無結果，非完整查閱。",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -3759,8 +3814,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1798182193105,
-      "lastNote": "讀@hkej1973 2026-12-23至24最近4帖均為專欄/新聞，無講座宣傳。",
+      "lastCheckedAt": 1798246839559,
+      "lastNote": "讀@hkej1973 2026-12-23後11帖，全為專欄新聞，無講座宣傳。",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -3769,8 +3824,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1798182193105,
-      "lastNote": "專頁timeline經connector讀不到（403限制）；搜尋無講座帖文，覆蓋不完整。",
+      "lastCheckedAt": 1798246839559,
+      "lastNote": "@businessfocus.io HTTP 403 Profile Not Accessible；語意搜尋無結果，覆蓋不完整。",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -3779,8 +3834,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1798182193105,
-      "lastNote": "讀@businessfocus.io 2026-12-23至24最近7帖均為新聞/專欄，無講座宣傳。",
+      "lastCheckedAt": 1798246839559,
+      "lastNote": "讀@businessfocus.io 2026-12-23後12帖，只有投資專欄，無具體講座場次。",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -3789,9 +3844,9 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1798182193105,
-      "lastNote": "搜尋找到TC Sir講座帖文並開原文核實（已知，未見變更）；其餘為日常直播已排除。timeline本身讀不到，靠搜尋補查。",
-      "lastStatus": "ok",
+      "lastCheckedAt": 1798246839559,
+      "lastNote": "@AAStocks.com.Limited HTTP 403 Profile Not Accessible；語意搜尋未見FB講座新帖，覆蓋不完整。已知TC Sir講座未見變更跡象。",
+      "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
       "url": null
@@ -3799,9 +3854,9 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1798182193105,
-      "lastNote": "handle未核實，候選帳戶非官方專頁未猜測採用；搜尋無IG講座帖文，今次未能查此來源。",
-      "lastStatus": "failed",
+      "lastCheckedAt": 1798246839559,
+      "lastNote": "IG handle未核實，今次未查，不臆測帳號。",
+      "lastStatus": "skipped",
       "name": "AAStocks",
       "platform": "Instagram",
       "url": null
@@ -3809,8 +3864,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1798182125478,
-      "lastNote": "以香港地區關鍵字「投資講座」試開 facebook.com/ads/library，browser.open 回 HTTP 403 access denied，未能讀取任何廣告內容；其餘關鍵字亦因同一存取限制未能查核。不可視為查晒或無新廣告。",
+      "lastCheckedAt": 1798246805433,
+      "lastNote": "開啟 facebook.com/ads/library 以香港及「投資講座」搜尋回傳 HTTP 403 access denied，無法讀取廣告庫；其餘關鍵字未能在庫內逐一搜尋，今次廣告覆蓋為零，不代表無新投放。",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -3819,8 +3874,8 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1798182125478,
-      "lastNote": "用 social.search（2026-12-01起多組關鍵字）及 browser.search 補搜並開原文核實。新發現輝立証券2027-01-30講座；方德2027-01-09已知仍宣傳。已排除已舉行、台灣主辦無香港針對證據、招募型無場次及長期課程招生。溫傑帖文疑涉2027-01-27保誠MPF講座但原文無日期地點費用、未能核實未收錄，建議下次覆核。索引式搜尋非窮盡。",
+      "lastCheckedAt": 1798246805433,
+      "lastNote": "social.search since=2026-12-23 多組關鍵字（投資講座、投資展望、理財、港美股、退休、加密貨幣、MPF、物業按揭、ETF、家族辦公室等）逐個核實；多為已知講座仍在宣傳且未見重要變更，或內部/海外/日常直播/課程銷售排除。一項交友金錢觀活動屬戀愛活動而非投資理財講座，未收錄。",
       "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
@@ -3829,8 +3884,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1798182125478,
-      "lastNote": "以Eventbrite Hong Kong investment seminar、site:eventbrite.hk投資講座等搜尋並開啟香港活動列表核查；未發現2026-12-25或之後公眾可報名新投資理財講座，結果多為已結束、海外、非投資或邀請制。",
+      "lastCheckedAt": 1798246773070,
+      "lastNote": "site:eventbrite.hk等查詢；多為已過期、非投資或海外，未發現2026-12-26之後新發布公眾可報名香港投資講座。",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -3839,8 +3894,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1798182125478,
-      "lastNote": "搜尋Meetup Hong Kong investing/finance及Luma香港投資活動；只見已知MOTIVATE場次、創業/社交聚會及新加坡實體活動，未發現新的香港公眾投資理財講座。",
+      "lastCheckedAt": 1798246773070,
+      "lastNote": "Meetup/Luma查詢；主要為已知MOTIVATE、亞洲金融論壇、Consensus或邀請制活動，未發現新公眾講座。",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -3849,8 +3904,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1798182125478,
-      "lastNote": "搜尋銀行證券基金保險課程機構2027投資/市場展望等活動並開原文核實，未發現符合公眾報名準則新場次：HFA Symposium只限業界高層、Marketing Society非會員只限資深營銷人員、Fitch限制核准參與者、Family Office Gala邀請制，均排除；HKIoD官方頁無具體日期不回報。另核實已知ULI費用及截止供合併。索引式搜尋非窮盡。",
+      "lastCheckedAt": 1798246773070,
+      "lastNote": "查銀行證券基金保險主辦網站；核實FSM Global HK 2027-01-09新場，其他多為已知或長期課程/純報告。",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
