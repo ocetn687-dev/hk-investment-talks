@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T01:01:02.963663Z",
+  "updatedAt": "2026-12-26T04:01:40.947036Z",
   "seminars": [
     {
       "changedNote": null,
@@ -2023,14 +2023,14 @@
       "claimWarning": false,
       "eventEnd": 1800442800000,
       "eventStart": 1800435600000,
-      "feeLabel": "會員 HK$180；非會員 HK$380",
+      "feeLabel": "會員 HKD 180；非會員 HKD 380（包茶點）",
       "firstSeenAt": 1797994408853,
       "format": "實體",
       "id": 34,
       "isFree": false,
       "language": null,
-      "lastChangedAt": 1798182125478,
-      "lastSeenAt": 1798182125478,
+      "lastChangedAt": 1798257530496,
+      "lastSeenAt": 1798257530496,
       "links": [
         {
           "platform": "主辦網站",
@@ -2041,26 +2041,27 @@
       ],
       "organizer": "ULI Hong Kong",
       "organizerType": "專業團體",
-      "regDeadline": 1800287999000,
+      "regDeadline": 1800230400000,
       "registrationUrl": "https://hongkong.uli.org/events/detail/2710BC93-28CD-403E-B027-7B7E3C6ADC11/",
-      "speakers": "Winsze Chung、Mark Cooper、Doreen Yu、Don Taylor",
-      "summary": "ULI與PwC發布2027年亞太房地產新興趨勢報告，討論香港及區內房地產資本流向與投資機會；此為已知講座，今次核實官方費用及1月18日報名截止。",
+      "speakers": "Winsze Chung、Mark Cooper、Doreen Yu、Don Taylor、Ms. Li",
+      "summary": "ULI 與 PwC《Emerging Trends in Real Estate Asia Pacific 2027》香港發布會，探討2027年亞太房地產資本流向及香港市場展望，並設專題討論及交流環節。",
       "tags": [
         "會員優先",
         "報告發布",
         "會員優惠",
         "非會員可報名"
       ],
-      "timeLabel": "下午5:00–7:00",
+      "timeLabel": "2027年1月20日下午5時至7時（下午5時登記，4時50分開門）",
       "title": "ULI Hong Kong: Emerging Trends in Real Estate Asia Pacific 2027 - Hong Kong Launch",
       "topics": [
         "物業",
         "市場展望",
         "亞太房地產",
         "物業投資展望",
-        "資產配置"
+        "資產配置",
+        "宏觀／市場展望"
       ],
-      "venue": "Blueprint – Two Taikoo Place, 3/F, Two Taikoo Place, 979 King's Road, Quarry Bay, Hong Kong"
+      "venue": "The Dock - 4/F, Two Taikoo Place（原文只明示 networking cocktails 於此舉行；主會場完整地址未明示）"
     },
     {
       "changedNote": null,
@@ -3210,6 +3211,46 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1804586400000,
+      "eventStart": 1804568400000,
+      "feeLabel": "General Admission：12 GBP",
+      "firstSeenAt": 1798257530496,
+      "format": "實體",
+      "id": 93,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798257530496,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Venture Capital World Summit（Luma）",
+          "url": "https://luma.com/3j6wuyop"
+        }
+      ],
+      "organizer": "Venture Capital World Summit",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://luma.com/3j6wuyop",
+      "speakers": null,
+      "summary": "Venture Capital World Summit 世界系列投資會議香港站，面向投資者與被投資企業，協助企業接觸資本及國際發展機會，公眾可購票參加。搜尋索引顯示約19日前已被抓取，未能證實屬今次新上架，屬今次新發現補錄。",
+      "tags": [
+        "收費",
+        "活動平台"
+      ],
+      "timeLabel": "2027年3月9日下午1時至6時",
+      "title": "Hong Kong 2027 Venture Capital World Summit",
+      "topics": [
+        "創業投資",
+        "資本市場",
+        "投資會議"
+      ],
+      "venue": "The Executive Centre - Two Pacific Place, Level 35, Two Pacific Place 88, Queensway, Admiralty, Hong Kong"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1804923000000,
       "eventStart": 1804919400000,
       "feeLabel": "免費（電話登記）",
@@ -3485,6 +3526,23 @@
   ],
   "runs": [
     {
+      "finishedAt": 1798257568470,
+      "foundNew": 1,
+      "highlights": [
+        "Hong Kong 2027 Venture Capital World Summit｜9/3（週二） 下午1:00｜Venture Capital World Summit｜創業投資／資本市場／投資會議｜General Admission：12 GBP｜實體",
+        "【變更】ULI Hong Kong: Emerging Trends in Real Estate Asia Pacific 2027 - Hong Kong Launch｜20/1（週三） 下午5:00｜ULI Hong Kong｜物業／宏觀／市場展望／資產配置｜會員 HKD 180；非會員 HKD 380（包茶點）｜實體（地點有變、費用有變、報名截止有變）"
+      ],
+      "id": 15,
+      "lastActivityAt": 1798257568470,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 8,
+      "startedAt": 1798257386778,
+      "status": "done",
+      "summary": "今次日常檢查覆蓋17個啟用來源：10個ok、7個failed。今次新發現1項（Luma上的Hong Kong 2027 Venture Capital World Summit，2027-03-09，索引約19日前抓取，未能證實屬今次新上架，屬新發現補錄），另合併已知ULI講座主辦網站連結並更新其地點/費用/報名截止資料。限制：Meta廣告庫未能開啟核實（failed）；6個種子媒體Facebook專頁timeline不可讀（403）只以搜尋補查；AAStocks Instagram handle未核實；Facebook/Instagram全港搜尋及活動平台/主辦網站為公開索引查閱，覆蓋不完整，即時上架未被索引的宣傳可能漏檢。已覆核已知未舉行講座，未見其他重要變更。",
+      "updatedCount": 1
+    },
+    {
       "finishedAt": 1798246839559,
       "foundNew": 1,
       "highlights": [
@@ -3744,8 +3802,8 @@
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1798246839559,
-      "lastNote": "facebook connector對@hketpage回HTTP 403 Profile Not Accessible；social.search語意搜尋補位只見非講座帖，非完整timeline，不能確認無遺漏。",
+      "lastCheckedAt": 1798257568470,
+      "lastNote": "Facebook connector讀專頁回HTTP 403 Profile Not Accessible，讀不到公開媒體專頁timeline；social.search及web搜尋補查無新講座帖文，但不能確認覆蓋完整。",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -3754,8 +3812,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1798246839559,
-      "lastNote": "讀@hket_news 2026-12-23後10帖，無投資理財講座宣傳。",
+      "lastCheckedAt": 1798257568470,
+      "lastNote": "@hket_news自2026-12-25起共2帖（飲食/旅遊），無投資理財講座宣傳或已知講座變更。",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -3764,8 +3822,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1798246839559,
-      "lastNote": "@etnet.com.hk HTTP 403 Profile Not Accessible；語意搜尋未見講座帖，覆蓋不完整。",
+      "lastCheckedAt": 1798257568470,
+      "lastNote": "專頁timeline不可讀（403）；補查只見已舉行講座報道，無新宣傳，不能確認完整。",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -3774,8 +3832,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1798246839559,
-      "lastNote": "讀@etnet.hk 2026-12-23後13帖，無講座報名宣傳。",
+      "lastCheckedAt": 1798257568470,
+      "lastNote": "@etnet.hk自2026-12-25起共3帖/Reels（聖誕打卡/飲食），無講座宣傳。",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -3784,8 +3842,8 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1798246839559,
-      "lastNote": "FB主頁handle未核實無法以connector讀取；語意搜尋未見投資講座新帖，覆蓋不完整。",
+      "lastCheckedAt": 1798257568470,
+      "lastNote": "FB handle未核實且connector讀不到專頁；補查搜尋無新宣傳帖文，不能確認完整。",
       "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
@@ -3794,8 +3852,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1798246839559,
-      "lastNote": "讀@hk01_hk 2026-12-23後14帖，無投資講座宣傳，未見01智勝再宣傳。",
+      "lastCheckedAt": 1798257568470,
+      "lastNote": "@hk01_hk自2026-12-25起共15帖全為新聞/娛樂，無講座宣傳；已知01智勝投資講座未見新帖或變更。",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -3804,8 +3862,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1798246839559,
-      "lastNote": "@hongkongeconomicjournal HTTP 403 Profile Not Accessible；語意搜尋無結果，非完整查閱。",
+      "lastCheckedAt": 1798257568470,
+      "lastNote": "專頁timeline不可讀（403）；補查搜尋無新講座宣傳，不能確認完整。",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -3814,8 +3872,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1798246839559,
-      "lastNote": "讀@hkej1973 2026-12-23後11帖，全為專欄新聞，無講座宣傳。",
+      "lastCheckedAt": 1798257568470,
+      "lastNote": "@hkej1973自2026-12-25起1條Reel（企業AI訪問精華），無講座宣傳。",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -3824,8 +3882,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1798246839559,
-      "lastNote": "@businessfocus.io HTTP 403 Profile Not Accessible；語意搜尋無結果，覆蓋不完整。",
+      "lastCheckedAt": 1798257568470,
+      "lastNote": "專頁timeline不可讀（403）；補查搜尋無新講座宣傳，不能確認完整。",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -3834,8 +3892,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1798246839559,
-      "lastNote": "讀@businessfocus.io 2026-12-23後12帖，只有投資專欄，無具體講座場次。",
+      "lastCheckedAt": 1798257568470,
+      "lastNote": "@businessfocus.io自2026-12-25起2帖財經/社會熱話，無講座宣傳。",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -3844,8 +3902,8 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1798246839559,
-      "lastNote": "@AAStocks.com.Limited HTTP 403 Profile Not Accessible；語意搜尋未見FB講座新帖，覆蓋不完整。已知TC Sir講座未見變更跡象。",
+      "lastCheckedAt": 1798257568470,
+      "lastNote": "專頁timeline不可讀（403）；web搜尋只見已知TC Sir講座（2027-01-16）仍在宣傳，資料一致無重要變更；不能確認FB覆蓋完整。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
@@ -3854,9 +3912,9 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1798246839559,
-      "lastNote": "IG handle未核實，今次未查，不臆測帳號。",
-      "lastStatus": "skipped",
+      "lastCheckedAt": 1798257568470,
+      "lastNote": "IG handle仍未核實，候選帳號經核實非官方，不猜測，無法檢查。",
+      "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Instagram",
       "url": null
@@ -3864,8 +3922,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1798246805433,
-      "lastNote": "開啟 facebook.com/ads/library 以香港及「投資講座」搜尋回傳 HTTP 403 access denied，無法讀取廣告庫；其餘關鍵字未能在庫內逐一搜尋，今次廣告覆蓋為零，不代表無新投放。",
+      "lastCheckedAt": 1798257496637,
+      "lastNote": "關鍵字搜尋公開索引未能取得香港投放廣告原文；直接讀取 Meta Ad Library 公開頁失敗（URL 解析失敗），無法在廣告庫介面內按香港地區逐個關鍵字核實廣告原文，未能確認有否新投放廣告，不應視為查無新廣告。",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -3874,8 +3932,8 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1798246805433,
-      "lastNote": "social.search since=2026-12-23 多組關鍵字（投資講座、投資展望、理財、港美股、退休、加密貨幣、MPF、物業按揭、ETF、家族辦公室等）逐個核實；多為已知講座仍在宣傳且未見重要變更，或內部/海外/日常直播/課程銷售排除。一項交友金錢觀活動屬戀愛活動而非投資理財講座，未收錄。",
+      "lastCheckedAt": 1798257496637,
+      "lastNote": "已用投資講座/財經講座/研討會/分享會/投資展望/市場展望/理財講座/webinar/seminar 等關鍵字及 site:facebook.com、site:instagram.com 限定搜尋公開帖文索引，只找到已知講座，未見重要變更新連結；限制：公開搜尋索引查閱，未能直接讀取原生搜尋全部帖文，覆蓋不完整。",
       "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
@@ -3884,8 +3942,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1798246773070,
-      "lastNote": "site:eventbrite.hk等查詢；多為已過期、非投資或海外，未發現2026-12-26之後新發布公眾可報名香港投資講座。",
+      "lastCheckedAt": 1798257530496,
+      "lastNote": "以投資講座、理財講座、2027投資展望、加密貨幣/虛擬資產/強積金/家族辦公室、物業/按揭/退休等關鍵字搜尋並開啟香港活動列表覆核，未發現新上架合資格新講座；已知iGM講座日期地點未見重要變更。搜尋索引有延遲，未能保證即時上架未被索引活動全覆蓋。",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -3894,8 +3952,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1798246773070,
-      "lastNote": "Meetup/Luma查詢；主要為已知MOTIVATE、亞洲金融論壇、Consensus或邀請制活動，未發現新公眾講座。",
+      "lastCheckedAt": 1798257530496,
+      "lastNote": "搜尋Meetup、Accupass、EventX、Luma。Meetup/Accupass/EventX未見新合資格講座，已知講座未見重要變更；Luma發現1項未在已知清單的Hong Kong 2027 Venture Capital World Summit（索引約19日前抓取，未能證實今次新上架，屬新發現補錄）。",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -3904,8 +3962,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1798246773070,
-      "lastNote": "查銀行證券基金保險主辦網站；核實FSM Global HK 2027-01-09新場，其他多為已知或長期課程/純報告。",
+      "lastCheckedAt": 1798257530496,
+      "lastNote": "多組關鍵字搜尋銀行、證券、基金、保險、交易所、專業團體及課程機構網站，未發現合資格新講座或已知講座重要變更；結果多為已知講座、已舉行、長期課程、會員/客戶限定或欠具體日期。已知ULI講座主辦網站連結供合併。",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
