@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T01:04:47.811639Z",
+  "updatedAt": "2026-12-27T04:03:19.943197Z",
   "seminars": [
     {
       "changedNote": null,
@@ -381,14 +381,14 @@
       "claimWarning": false,
       "eventEnd": 1798952400000,
       "eventStart": 1798941600000,
-      "feeLabel": "免費（名額30位）",
+      "feeLabel": "免費入場，名額30位",
       "firstSeenAt": 1798080877035,
       "format": "實體",
       "id": 69,
       "isFree": true,
-      "language": null,
-      "lastChangedAt": 1798095602419,
-      "lastSeenAt": 1798095602419,
+      "language": "廣東話",
+      "lastChangedAt": 1798344144000,
+      "lastSeenAt": 1798344144000,
       "links": [
         {
           "platform": "Instagram",
@@ -401,20 +401,26 @@
           "postType": "帖文",
           "sourceName": "安樂窩｜退休及家庭保障",
           "url": "https://www.facebook.com/61597991489802/posts/pfbid02xbtE7Vh4xkAoifw2GJDAJ66UBxpoy6mgti2vvciScAdFMvrYoKxNtfmNuV7M4dL8l/"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "安樂窩｜退休及家庭保障",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02xbtE7Vh4xkAoifw2GJDAJ66UBxpoy6mgti2vvciScAdFMvrYoKxNtfmNuV7M4dL8l&id=61597991489802"
         }
       ],
       "organizer": "安樂窩｜退休及家庭保障",
       "organizerType": "其他",
       "regDeadline": null,
       "registrationUrl": "https://wa.me/85254891594?text=%E6%88%91%E6%83%B3%E5%A0%B1%E5%90%8D1%E6%9C%883%E6%97%A5%E5%AE%89%E6%A8%82%E7%AA%A9%E9%80%80%E4%BC%91%E8%AC%9B%E5%BA%A7",
-      "speakers": "游紹揚律師（周啟邦律師事務所）",
-      "summary": "長者退休理財講座，講清長生津申請與資產審查、香港年金建立終身穩定收入，及律師分享平安紙、持久授權書與資產傳承。資料與已知一致，無變更。",
+      "speakers": "游紹揚律師",
+      "summary": "12月24日帖文仍在宣傳，日期時間與已知記錄一致，未見重要變更。",
       "tags": [
         "長者",
         "產品推銷型（香港年金）",
         "免費"
       ],
-      "timeLabel": "2027年1月3日 10:00–13:00",
+      "timeLabel": "2027年1月3日（星期日）上午10:00至下午1:00",
       "title": "退休後，點先有穩定收入？（長者退休理財講座）",
       "topics": [
         "退休",
@@ -423,9 +429,10 @@
         "長生津",
         "香港年金",
         "平安紙",
-        "資產傳承"
+        "資產傳承",
+        "年金"
       ],
-      "venue": "尖沙咀港威大廈（確實樓層及房間將於報名成功後以WhatsApp通知）"
+      "venue": "尖沙咀港威大廈（確實樓層及房間報名成功後通知）"
     },
     {
       "changedNote": null,
@@ -1132,9 +1139,9 @@
       "format": "實體",
       "id": 6,
       "isFree": true,
-      "language": null,
-      "lastChangedAt": 1798268525736,
-      "lastSeenAt": 1798268525736,
+      "language": "廣東話",
+      "lastChangedAt": 1798344144000,
+      "lastSeenAt": 1798344144000,
       "links": [
         {
           "platform": "Facebook",
@@ -1184,7 +1191,7 @@
       "regDeadline": null,
       "registrationUrl": "https://forms.gle/Cb2yzD8QZ5bK6zWw5",
       "speakers": "陳刀仔、李聲揚、張建泰、黃偉豪、K. Ho",
-      "summary": "方德證券／方德智投免費實體投資講座，分享2027年攻守兼備的投資策略；現場設遊戲、禮品及開戶優惠。",
+      "summary": "12月24日新帖文仍在宣傳，日期、地點、費用與已知記錄一致，未見重要變更。",
       "tags": [
         "產品推銷型",
         "免費",
@@ -1204,9 +1211,10 @@
         "市場展望",
         "股票",
         "基金",
-        "宏觀／市場展望"
+        "宏觀／市場展望",
+        "宏觀"
       ],
-      "venue": "旺角帝京酒店 6 樓喜宴堂"
+      "venue": "旺角帝京酒店6樓喜宴堂"
     },
     {
       "changedNote": "費用有變",
@@ -1322,7 +1330,7 @@
       "isFree": null,
       "language": null,
       "lastChangedAt": null,
-      "lastSeenAt": 1798246773070,
+      "lastSeenAt": 1798344156428,
       "links": [
         {
           "platform": "主辦網站",
@@ -1335,17 +1343,20 @@
       "organizerType": "基金公司",
       "regDeadline": null,
       "registrationUrl": "https://secure.fundsupermart.com.hk/fsm/article/view/rcms414440?locale=en_us",
-      "speakers": "Jackson Chan（General Manager, FSM Global HK）；Derrick Li（Senior Research Analyst, FSM Global HK）；Kenny Chang（Vice President, Sales and Marketing, CSOP Asset Management）；Polly Yeung（ETF Sales, Global X ETFs HK, Mirae Asset Global Investments）；Davy Yuen（Head of Wholesale HK, Nomura Asset Management）",
-      "summary": "探討2027年AI投資盈利考驗、高息環境下具潛力市場、債券避險角色及ETF資產配置機會。與已知1月16日iFAST場日期不同，屬同一系列不同場次。",
+      "speakers": "Jackson Chan、Derrick Li",
+      "summary": "主辦網站仍在宣傳，日期時間地點與已知一致，無重要變更，新增主辦網站連結供合併。",
       "tags": [],
-      "timeLabel": "2027年1月9日（星期六）下午2:00–4:30（下午1:30開始登記）",
+      "timeLabel": "2027年1月9日（星期六）下午2:00–4:30",
       "title": "FSM Global HK “What & Where to Invest 2027” Seminar",
       "topics": [
         "市場展望",
         "ETF",
         "債券",
         "AI投資",
-        "資產配置"
+        "資產配置",
+        "宏觀／市場展望",
+        "股票",
+        "基金"
       ],
       "venue": "Regency Ballroom, Hyatt Regency Hong Kong, Tsim Sha Tsui, 18 Hanoi Road, Tsim Sha Tsui, Kowloon"
     },
@@ -2078,9 +2089,9 @@
       "venue": "HKGCC Theatre, 22/F United Centre"
     },
     {
-      "changedNote": null,
+      "changedNote": "地點有變",
       "claimWarning": false,
-      "eventEnd": null,
+      "eventEnd": 1800338400000,
       "eventStart": 1800334800000,
       "feeLabel": "免費",
       "firstSeenAt": 1797995320235,
@@ -2088,8 +2099,8 @@
       "id": 59,
       "isFree": true,
       "language": null,
-      "lastChangedAt": null,
-      "lastSeenAt": 1797995320235,
+      "lastChangedAt": 1798344156428,
+      "lastSeenAt": 1798344156428,
       "links": [
         {
           "platform": "主辦網站",
@@ -2101,16 +2112,20 @@
       "organizer": "HKU SPACE",
       "organizerType": "課程機構",
       "regDeadline": null,
-      "registrationUrl": null,
-      "speakers": null,
-      "summary": "家族辦公室文憑簡介會。",
-      "tags": [],
-      "timeLabel": null,
+      "registrationUrl": "https://hkuspace.hku.hk/event/20270119/postgraduate-diploma-in-family-office-and-succession-management-online-information-seminar-19-jan-2027",
+      "speakers": "Ms Teresa Wong (Programme Director, HKU SPACE)",
+      "summary": "HKU SPACE家族辦公室及傳承管理深造文憑網上簡介會，與已知同日同時Family Office Succession Online Seminar為同一場，合併連結。",
+      "tags": [
+        "課程銷售型",
+        "簡介會"
+      ],
+      "timeLabel": "2027年1月19日（星期二）下午1:00–2:00",
       "title": "Family Office Succession Online Seminar",
       "topics": [
-        "家族辦公室"
+        "家族辦公室",
+        "財富傳承"
       ],
-      "venue": "Zoom"
+      "venue": "網上（Zoom）"
     },
     {
       "changedNote": null,
@@ -2151,18 +2166,18 @@
       "venue": "香港會議展覽中心，灣仔博覽道1號（Meetup 列示 Hkcec, 1號 Expo Dr, Wan Chai）"
     },
     {
-      "changedNote": "地點有變、費用有變、報名截止有變",
+      "changedNote": "地點有變、費用有變",
       "claimWarning": false,
       "eventEnd": 1800442800000,
       "eventStart": 1800435600000,
-      "feeLabel": "會員 HKD 180；非會員 HKD 380（包茶點）",
+      "feeLabel": "會員 HK$180／非會員 HK$380",
       "firstSeenAt": 1797994408853,
       "format": "實體",
       "id": 34,
       "isFree": false,
       "language": null,
-      "lastChangedAt": 1798257530496,
-      "lastSeenAt": 1798257530496,
+      "lastChangedAt": 1798344156428,
+      "lastSeenAt": 1798344156428,
       "links": [
         {
           "platform": "主辦網站",
@@ -2175,15 +2190,16 @@
       "organizerType": "專業團體",
       "regDeadline": 1800230400000,
       "registrationUrl": "https://hongkong.uli.org/events/detail/2710BC93-28CD-403E-B027-7B7E3C6ADC11/",
-      "speakers": "Winsze Chung、Mark Cooper、Doreen Yu、Don Taylor、Ms. Li",
-      "summary": "ULI 與 PwC《Emerging Trends in Real Estate Asia Pacific 2027》香港發布會，探討2027年亞太房地產資本流向及香港市場展望，並設專題討論及交流環節。",
+      "speakers": "Mark Cooper, ULI Asia Pacific；Winsze Chung, Taikoo Place",
+      "summary": "與已知日期時間一致，覆核得費用及報名截止2027-01-18供更新。",
       "tags": [
         "會員優先",
         "報告發布",
         "會員優惠",
-        "非會員可報名"
+        "非會員可報名",
+        "會員優先定價，公眾可報名"
       ],
-      "timeLabel": "2027年1月20日下午5時至7時（下午5時登記，4時50分開門）",
+      "timeLabel": "2027年1月20日下午5:00–7:00",
       "title": "ULI Hong Kong: Emerging Trends in Real Estate Asia Pacific 2027 - Hong Kong Launch",
       "topics": [
         "物業",
@@ -2193,7 +2209,7 @@
         "資產配置",
         "宏觀／市場展望"
       ],
-      "venue": "The Dock - 4/F, Two Taikoo Place（原文只明示 networking cocktails 於此舉行；主會場完整地址未明示）"
+      "venue": "The Dock - 4/F, Two Taikoo Place"
     },
     {
       "changedNote": null,
@@ -2975,6 +2991,46 @@
         "家族辦公室"
       ],
       "venue": "香港會議展覽中心新翼，灣仔博覽道1號"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1801119600000,
+      "eventStart": 1801098000000,
+      "feeLabel": null,
+      "firstSeenAt": 1798344156428,
+      "format": "實體",
+      "id": 102,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798344156428,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "AIFC",
+          "url": "https://aifc.kz/events/aifc-connect-hong-kong-2027/"
+        }
+      ],
+      "organizer": "Astana International Financial Centre (AIFC)（與 HKEX 合作）",
+      "organizerType": "交易所",
+      "regDeadline": null,
+      "registrationUrl": "https://aifc.kz/events/aifc-connect-hong-kong-2027/",
+      "speakers": null,
+      "summary": "介紹哈薩克斯坦投資潛力、AIFC跨境投資框架及與香港資本市場合作機會，設B2B會議。",
+      "tags": [
+        "專業會議",
+        "需登記方可入場"
+      ],
+      "timeLabel": "2027年1月28日上午9:00–下午3:00 (HKT)",
+      "title": "AIFC Connect: Hong Kong 2027",
+      "topics": [
+        "宏觀／市場展望",
+        "海外市場投資",
+        "資本市場"
+      ],
+      "venue": "HKEX Connect Hall, Hong Kong"
     },
     {
       "changedNote": null,
@@ -3780,6 +3836,57 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1820505600000,
+      "eventStart": 1820332800000,
+      "feeLabel": null,
+      "firstSeenAt": 1798344144000,
+      "format": "實體",
+      "id": 101,
+      "isFree": null,
+      "language": "英語",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798344144000,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "IHIF Asia - International Hospitality Investment Forum Asia",
+          "url": "https://www.facebook.com/IHIFAsia/posts/pfbid021Do94dRjkpgnp88nxA6APih1cMvqpQE9rCTxQWbJn57SuZoBpJqRsmVcKEHo5KQ1l"
+        },
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "ihif_asia",
+          "url": "https://www.instagram.com/p/DhU0M_0DQOu/"
+        },
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "IHIF Asia",
+          "url": "https://www.ihifasia.com/ihifasiacom/advisory-board"
+        }
+      ],
+      "organizer": "IHIF Asia",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://buff.ly/8mxkUur",
+      "speakers": null,
+      "summary": "亞太區酒店投資論壇，2027年9月8至10日於Regent Hong Kong舉行，12月24日帖文公布顧問委員會並開放登記興趣。",
+      "tags": [
+        "專業會議"
+      ],
+      "timeLabel": "2027年9月8日至10日，時間待公布",
+      "title": "IHIF Asia 2027 — International Hospitality Investment Forum Asia",
+      "topics": [
+        "物業投資",
+        "酒店投資",
+        "資本市場"
+      ],
+      "venue": "Regent Hong Kong"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1823615999000,
       "eventStart": 1823356800000,
       "feeLabel": null,
@@ -3820,6 +3927,27 @@
     }
   ],
   "runs": [
+    {
+      "finishedAt": 1798344156428,
+      "foundNew": 2,
+      "highlights": [
+        "IHIF Asia 2027 — International Hospitality Investment Forum Asia｜8/9（週三） 上午12:00｜IHIF Asia｜物業投資／酒店投資／資本市場｜實體",
+        "【變更】陳李張黃何：2027年宜守．宜攻策略｜9/1（週六） 下午1:00｜方德證券／方德智投｜股票／ETF／市場展望｜免費入場｜實體（地點有變）",
+        "【變更】退休後，點先有穩定收入？（長者退休理財講座）｜3/1（週日） 上午10:00｜安樂窩｜退休及家庭保障｜退休／年金／財富傳承｜免費入場，名額30位｜實體（地點有變、費用有變）",
+        "AIFC Connect: Hong Kong 2027｜28/1（週四） 上午9:00｜Astana International Financial Centre (AIFC)（與 HKEX 合作）｜宏觀／市場展望／海外市場投資／資本市場｜實體",
+        "【變更】Postgraduate Diploma in Family Office and Succession Management Online Information Seminar (19 Jan 2027)｜19/1（週二） 下午1:00｜香港大學專業進修學院 HKU SPACE｜家族辦公室／財富傳承｜免費｜網上（地點有變）",
+        "【變更】ULI Hong Kong: Emerging Trends in Real Estate Asia Pacific 2027 - Hong Kong Launch｜20/1（週三） 下午5:00｜ULI Hong Kong｜物業／宏觀／市場展望｜會員 HK$180／非會員 HK$380｜實體（地點有變、費用有變）"
+      ],
+      "id": 18,
+      "lastActivityAt": 1798344156428,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 8,
+      "startedAt": 1798343772027,
+      "status": "done",
+      "summary": "今次日常檢查覆蓋17個來源：Instagram種子帳號、全港公開帖文、Eventbrite／Meetup等活動平台及主辦網站以索引式搜尋完成（非窮盡）；種子媒體Facebook專頁因facebook-cli不能讀非好友專頁（403）、HK01主頁handle及AAStocks IG官方handle未核實、Meta廣告庫回403，均如實標failed，覆蓋不完整。新增核實講座包括IHIF Asia 2027及AIFC Connect: Hong Kong 2027；已知方德、安樂窩、FSM、ULI、HKU SPACE家族辦公室簡介會仍在宣傳並已合併連結／覆核費用與截止，未見日期重要變更。FWD退休講座日期只在海報未能核實，未收錄。",
+      "updatedCount": 4
+    },
     {
       "finishedAt": 1798333247428,
       "foundNew": 5,
@@ -4135,8 +4263,8 @@
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1798333247428,
-      "lastNote": "facebook connector 讀公開專頁回 HTTP 403（只支援朋友／自管專頁）；以關鍵字搜尋作者過濾＋網頁搜尋補查，2026-12-20起只見日常直播／節目帖文，無講座。未能讀完整專頁時間線。",
+      "lastCheckedAt": 1798344130187,
+      "lastNote": "facebook-cli 讀非好友專頁回403 PROFILE_NOT_ACCESSIBLE；改用關鍵字搜尋無回傳講座帖文，搜尋覆蓋不完整，不能證明專頁無新帖。",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -4145,8 +4273,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1798333247428,
-      "lastNote": "直讀 @hket_news，2026-12-26起帖文無講座宣傳，關鍵字補查只有日常市況直播（排除類別）。",
+      "lastCheckedAt": 1798344130187,
+      "lastNote": "@hket_news 查2026-12-24至27共8帖查完，無投資講座宣傳。",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -4155,8 +4283,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1798333247428,
-      "lastNote": "connector 不可讀公開專頁，作者過濾未能解析 @etnet.com.hk；網頁搜尋補查只見已舉行講座花絮，無新講座。未能讀完整時間線。",
+      "lastCheckedAt": 1798344130187,
+      "lastNote": "facebook-cli 不能讀非好友專頁timeline（403限制）；關鍵字搜尋無新講座，覆蓋不完整。",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -4165,8 +4293,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1798333247428,
-      "lastNote": "直讀 @etnet.hk，2026-12-26起帖文無講座宣傳。",
+      "lastCheckedAt": 1798344130187,
+      "lastNote": "@etnet.hk 查2026-12-24至27共14帖查完，無講座宣傳。",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -4175,8 +4303,8 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1798333247428,
-      "lastNote": "connector 不可讀公開專頁；關鍵字作者過濾及網頁搜尋補查無新講座，01智勝講座未見新帖文或變更。未能讀完整時間線。",
+      "lastCheckedAt": 1798344130187,
+      "lastNote": "主頁handle仍未核實且facebook-cli不能讀非好友專頁；關鍵字搜尋無回傳種子專頁講座帖文，未能完整檢查。",
       "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
@@ -4185,8 +4313,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1798333247428,
-      "lastNote": "直讀 @hk01_hk 最新帖文（2026-12-26）均為新聞／娛樂，無講座；只讀首批＋關鍵字補查，未逐頁翻晒。",
+      "lastCheckedAt": 1798344130187,
+      "lastNote": "@hk01_hk 查2026-12-24至27共58帖查完，無講座宣傳。",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -4195,8 +4323,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1798333247428,
-      "lastNote": "connector 不可讀公開專頁；關鍵字作者過濾及網頁搜尋補查無新講座。未能讀完整時間線。",
+      "lastCheckedAt": 1798344130187,
+      "lastNote": "facebook-cli 403不能讀專頁；關鍵字搜尋無新講座，覆蓋不完整。",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -4205,8 +4333,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1798333247428,
-      "lastNote": "直讀 @hkej1973，2026-12-25起帖文為專訪精華，無講座宣傳。",
+      "lastCheckedAt": 1798344130187,
+      "lastNote": "@hkej1973 查2026-12-24至27共6帖查完，無講座宣傳。",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -4215,8 +4343,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1798333247428,
-      "lastNote": "connector 不可讀公開專頁；關鍵字作者過濾及網頁搜尋補查無新講座。未能讀完整時間線。",
+      "lastCheckedAt": 1798344130187,
+      "lastNote": "facebook-cli 403不能讀專頁；關鍵字搜尋無新講座，覆蓋不完整。",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -4225,8 +4353,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1798333247428,
-      "lastNote": "直讀 @businessfocus.io，2026-12-25起均為新聞／專欄，無講座宣傳。",
+      "lastCheckedAt": 1798344130187,
+      "lastNote": "@businessfocus.io 查2026-12-24至27共10帖查完，無講座宣傳。",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -4235,8 +4363,8 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1798333247428,
-      "lastNote": "connector 不可讀公開專頁，作者過濾未能解析；網頁搜尋補查只見已知 TC Sir 講座及已舉行場次，無新講座、無變更。未能讀完整時間線。",
+      "lastCheckedAt": 1798344130187,
+      "lastNote": "facebook-cli 403不能讀專頁；關鍵字搜尋無新帖，已知TC Sir講座資料未見變更但FB覆蓋不完整。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
@@ -4245,8 +4373,8 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1798333247428,
-      "lastNote": "官方 handle 未能核實（候選帳戶均無法確認為官方），故無查閱、唔估 handle。",
+      "lastCheckedAt": 1798344130187,
+      "lastNote": "官方handle仍未核實，候選帳號經核實非官方，不猜測，未能檢查。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Instagram",
@@ -4255,8 +4383,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1798333193017,
-      "lastNote": "browser.open 開啟 Meta 廣告庫公開頁回 HTTP 403（access denied），未能讀取任何廣告內容；browser.search 亦只找到廣告庫使用說明頁，無實際廣告結果。今次未能核實廣告庫內新投放講座廣告，唔係查晒無發現。",
+      "lastCheckedAt": 1798344144000,
+      "lastNote": "Meta Ad Library頁面回HTTP 403 access denied，未能以香港投放地區逐關鍵字搜尋，今次無廣告庫核實項目。",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -4265,8 +4393,8 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1798333193017,
-      "lastNote": "以多組關鍵字（投資講座／財經講座／研討會／分享會／投資展望／市場展望／理財講座／強積金／退休／物業／加密貨幣／家族辦公室／webinar seminar Hong Kong 等，since 2026-12-24 至 12-26 多輪，FB 與 IG 分平台）搜尋，候選帖文已開原文核實，找到 2 項新講座。限制：關鍵字及排名式檢索，未必涵蓋所有專頁／群組帖文；廣告帖文不在此來源覆蓋內。",
+      "lastCheckedAt": 1798344144000,
+      "lastNote": "以2026-12-24以來多組關鍵字語義搜尋並開原文核實，覆蓋有限、非全量枚舉；以已知講座重複宣傳為主，另發現IHIF Asia 2027。FWD退休講座日期只在海報未能核實，不收錄。",
       "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
@@ -4275,8 +4403,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1798333193017,
-      "lastNote": "多組關鍵字及 site:eventbrite.hk 搜尋，未發現新的公眾投資理財講座直接活動頁；Hong Kong and China Economic Outlook 2027 只在推薦欄及搜尋摘要出現，未能取得直接活動頁URL。搜尋索引可能漏載新上架活動。",
+      "lastCheckedAt": 1798344156428,
+      "lastNote": "索引式搜尋非窮盡，未能逐頁瀏覽全站目錄；只見已知講座仍宣傳，未發現可核實新講座。",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -4285,8 +4413,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1798333193017,
-      "lastNote": "搜尋 Meetup 及 lu.ma（無結果）。發現已知《外匯煉金術》簡介會及1月19日大灣區稅務場；Meetup 群組頁內容截斷，個別活動詳情（費用／講者）未能讀取。",
+      "lastCheckedAt": 1798344156428,
+      "lastNote": "索引式搜尋Meetup／Luma非窮盡；只見已知場次及邀請制私人聚會（已排除），未發現新公開講座。",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -4295,8 +4423,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1798333193017,
-      "lastNote": "搜尋銀行、證券、基金、保險、課程機構及商會網站，發現 HKGCC 及 AHK/GCC 兩場。恒生強積金成員講座只限成員已排除；FSM、Endowus、ONC、HKU SPACE 等為已知講座。",
+      "lastCheckedAt": 1798344156428,
+      "lastNote": "多組關鍵字索引式搜尋並開原文核實，非窮盡；發現AIFC Connect新場及已知場次覆核。積金易僱主平台培訓、Fitch需審批市場參與者場、學生／成員限定場已按準則排除。",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
