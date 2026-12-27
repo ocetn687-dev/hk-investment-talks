@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T07:04:46.487944Z",
+  "updatedAt": "2026-12-27T01:04:47.811639Z",
   "seminars": [
     {
       "changedNote": null,
@@ -1038,6 +1038,53 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1799406000000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798333193017,
+      "format": "網上",
+      "id": 96,
+      "isFree": true,
+      "language": "中文",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798333193017,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "香港稅務網絡",
+          "url": "https://www.facebook.com/hktaxmedia/posts/pfbid016oumpaj8ZeruabKSKRcTLoXZmN6j1psfTXLpytDd7rGqPxkVm96NM55TfBC9R32l"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "Matthew Leung",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0EZzLyWCdm58jFqPkknHNo7yTWfz267B58jd4FMssZmzUcvSS6LKrdFHckcR99fVtl&id=61598126214243"
+        }
+      ],
+      "organizer": "香港稅務網絡",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://muse.ai/s/muse-xin-feng-shui-hu-dong-jiang-zuo-eb7ixdioxjxlxnxw/GGhoRx1QlgctwD_HPjScDkklZVY83zmRrR89ADGJYRw",
+      "speakers": null,
+      "summary": "免費互動網上講座，講解免費住所、股份期權、強積金、離職補償、利息及租金扣除、扣稅三寶，並涵蓋港人在內地工作的稅務及大灣區優惠，設互動答題、Q&A 及課後重播；不設 CPD 小時、不發出席證書。",
+      "tags": [
+        "免費",
+        "網上講座"
+      ],
+      "timeLabel": "2027年1月8日（星期五）晚上7:00",
+      "title": "香港薪俸稅互動講座 — Muse 對 Muse 新派上堂",
+      "topics": [
+        "稅務",
+        "薪俸稅",
+        "強積金",
+        "扣稅"
+      ],
+      "venue": "網上（Muse 平台）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1799485200000,
       "eventStart": 1799463600000,
       "feeLabel": "會員優惠價 HK$780（正價 HK$880）",
@@ -1995,6 +2042,44 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1800337500000,
+      "eventStart": 1800331200000,
+      "feeLabel": "收費（原文只述 participation fee 及離線報名 HK$60 手續費，未列票價金額）",
+      "firstSeenAt": 1798333193017,
+      "format": "實體",
+      "id": 98,
+      "isFree": false,
+      "language": "English",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798333193017,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "香港總商會 HKGCC",
+          "url": "https://www.chamber.org.hk/en/event-details/R270119WL/the-chinese-mainlands-economy-in-2027-risks-to-watch-opportunities-to-seize"
+        }
+      ],
+      "organizer": "香港總商會 The Hong Kong General Chamber of Commerce（HKGCC）",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": "https://www.chamber.org.hk/en/event-details/R270119WL/the-chinese-mainlands-economy-in-2027-risks-to-watch-opportunities-to-seize",
+      "speakers": "Dr Robin Xing, Chief China Economist, Morgan Stanley",
+      "summary": "摩根士丹利首席中國經濟學家分析2027年中國經濟、消費與樓市、出口及AI投資估值，以及利率與亞洲資金流向。原文註明企業會員優先，商會保留接受報名決定權，公眾報名資格未完全確認。",
+      "tags": [
+        "會員優先"
+      ],
+      "timeLabel": "2027年1月19日中午12:00–下午1:45",
+      "title": "The Chinese Mainland's Economy in 2027: Risks to Watch, Opportunities to Seize",
+      "topics": [
+        "宏觀／市場展望",
+        "中國經濟"
+      ],
+      "venue": "HKGCC Theatre, 22/F United Centre"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": null,
       "eventStart": 1800334800000,
       "feeLabel": "免費",
@@ -2026,6 +2111,44 @@
         "家族辦公室"
       ],
       "venue": "Zoom"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800345600000,
+      "eventStart": 1800342000000,
+      "feeLabel": null,
+      "firstSeenAt": 1798333193017,
+      "format": "實體",
+      "id": 100,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798333193017,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Meetup — HK Science Park Startup Ecosystem",
+          "url": "https://www.meetup.com/meetups-hk-science-park/"
+        }
+      ],
+      "organizer": "香港貿發局「GoGBA專家教路系列」（Meetup 轉載列示）",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.meetup.com/meetups-hk-science-park/",
+      "speakers": null,
+      "summary": "GoGBA 專家教路系列互動小組諮詢，講解大灣區稅務及港商營商實務。Meetup 群組頁只列日期、時間及地點，費用、講者及報名方式未顯示。",
+      "tags": [
+        "中小企"
+      ],
+      "timeLabel": "2027年1月19日下午3:00–4:00",
+      "title": "60分鐘速懂大灣區稅務（延續篇）",
+      "topics": [
+        "稅務",
+        "大灣區營商"
+      ],
+      "venue": "香港會議展覽中心，灣仔博覽道1號（Meetup 列示 Hkcec, 1號 Expo Dr, Wan Chai）"
     },
     {
       "changedNote": "地點有變、費用有變、報名截止有變",
@@ -2233,6 +2356,47 @@
         "宏觀／市場展望"
       ],
       "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800679200000,
+      "eventStart": 1800673200000,
+      "feeLabel": "19元",
+      "firstSeenAt": 1798333193017,
+      "format": "網上",
+      "id": 97,
+      "isFree": false,
+      "language": "中文",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798333193017,
+      "links": [
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "100分退休生活",
+          "url": "https://www.instagram.com/p/DhaOBbNiTMm/"
+        }
+      ],
+      "organizer": "100分退休生活",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": "Yubi 嘉如（香港婚活創辦人及家庭規劃專家）",
+      "summary": "100 分鐘 Zoom 講座，以「自由花費、分享、教育金、家庭保障」四個帳戶教孩子分配利是錢，並按年齡培養記帳及目標儲蓄習慣，及早規劃升學需要；報名經 WhatsApp／WeChat／海報 QR Code（原文無報名網址）。",
+      "tags": [
+        "收費",
+        "網上講座"
+      ],
+      "timeLabel": "2027年1月23日（星期六）上午11:00–下午12:40",
+      "title": "從今年的利是錢開始，及早規劃孩子的升學需要",
+      "topics": [
+        "親子理財",
+        "教育金",
+        "家庭保障",
+        "儲蓄規劃"
+      ],
+      "venue": "Zoom 網上講座"
     },
     {
       "changedNote": "地點有變",
@@ -2613,6 +2777,45 @@
         "家族辦公室"
       ],
       "venue": "香港會議展覽中心，灣仔博覽道1號"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1801008900000,
+      "feeLabel": "HK$445.16起（Eventbrite 推薦欄顯示；未能取得該活動 Eventbrite 直接頁核實）",
+      "firstSeenAt": 1798333193017,
+      "format": "實體",
+      "id": 99,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798333193017,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "AHK Hong Kong",
+          "url": "https://hongkong.ahk.de/en/events"
+        }
+      ],
+      "organizer": "GCC（AHK Hong Kong 活動頁列示；主辦全名未在可讀原文確認）",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": "https://hongkong.ahk.de/en/events",
+      "speakers": null,
+      "summary": "AHK Hong Kong 活動頁列為2027年1月27日 GCC Breakfast Seminar；Eventbrite 搜尋結果顯示同日上午8:15、中環 Nicholini's、票價 HK$445.16起。講者、結束時間及公眾報名資格未確認，資料不完整。",
+      "tags": [
+        "早餐講座",
+        "資料待主辦確認"
+      ],
+      "timeLabel": "2027年1月27日上午8:15開始（結束時間待公布）",
+      "title": "Hong Kong and China Economic Outlook 2027",
+      "topics": [
+        "宏觀／市場展望",
+        "香港及中國經濟"
+      ],
+      "venue": "Nicholini's, The Rotunda, Exchange Square, 8 Connaught Place, Central"
     },
     {
       "changedNote": null,
@@ -3618,6 +3821,26 @@
   ],
   "runs": [
     {
+      "finishedAt": 1798333247428,
+      "foundNew": 5,
+      "highlights": [
+        "香港薪俸稅互動講座 — Muse 對 Muse 新派上堂｜8/1（週五） 下午7:00｜香港稅務網絡｜稅務／薪俸稅／強積金｜免費｜網上",
+        "從今年的利是錢開始，及早規劃孩子的升學需要｜23/1（週六） 上午11:00｜100分退休生活｜親子理財／教育金／家庭保障｜19元｜網上",
+        "The Chinese Mainland's Economy in 2027: Risks to Watch, Opportunities to Seize｜19/1（週二） 下午12:00｜香港總商會 The Hong Kong General Chamber of Commerce（HKGCC）｜宏觀／市場展望／中國經濟｜收費（原文只述 participation fee 及離線報名 HK$60 手續費，未列票價金額）｜實體",
+        "Hong Kong and China Economic Outlook 2027｜27/1（週三） 上午8:15｜GCC（AHK Hong Kong 活動頁列示；主辦全名未在可讀原文確認）｜宏觀／市場展望／香港及中國經濟｜HK$445.16起（Eventbrite 推薦欄顯示；未能取得該活動 Eventbrite 直接頁核實）｜實體",
+        "60分鐘速懂大灣區稅務（延續篇）｜19/1（週二） 下午3:00｜香港貿發局「GoGBA專家教路系列」（Meetup 轉載列示）｜稅務／大灣區營商｜實體"
+      ],
+      "id": 17,
+      "lastActivityAt": 1798333247428,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 8,
+      "startedAt": 1798333028312,
+      "status": "done",
+      "summary": "今次日常檢查（2026-12-27早上）覆蓋17個來源：核實5項新講座（香港薪俸稅互動講座1月8日、利是錢親子理財1月23日、HKGCC中國經濟2027展望1月19日、GCC港中經濟展望2027 1月27日、60分鐘速懂大灣區稅務1月19日），已知講座未見日期／地點／費用／截止重要變更。限制：Meta廣告庫回403未能讀取新投放廣告；六個種子媒體Facebook專頁無法經connector讀完整時間線，只靠關鍵字及網頁搜尋補查；AAStocks Instagram官方handle仍未核實；全港公開帖文及活動平台搜尋屬關鍵字／索引式檢索，未必涵蓋所有帖文及新上架活動。覆蓋屬部分，唔係查晒全港。",
+      "updatedCount": 0
+    },
+    {
       "finishedAt": 1798268585072,
       "foundNew": 2,
       "highlights": [
@@ -3912,8 +4135,8 @@
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1798268585072,
-      "lastNote": "facebook-cli 讀 Page 回 HTTP 403 PROFILE_NOT_ACCESSIBLE，未能逐帖讀 timeline；改用 social.search 作者+關鍵字 since=2026-12-24 代替回傳0帖，0結果不代表無新帖，覆蓋不完整。",
+      "lastCheckedAt": 1798333247428,
+      "lastNote": "facebook connector 讀公開專頁回 HTTP 403（只支援朋友／自管專頁）；以關鍵字搜尋作者過濾＋網頁搜尋補查，2026-12-20起只見日常直播／節目帖文，無講座。未能讀完整專頁時間線。",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -3922,8 +4145,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1798268585072,
-      "lastNote": "@hket_news 查到12-24至12-25共6帖，全為生活/新聞，無講座宣傳；connector 最新帖只到12-25，未能確認12-26帖文。",
+      "lastCheckedAt": 1798333247428,
+      "lastNote": "直讀 @hket_news，2026-12-26起帖文無講座宣傳，關鍵字補查只有日常市況直播（排除類別）。",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -3932,8 +4155,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1798268585072,
-      "lastNote": "Page timeline 403 讀不到；social.search 作者+關鍵字代替回傳0帖，不代表無新帖。",
+      "lastCheckedAt": 1798333247428,
+      "lastNote": "connector 不可讀公開專頁，作者過濾未能解析 @etnet.com.hk；網頁搜尋補查只見已舉行講座花絮，無新講座。未能讀完整時間線。",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -3942,8 +4165,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1798268585072,
-      "lastNote": "@etnet.hk 查到12-24至12-25共12帖，全為節日/生活資訊，無講座宣傳；最新帖只到12-25。",
+      "lastCheckedAt": 1798333247428,
+      "lastNote": "直讀 @etnet.hk，2026-12-26起帖文無講座宣傳。",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -3952,8 +4175,8 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1798268585072,
-      "lastNote": "主頁 handle 仍未能核實（未有估測）；social.search 作者篩選回傳0帖；已知01智勝講座未見種子專頁新帖。",
+      "lastCheckedAt": 1798333247428,
+      "lastNote": "connector 不可讀公開專頁；關鍵字作者過濾及網頁搜尋補查無新講座，01智勝講座未見新帖文或變更。未能讀完整時間線。",
       "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
@@ -3962,8 +4185,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1798268585072,
-      "lastNote": "@hk01_hk 查到12-24至12-25共11帖，全為新聞，無講座宣傳；最新帖只到12-25。",
+      "lastCheckedAt": 1798333247428,
+      "lastNote": "直讀 @hk01_hk 最新帖文（2026-12-26）均為新聞／娛樂，無講座；只讀首批＋關鍵字補查，未逐頁翻晒。",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -3972,8 +4195,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1798268585072,
-      "lastNote": "Page timeline 403 讀不到；social.search 作者+關鍵字代替回傳0帖，不代表無新帖。",
+      "lastCheckedAt": 1798333247428,
+      "lastNote": "connector 不可讀公開專頁；關鍵字作者過濾及網頁搜尋補查無新講座。未能讀完整時間線。",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -3982,8 +4205,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1798268585072,
-      "lastNote": "@hkej1973 查到12-24至12-25共4帖，全為專欄/訪問，無講座宣傳。",
+      "lastCheckedAt": 1798333247428,
+      "lastNote": "直讀 @hkej1973，2026-12-25起帖文為專訪精華，無講座宣傳。",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -3992,8 +4215,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1798268585072,
-      "lastNote": "Page timeline 403 讀不到；social.search 作者+關鍵字代替回傳0帖，不代表無新帖。",
+      "lastCheckedAt": 1798333247428,
+      "lastNote": "connector 不可讀公開專頁；關鍵字作者過濾及網頁搜尋補查無新講座。未能讀完整時間線。",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -4002,8 +4225,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1798268585072,
-      "lastNote": "@businessfocus.io 查到5帖（另聯乘帖），全為新聞/專欄，無講座宣傳。",
+      "lastCheckedAt": 1798333247428,
+      "lastNote": "直讀 @businessfocus.io，2026-12-25起均為新聞／專欄，無講座宣傳。",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -4012,8 +4235,8 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1798268585072,
-      "lastNote": "Page timeline 403 讀不到；關鍵字搜尋（含TC Sir/aacat）0帖。已知TC Sir講座2027-01-16仍在YouTube簡介宣傳，資料與已知一致無變更，但非Facebook原文。",
+      "lastCheckedAt": 1798333247428,
+      "lastNote": "connector 不可讀公開專頁，作者過濾未能解析；網頁搜尋補查只見已知 TC Sir 講座及已舉行場次，無新講座、無變更。未能讀完整時間線。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
@@ -4022,8 +4245,8 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1798268585072,
-      "lastNote": "官方 handle 未能核實：account-search 候選均非官方帳號，未有估測，故未能檢查。",
+      "lastCheckedAt": 1798333247428,
+      "lastNote": "官方 handle 未能核實（候選帳戶均無法確認為官方），故無查閱、唔估 handle。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Instagram",
@@ -4032,8 +4255,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1798268525736,
-      "lastNote": "嘗試開啟 Meta Ad Library 公開入口回覆 HTTP 403 access denied，未能以香港投放地區及投資講座等關鍵字完成檢索，今次不能聲稱已查核廣告庫。",
+      "lastCheckedAt": 1798333193017,
+      "lastNote": "browser.open 開啟 Meta 廣告庫公開頁回 HTTP 403（access denied），未能讀取任何廣告內容；browser.search 亦只找到廣告庫使用說明頁，無實際廣告結果。今次未能核實廣告庫內新投放講座廣告，唔係查晒無發現。",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -4042,8 +4265,8 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1798268525736,
-      "lastNote": "已用 social.search since=2026-12-24 分開搜尋 Facebook 及 Instagram 多組關鍵字（投資講座、投資展望、理財、退休、加密貨幣、強積金、物業、保險、家族辦公室等），候選逐一開原文核實；未發現新的合資格講座，內部同事活動、海外/無香港關聯、資料不全者已排除；索引式搜尋非 exhaustive。",
+      "lastCheckedAt": 1798333193017,
+      "lastNote": "以多組關鍵字（投資講座／財經講座／研討會／分享會／投資展望／市場展望／理財講座／強積金／退休／物業／加密貨幣／家族辦公室／webinar seminar Hong Kong 等，since 2026-12-24 至 12-26 多輪，FB 與 IG 分平台）搜尋，候選帖文已開原文核實，找到 2 項新講座。限制：關鍵字及排名式檢索，未必涵蓋所有專頁／群組帖文；廣告帖文不在此來源覆蓋內。",
       "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
@@ -4052,8 +4275,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1798268585072,
-      "lastNote": "以 Eventbrite 香港列表及 site 關鍵字搜尋，未發現符合準則仍可報名的新講座；索引搜尋非全站 exhaustive，未被索引活動可能遺漏。",
+      "lastCheckedAt": 1798333193017,
+      "lastNote": "多組關鍵字及 site:eventbrite.hk 搜尋，未發現新的公眾投資理財講座直接活動頁；Hong Kong and China Economic Outlook 2027 只在推薦欄及搜尋摘要出現，未能取得直接活動頁URL。搜尋索引可能漏載新上架活動。",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -4062,8 +4285,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1798268585072,
-      "lastNote": "搜尋 Meetup 香港 investing/finance 及 Luma 香港投資/加密貨幣活動，發現 Solana Accelerate Hong Kong；定向邀約/審批活動未收錄。平台搜尋受索引限制，非 exhaustive。",
+      "lastCheckedAt": 1798333193017,
+      "lastNote": "搜尋 Meetup 及 lu.ma（無結果）。發現已知《外匯煉金術》簡介會及1月19日大灣區稅務場；Meetup 群組頁內容截斷，個別活動詳情（費用／講者）未能讀取。",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -4072,8 +4295,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1798268585072,
-      "lastNote": "中英文搜尋2027投資展望及銀行/證券/基金/保險/課程機構網站；發現 TransPacific Entrepreneurial Conference（網上免費開放）。只限成員/學生/資深人員活動未收錄；HFA香港研討會未能確認公眾可報名、HKIOD講座日期抽取不到，均未回報。索引搜尋非 exhaustive。",
+      "lastCheckedAt": 1798333193017,
+      "lastNote": "搜尋銀行、證券、基金、保險、課程機構及商會網站，發現 HKGCC 及 AHK/GCC 兩場。恒生強積金成員講座只限成員已排除；FSM、Endowus、ONC、HKU SPACE 等為已知講座。",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
