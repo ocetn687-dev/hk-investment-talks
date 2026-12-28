@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T01:04:24.216656Z",
+  "updatedAt": "2026-12-28T04:02:40.485966Z",
   "seminars": [
     {
       "changedNote": null,
@@ -296,6 +296,47 @@
         "財富心理"
       ],
       "venue": "Zoom（網上）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1798534800000,
+      "eventStart": 1798524000000,
+      "feeLabel": null,
+      "firstSeenAt": 1798430420751,
+      "format": "實體",
+      "id": 112,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798430420751,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Meetup — HK Science Park Startup Ecosystem",
+          "url": "https://www.meetup.com/meetups-hk-science-park/events/317697711/?eventOrigin=group_upcoming_events"
+        }
+      ],
+      "organizer": "HK Science Park Startup Ecosystem",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": "https://www.meetup.com/meetups-hk-science-park/events/317697711/?eventOrigin=group_upcoming_events",
+      "speakers": null,
+      "summary": "匯聚全球投資者、老化科學研究人員、企業家及長壽科技初創，設主題演講、專家座談、初創展示及投資者交流環節。",
+      "tags": [
+        "峰會",
+        "交流活動"
+      ],
+      "timeLabel": "2026年12月29日 下午2:00–5:00",
+      "title": "Longevity Innovation Summit & Tech Showcase",
+      "topics": [
+        "創投",
+        "投資者峰會",
+        "長壽科技",
+        "初創展示"
+      ],
+      "venue": "18 Hysan Avenue, 18 Hysan Ave, Causeway Bay, Hong Kong Island, Hong Kong"
     },
     {
       "changedNote": null,
@@ -992,6 +1033,43 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1799310600000,
+      "eventStart": 1799301600000,
+      "feeLabel": null,
+      "firstSeenAt": 1798430420751,
+      "format": "實體",
+      "id": 111,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798430420751,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "All Well 中正金融",
+          "url": "https://facebook.com/100063831081941/posts/pfbid02wEVNZ6ZKPsFC8J2UADupwvyiFAim3DQ9nPffkKmhditgEs9MH5u1qeCtxAzGwUErl/"
+        }
+      ],
+      "organizer": "ALLWELL 中正金融 × 意博資本",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://event.ir.allwell.hk/signup.html?e=b607c2&src=Facebook",
+      "speakers": "郭思治、鄧聲興",
+      "summary": "ALLWELL 中正金融與意博資本合辦的專題投資分享會，由郭思治及鄧聲興講解2027年環球及港股市場新形勢、板塊輪動與開年部署；帖文於2026-12-28新發布，名額有限、先到先得，原文未列費用。",
+      "tags": [],
+      "timeLabel": "2027年1月7日（星期四）下午2:00–4:30",
+      "title": "2027 投資點部署｜兩大名家齊集 解讀市場新形勢",
+      "topics": [
+        "市場展望",
+        "港股",
+        "資產配置"
+      ],
+      "venue": "香港金鐘海富中心一座2803室"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1799317800000,
       "eventStart": 1799310600000,
       "feeLabel": null,
@@ -1284,18 +1362,18 @@
       "venue": "屯門啟民徑18號仁愛堂賽馬會社區及體育中心2樓「仁愛堂賽馬會職涯發展及創業支援中心」"
     },
     {
-      "changedNote": "地點有變",
+      "changedNote": "費用有變",
       "claimWarning": false,
       "eventEnd": 1799481600000,
       "eventStart": 1799470800000,
-      "feeLabel": "免費入場",
+      "feeLabel": "免費",
       "firstSeenAt": 1797994211790,
       "format": "實體",
       "id": 6,
       "isFree": true,
       "language": "廣東話",
-      "lastChangedAt": 1798344144000,
-      "lastSeenAt": 1798344144000,
+      "lastChangedAt": 1798430451858,
+      "lastSeenAt": 1798430451858,
       "links": [
         {
           "platform": "Facebook",
@@ -1338,6 +1416,12 @@
           "postType": "帖文",
           "sourceName": "方德智投",
           "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0wGLzMb69Qo75gX3GYsfgmMyeGZPsN3Zr1DbiP7ik3DTC3yx9uRS5ZVaDhgX45cp1l&id=61591730888504"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "陳刀仔",
+          "url": "https://facebook.com/100058705011206/posts/pfbid02oK9ouunLWfRo9ph1ocGEbTZr7hsaViCc1XnuF7QHRtHjAdsmUnePPQZjvHDhhBoFl/"
         }
       ],
       "organizer": "方德證券／方德智投",
@@ -1345,7 +1429,7 @@
       "regDeadline": null,
       "registrationUrl": "https://forms.gle/Cb2yzD8QZ5bK6zWw5",
       "speakers": "陳刀仔、李聲揚、張建泰、黃偉豪、K. Ho",
-      "summary": "12月24日新帖文仍在宣傳，日期、地點、費用與已知記錄一致，未見重要變更。",
+      "summary": "2026-12-28帖文再次宣傳已知場次，詳情與已知一致，未見變更。",
       "tags": [
         "產品推銷型",
         "免費",
@@ -1353,7 +1437,7 @@
         "已知講座仍在宣傳",
         "免費講座"
       ],
-      "timeLabel": "2027年1月9日（星期六）下午1時至4時",
+      "timeLabel": "2027年1月9日下午1:00–4:00",
       "title": "陳李張黃何：2027年宜守．宜攻策略",
       "topics": [
         "宏觀市場",
@@ -1366,7 +1450,8 @@
         "股票",
         "基金",
         "宏觀／市場展望",
-        "宏觀"
+        "宏觀",
+        "投資策略"
       ],
       "venue": "旺角帝京酒店6樓喜宴堂"
     },
@@ -2143,14 +2228,14 @@
       "claimWarning": false,
       "eventEnd": 1800086400000,
       "eventStart": 1800079200000,
-      "feeLabel": "費用全免，aacat 會員優先留座",
+      "feeLabel": "全免（aacat 會員優先留座）",
       "firstSeenAt": 1797994211790,
       "format": "實體",
       "id": 33,
       "isFree": true,
       "language": "廣東話／中文",
-      "lastChangedAt": 1798419624761,
-      "lastSeenAt": 1798419624761,
+      "lastChangedAt": 1798430451858,
+      "lastSeenAt": 1798430451858,
       "links": [
         {
           "platform": "Meta Ad Library",
@@ -2187,6 +2272,12 @@
           "postType": "帖文",
           "sourceName": "aacat",
           "url": "https://facebook.com/100094718002807/posts/pfbid067xsmNLz1CFqiiqx1sVcFXy7pbb33LccvFoYue3BCsfYdfPXK2FRapZ5h14uMoNql/"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "aacat",
+          "url": "https://facebook.com/reel/1226909233728597/"
         }
       ],
       "organizer": "AAStocks／aacat 貓達人金融",
@@ -2194,7 +2285,7 @@
       "regDeadline": null,
       "registrationUrl": "https://forms.gle/9jPKUhW1hDLn9C4n9",
       "speakers": "TC Sir",
-      "summary": "以智能指標系統拆解港股、美股、加密貨幣及黃金市場，講解3個入市訊號。",
+      "summary": "2026-12-28新帖文再次宣傳已知場次，詳情未見日期、地點或費用變更。",
       "tags": [
         "免費",
         "會員優先",
@@ -2202,7 +2293,7 @@
         "產品推銷型",
         "實體"
       ],
-      "timeLabel": "2027年1月16日（星期六）14:00-16:00",
+      "timeLabel": "2027年1月16日（星期六）下午2:00–4:00",
       "title": "TC Sir 第一季實戰部署：港美股資金流向 + 3個入市訊號",
       "topics": [
         "市場展望",
@@ -2214,7 +2305,7 @@
         "智能指標",
         "技術分析"
       ],
-      "venue": "觀塘巧明街100號安盛金融大樓 43 樓"
+      "venue": "觀塘巧明街100號安盛金融大樓43樓"
     },
     {
       "changedNote": null,
@@ -2295,18 +2386,18 @@
       "venue": "HKGCC Theatre, 22/F United Centre"
     },
     {
-      "changedNote": "地點有變",
+      "changedNote": "地點有變、費用有變",
       "claimWarning": false,
       "eventEnd": 1800338400000,
       "eventStart": 1800334800000,
-      "feeLabel": "免費",
+      "feeLabel": "Free",
       "firstSeenAt": 1797995320235,
       "format": "網上",
       "id": 59,
       "isFree": true,
       "language": null,
-      "lastChangedAt": 1798344156428,
-      "lastSeenAt": 1798344156428,
+      "lastChangedAt": 1798430451858,
+      "lastSeenAt": 1798430451858,
       "links": [
         {
           "platform": "主辦網站",
@@ -2320,18 +2411,20 @@
       "regDeadline": null,
       "registrationUrl": "https://hkuspace.hku.hk/event/20270119/postgraduate-diploma-in-family-office-and-succession-management-online-information-seminar-19-jan-2027",
       "speakers": "Ms Teresa Wong (Programme Director, HKU SPACE)",
-      "summary": "HKU SPACE家族辦公室及傳承管理深造文憑網上簡介會，與已知同日同時Family Office Succession Online Seminar為同一場，合併連結。",
+      "summary": "介紹家族辦公室與傳承管理深造文憑，涵蓋家族管治、法律監管、私募股權、財富心理及環球稅務策略；與已知Family Office Succession Online Seminar同日同時，應合併。",
       "tags": [
         "課程銷售型",
-        "簡介會"
+        "簡介會",
+        "課程簡介會"
       ],
       "timeLabel": "2027年1月19日（星期二）下午1:00–2:00",
       "title": "Family Office Succession Online Seminar",
       "topics": [
         "家族辦公室",
-        "財富傳承"
+        "財富傳承",
+        "稅務"
       ],
-      "venue": "網上（Zoom）"
+      "venue": "Online via Zoom"
     },
     {
       "changedNote": null,
@@ -4261,6 +4354,26 @@
   ],
   "runs": [
     {
+      "finishedAt": 1798430451858,
+      "foundNew": 2,
+      "highlights": [
+        "2027 投資點部署｜兩大名家齊集 解讀市場新形勢｜7/1（週四） 下午2:00｜ALLWELL 中正金融 × 意博資本｜市場展望／港股／資產配置｜實體",
+        "Longevity Innovation Summit & Tech Showcase｜29/12（週二） 下午2:00｜HK Science Park Startup Ecosystem｜創投／投資者峰會／長壽科技｜實體",
+        "【變更】TC Sir 第一季實戰部署：港美股資金流向 + 3個入市訊號｜16/1（週六） 下午2:00｜AAStocks／aacat 貓達人金融｜港股／美股／加密貨幣｜全免（aacat 會員優先留座）｜實體（地點有變、費用有變）",
+        "【變更】陳李張黃何：2027年宜守．宜攻策略｜9/1（週六） 下午1:00｜方德證券／方德智投｜市場展望／投資策略｜免費｜實體（費用有變）",
+        "【變更】Postgraduate Diploma in Family Office and Succession Management Online Information Seminar (19 Jan 2027)｜19/1（週二） 下午1:00｜HKU SPACE｜家族辦公室／財富傳承／稅務｜Free｜網上（地點有變、費用有變）"
+      ],
+      "id": 21,
+      "lastActivityAt": 1798430451858,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 7,
+      "startedAt": 1798430177934,
+      "status": "done",
+      "summary": "今次日常檢查發現2場新講座：ALLWELL中正金融×意博資本「2027投資點部署」（2027-01-07金鐘實體，12月28日新帖）及Meetup「Longevity Innovation Summit & Tech Showcase」（2026-12-29銅鑼灣實體，創投峰會）。已知TC Sir（2027-01-16）、陳李張黃何（2027-01-09）及HKU SPACE家族辦公室簡介會（2027-01-19）仍在宣傳，未見日期、地點、費用重要變更。覆蓋限制：種子媒體Facebook六個專頁未能讀取原文（failed）、AAStocks Instagram官方帳號未核實（skipped）、Meta廣告庫未能讀取原文（failed），Instagram只查近期首頁，活動平台及主辦網站以搜尋索引為基礎，未能全量瀏覽，故不能聲稱全港無其他新宣傳。",
+      "updatedCount": 3
+    },
+    {
       "finishedAt": 1798419657384,
       "foundNew": 5,
       "highlights": [
@@ -4619,28 +4732,14 @@
       "status": "done",
       "summary": "日常檢查完成：新發現12項講座（分兩批回寫因單次參數大小限制），覆核已知TC Sir、郭Sir、01智勝、iFAST、ULI仍宣傳無重要變更，ULI截止1月18日。限制：Meta廣告庫403覆蓋為零、六間種子媒體FB timeline不能讀靠關鍵字搜尋、AAStocks官方IG未核實、活動平台及搜尋索引不完整，可能遺漏。",
       "updatedCount": 0
-    },
-    {
-      "finishedAt": 1797994424958,
-      "foundNew": 0,
-      "highlights": [],
-      "id": 1,
-      "lastActivityAt": null,
-      "mode": "baseline",
-      "sourcesChecked": 11,
-      "sourcesFailed": 6,
-      "startedAt": 1797994125170,
-      "status": "done",
-      "summary": "首次基準收集核實30項未舉行、公眾可報名或已公開宣傳的香港／面向香港投資理財講座，涵蓋種子媒體FB/IG、全港公開帖文搜尋、Eventbrite、Meetup、Luma及主辦網站，逐項開原文核實。限制：Meta廣告庫未能操作介面以香港投放關鍵字搜尋，標failed；五間種子媒體FB專頁timeline未能以connector讀取，標failed；IG及全港帖文屬關鍵字搜尋加原文核實，非逐帖全覽，可能遺漏。部分峰會費用／場地／報名詳情未公布，已留null；邀請制、只限客戶／成員、純產品廣告及已舉行活動已排除。",
-      "updatedCount": 0
     }
   ],
   "sources": [
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1798419624761,
-      "lastNote": "facebook-cli profile/timeline 均 HTTP 403 Profile Not Accessible，無法讀取專頁帖文；關鍵字搜尋未找到講座帖。覆蓋不完整，不能斷定無新宣傳。",
+      "lastCheckedAt": 1798430451858,
+      "lastNote": "Facebook connector讀取專頁回覆HTTP 403 Profile Not Accessible；搜尋未找到可核實講座原文。",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -4649,8 +4748,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1798419624761,
-      "lastNote": "@hket_news 讀取12-24至12-27共10帖，均新聞/專欄/直播宣傳，無講座報名帖。",
+      "lastCheckedAt": 1798430451858,
+      "lastNote": "查@hket_news自2026-12-23起首頁10帖，未見合資格講座；只查首頁。",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -4659,8 +4758,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1798419624761,
-      "lastNote": "403 Profile Not Accessible；關鍵字搜尋未找到講座帖。覆蓋不完整。",
+      "lastCheckedAt": 1798430451858,
+      "lastNote": "無法逐頁讀取非管理專頁；搜尋未找到可核實講座原文。",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -4669,8 +4768,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1798419624761,
-      "lastNote": "@etnet.hk 讀取12-24至12-27共15帖，無講座帖。",
+      "lastCheckedAt": 1798430451858,
+      "lastNote": "查@etnet.hk自2026-12-24起首頁7帖，未見合資格講座；只查首頁。",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -4679,8 +4778,8 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1798419624761,
-      "lastNote": "主專頁handle未核實且connector 403讀不到；關鍵字搜尋只找到旗下Money Flow財策薈已知01智勝講座帖，主專頁未查到。",
+      "lastCheckedAt": 1798430451858,
+      "lastNote": "無法逐頁讀取專頁；搜尋未找到可核實講座原文。",
       "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
@@ -4689,8 +4788,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1798419624761,
-      "lastNote": "@hk01_hk 讀取12-24至12-27共15帖，無講座帖。",
+      "lastCheckedAt": 1798430451858,
+      "lastNote": "查@hk01_hk自2026-12-24起首頁8帖，未見01智勝新宣傳或其他合資格講座；只查首頁。",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -4699,8 +4798,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1798419624761,
-      "lastNote": "403 Profile Not Accessible；關鍵字搜尋未找到講座帖。覆蓋不完整。",
+      "lastCheckedAt": 1798430451858,
+      "lastNote": "無法逐頁讀取非管理專頁；搜尋未找到可核實講座原文。",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -4709,8 +4808,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1798419624761,
-      "lastNote": "@hkej1973 讀取12-24至12-27共8帖，無講座帖。",
+      "lastCheckedAt": 1798430451858,
+      "lastNote": "查@hkej1973自2026-12-24起首頁7帖，未見合資格講座；只查首頁。",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -4719,8 +4818,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1798419624761,
-      "lastNote": "403 Profile Not Accessible；關鍵字搜尋未找到講座帖。覆蓋不完整。",
+      "lastCheckedAt": 1798430451858,
+      "lastNote": "無法逐頁讀取非管理專頁；搜尋未找到可核實講座原文。",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -4729,8 +4828,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1798419624761,
-      "lastNote": "@businessfocus.io 讀取12-24至12-27共11帖，無講座帖。",
+      "lastCheckedAt": 1798430451858,
+      "lastNote": "查@businessfocus.io自2026-12-24起首頁7帖，未見合資格講座；只查首頁。",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -4739,8 +4838,8 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1798419624761,
-      "lastNote": "403 Profile Not Accessible；關鍵字搜尋找到旗下aacat已知TC Sir講座帖，主專頁未查到。",
+      "lastCheckedAt": 1798430451858,
+      "lastNote": "無法逐頁讀取非管理專頁；未找到Facebook原文，已知TC Sir場仍在宣傳未見變更。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
@@ -4749,9 +4848,9 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1798419624761,
-      "lastNote": "官方handle未核實，候選@aastocks為私人個人帳號非官方，未估用；aacat.fintech TC Sir帖已回報合併。",
-      "lastStatus": "failed",
+      "lastCheckedAt": 1798430451858,
+      "lastNote": "官方Instagram handle仍未核實，搜尋所得帳號不能確認為官方，故不猜測、不檢查。",
+      "lastStatus": "skipped",
       "name": "AAStocks",
       "platform": "Instagram",
       "url": null
@@ -4759,8 +4858,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1798419560429,
-      "lastNote": "未能讀取 Ad Library 互動搜尋頁，connector 亦不提供廣告庫關鍵字搜尋；今次未能以香港投放地區逐個關鍵字查廣告庫，不可當作查無新廣告，需 live browser 互動操作補查。",
+      "lastCheckedAt": 1798430420751,
+      "lastNote": "搜尋引擎無索引到廣告庫原文結果，無法核實香港投放廣告內容；今次未能直接讀取廣告庫，覆蓋不足如實標 failed，不代表無新廣告。",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -4769,8 +4868,8 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1798419560429,
-      "lastNote": "social.search 多組關鍵字加 browser.search 輔助並開原文核實；發現1場新講座及已知場次新連結，其餘命中多為已知場次、台灣場次或課程招生已排除。公開帖文搜尋屬抽樣式，唔保證全港覆蓋。",
+      "lastCheckedAt": 1798430420751,
+      "lastNote": "以多組關鍵字搜尋2026-12-20起香港公開帖文並開原文核實；發現1場新講座（ALLWELL 2027-01-07），其餘為已知講座持續宣傳或不符合準則。",
       "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
@@ -4779,8 +4878,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1798419657384,
-      "lastNote": "多組關鍵字搜尋香港活動，未發現符合準則新講座；搜尋索引覆蓋有限，不能保證全部活動被索引。",
+      "lastCheckedAt": 1798430420751,
+      "lastNote": "以投資講座、理財、市場展望、退休、強積金、物業、家族辦公室等關鍵字搜尋；未發現已知清單以外新講座，已知iGM 2027-01-16場仍列示。覆蓋受搜尋索引所限，非全量瀏覽。",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -4789,8 +4888,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1798419657384,
-      "lastNote": "搜尋Meetup、Luma、ACCUPASS等；多為已知活動、海外或邀請制已排除。",
+      "lastCheckedAt": 1798430420751,
+      "lastNote": "搜尋Meetup及Luma；新發現Longevity Innovation Summit（2026-12-29）已核實原文。已知MOTIVATE Sundays、外匯煉金術簡介會、大灣區稅務仍列示，未見重要變更。覆蓋受搜尋索引所限。",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -4799,8 +4898,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1798419657384,
-      "lastNote": "搜尋銀行證券基金保險交易所課程機構活動頁，覆核12月底至2月；發現HKU SPACE三個短期工作坊，恒生強積金Members場未能確認公眾可報名故未收錄，其餘多已知/長期課程/已結束。",
+      "lastCheckedAt": 1798430451858,
+      "lastNote": "以銀行、證券、基金、保險、交易所、課程機構及2027展望、MPF退休、稅務、家族辦公室等關鍵字搜尋並開原文核實；未發現已知清單以外新講座。部分場次只限會員/受邀/學生已排除；一場未顯示具體日期未能核實不回報。",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
