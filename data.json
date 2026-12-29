@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:10:06.648824Z",
+  "updatedAt": "2026-12-29T01:03:40.052497Z",
   "seminars": [
     {
       "changedNote": null,
@@ -847,6 +847,45 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1799224200000,
+      "eventStart": 1799218800000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798506038011,
+      "format": "網上",
+      "id": 117,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798506038011,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "StartmeupHK",
+          "url": "https://www.startmeup.hk/events-detail/hktisc-ip-training-unlock-the-value-of-your-intellectual-property-from-innovation-to-financing-opportunities/"
+        }
+      ],
+      "organizer": "香港生產力促進局 HKPC（HKTISC IP Training）",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": "https://www.startmeup.hk/events-detail/hktisc-ip-training-unlock-the-value-of-your-intellectual-property-from-innovation-to-financing-opportunities/",
+      "speakers": "Ms Stella Law（Regional Executive Director, CHFT Advisory and Appraisal Limited）、Ms Maggie Lam（Consultant, Intellectual Property Management, HKPC）",
+      "summary": "講解專利等無形資產估值如何支援授權、投資洽談及融資機會，並介紹政府「專利估值支援計劃」（PVSS）對合資格中小企嘅資助。",
+      "tags": [
+        "專業培訓"
+      ],
+      "timeLabel": "2027年1月6日（三）下午3:00–4:30",
+      "title": "[HKTISC IP Training] Unlock the Value of Your Intellectual Property: From Innovation to Financing Opportunities",
+      "topics": [
+        "融資",
+        "知識產權估值",
+        "中小企融資"
+      ],
+      "venue": "網上（Zoom）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1799240400000,
       "eventStart": 1799235000000,
       "feeLabel": "免費",
@@ -1042,13 +1081,19 @@
       "isFree": null,
       "language": null,
       "lastChangedAt": null,
-      "lastSeenAt": 1798430420751,
+      "lastSeenAt": 1798506008535,
       "links": [
         {
           "platform": "Facebook",
           "postType": "帖文",
           "sourceName": "All Well 中正金融",
           "url": "https://facebook.com/100063831081941/posts/pfbid02wEVNZ6ZKPsFC8J2UADupwvyiFAim3DQ9nPffkKmhditgEs9MH5u1qeCtxAzGwUErl/"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "All Well 中正金融",
+          "url": "https://www.facebook.com/allwellmanagement/posts/pfbid02wEVNZ6ZKPsFC8J2UADupwvyiFAim3DQ9nPffkKmhditgEs9MH5u1qeCtxAzGwUErl"
         }
       ],
       "organizer": "ALLWELL 中正金融 × 意博資本",
@@ -1056,7 +1101,7 @@
       "regDeadline": null,
       "registrationUrl": "https://event.ir.allwell.hk/signup.html?e=b607c2&src=Facebook",
       "speakers": "郭思治、鄧聲興",
-      "summary": "ALLWELL 中正金融與意博資本合辦的專題投資分享會，由郭思治及鄧聲興講解2027年環球及港股市場新形勢、板塊輪動與開年部署；帖文於2026-12-28新發布，名額有限、先到先得，原文未列費用。",
+      "summary": "已知講座仍在宣傳：ALLWELL於2026-12-28在Facebook再發帖；日期時間地點與已知一致，未見重要變更，費用原文未提及。",
       "tags": [],
       "timeLabel": "2027年1月7日（星期四）下午2:00–4:30",
       "title": "2027 投資點部署｜兩大名家齊集 解讀市場新形勢",
@@ -1644,6 +1689,48 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1799487000000,
+      "eventStart": 1799476200000,
+      "feeLabel": null,
+      "firstSeenAt": 1798506008535,
+      "format": "實體",
+      "id": 115,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798506008535,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "YF Life Agency 萬通保險理財策劃師專頁",
+          "url": "https://www.facebook.com/yflifeagency/posts/pfbid02ZvZQnjrxspVT8KxZgxJcrUNQjXKn5vBix9YWT6t4RcT8G83v3jzZ7WtoFV9ieRufl"
+        }
+      ],
+      "organizer": "萬通保險 YF Life",
+      "organizerType": "保險公司",
+      "regDeadline": null,
+      "registrationUrl": "https://yflife.wufoo.com/forms/z1ayabss1o1b93h/",
+      "speakers": "李丞責博士、麥永樑先生（摩根基金（亞洲）有限公司）",
+      "summary": "萬通保險2026-12-28發布，標示為客戶講座但附公開報名連結、原文未寫只限現有客戶；內容包括2027亞股／中國經濟／AI投資展望及羊年運程。",
+      "tags": [
+        "客戶講座"
+      ],
+      "timeLabel": "2027年1月9日（星期六）下午2:30–5:30（下午1:45開始登記）",
+      "title": "《喜氣洋羊》客戶講座（李丞責博士 + 摩根資產管理）",
+      "topics": [
+        "2027投資展望",
+        "亞洲股市",
+        "中國經濟",
+        "AI投資",
+        "財富規劃",
+        "玄學開運"
+      ],
+      "venue": "萬通商學院（灣仔告士打道38號萬通保險中心5樓）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1799577000000,
       "eventStart": 1799571600000,
       "feeLabel": "免費",
@@ -1927,6 +2014,46 @@
         "市場展望"
       ],
       "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799929800000,
+      "eventStart": 1799924400000,
+      "feeLabel": "HK$50起（Eventbrite票價HK$50–83.36）",
+      "firstSeenAt": 1798506038011,
+      "format": "實體",
+      "id": 116,
+      "isFree": false,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798506038011,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Eventbrite香港",
+          "url": "https://www.eventbrite.hk/e/energizing-commercial-real-estate-with-sports-driven-strategies-tickets-2006476160208?aff=ebdssbcitybrowse"
+        }
+      ],
+      "organizer": "RICS（Royal Institution of Chartered Surveyors）",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": "https://www.eventbrite.hk/e/energizing-commercial-real-estate-with-sports-driven-strategies-tickets-2006476160208?aff=ebdssbcitybrowse",
+      "speakers": "Kevin Lam FRICS（Founder & Executive Director, Active Real Estate National Services Limited）",
+      "summary": "探討香港商業地產空置率上升下，如何以體育及健身設施活化閒置寫字樓與商場，發掘物業投資及組合增值機會；設1小時Informal CPD。",
+      "tags": [
+        "專業進修",
+        "CPD"
+      ],
+      "timeLabel": "2027年1月14日（四）晚上7:00–8:30",
+      "title": "Energizing Commercial Real Estate with Sports-Driven Strategies",
+      "topics": [
+        "物業",
+        "商業地產投資",
+        "資產活化"
+      ],
+      "venue": "MU Tower, Room 1105, 18 Hung Luen Road, Hung Hom, Hong Kong"
     },
     {
       "changedNote": null,
@@ -2346,6 +2473,55 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1800171000000,
+      "eventStart": 1800163800000,
+      "feeLabel": "費用全免，名額有限，先到先得",
+      "firstSeenAt": 1798506008535,
+      "format": "實體",
+      "id": 114,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798506008535,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "FM財自",
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0YnvbkvXUX7HhTiZBJLbQ1JZXUFoLNmBWdMh5VZx3QQHrVJtA8FanNC7qVCk6h9Rrl&id=100085081699064"
+        },
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "投資理財📈FM財自 (@fmchoyg)",
+          "url": "https://www.instagram.com/p/DhfPN-gil93/"
+        }
+      ],
+      "organizer": "FM財自",
+      "organizerType": "媒體",
+      "regDeadline": null,
+      "registrationUrl": "https://forms.gle/Gb7s81oPLJYpZ7Xu8",
+      "speakers": "林浩樑 (Lemon)、李星宇 (Chris)、李佳原 (Sam)、施永青（特邀嘉賓）、潘曉彤 (Kimmy)（主持）",
+      "summary": "FM財自主辦，方德證券、華夏基金(香港)、中信証券支持，am730媒體支持；講港美股布局、ETF配置、輪證策略同香港樓市展望，2026-12-28發布。",
+      "tags": [
+        "方德證券、華夏基金(香港)、中信証券支持",
+        "am730媒體支持"
+      ],
+      "timeLabel": "2027年1月17日（星期日）下午1:30至3:30（下午1:00登記入場）",
+      "title": "2027跨市場研討會：掌握港美股投資先機 x 香港樓市把脈",
+      "topics": [
+        "港股",
+        "美股",
+        "ETF",
+        "輪證",
+        "香港樓市",
+        "市場展望"
+      ],
+      "venue": "尖沙咀美麗華酒店18樓 The Ballroom Four"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1800239400000,
       "eventStart": 1800232200000,
       "feeLabel": "會員免費；非會員費用未公布，須申請並經審核（只限過去12個月未參加其活動的高級市場營銷人員，不包括銷售職位）",
@@ -2584,6 +2760,41 @@
         "家族辦公室"
       ],
       "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800444600000,
+      "eventStart": 1800441000000,
+      "feeLabel": "HK$180 / HK$240（原文票價列示，未標明票種類別）",
+      "firstSeenAt": 1798506038011,
+      "format": "實體",
+      "id": 118,
+      "isFree": false,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798506038011,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "香港稅務學會 TIHK",
+          "url": "https://www.tihk.org.hk/event/20270120-unlocking-hong-kongs-enhanced-ip-tax-deductions-key-changes-and-practical-insights/"
+        }
+      ],
+      "organizer": "香港稅務學會 TIHK（The Taxation Institute of Hong Kong）",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": "https://www.tihk.org.hk/event/20270120-unlocking-hong-kongs-enhanced-ip-tax-deductions-key-changes-and-practical-insights/",
+      "speakers": "Mr. Anlio Shi, Partner, KPMG China；Mr. Alan Lau, Senior Manager, Tax Policy and Knowledge Management, KPMG China",
+      "summary": "講解香港擬加強知識產權稅務扣除制度，包括放寬IP購置成本扣除限制及新增IP使用權預付許可費扣除，並討論香港利得稅的實務影響。",
+      "tags": [],
+      "timeLabel": "2027年1月20日（星期三）下午6:30–7:30",
+      "title": "Unlocking Hong Kong’s enhanced IP tax deductions – Key changes and practical insights",
+      "topics": [
+        "稅務"
+      ],
+      "venue": "TIHK Office, Unit 2205, 22/F, Wu Chung House, 213 Queen’s Road East, Wan Chai, Hong Kong"
     },
     {
       "changedNote": null,
@@ -4390,6 +4601,26 @@
   ],
   "runs": [
     {
+      "finishedAt": 1798506038011,
+      "foundNew": 5,
+      "highlights": [
+        "2027跨市場研討會：掌握港美股投資先機 x 香港樓市把脈｜17/1（週日） 下午1:30｜FM財自｜港股／美股／ETF｜費用全免，名額有限，先到先得｜實體",
+        "《喜氣洋羊》客戶講座（李丞責博士 + 摩根資產管理）｜9/1（週六） 下午2:30｜萬通保險 YF Life｜2027投資展望／亞洲股市／中國經濟｜實體",
+        "Energizing Commercial Real Estate with Sports-Driven Strategies｜14/1（週四） 下午7:00｜RICS（Royal Institution of Chartered Surveyors）｜物業／商業地產投資／資產活化｜HK$50起（Eventbrite票價HK$50–83.36）｜實體",
+        "[HKTISC IP Training] Unlock the Value of Your Intellectual Property: From Innovation to Financing Opportunities｜6/1（週三） 下午3:00｜香港生產力促進局 HKPC（HKTISC IP Training）｜融資／知識產權估值／中小企融資｜免費｜網上",
+        "Unlocking Hong Kong’s enhanced IP tax deductions – Key changes and practical insights｜20/1（週三） 下午6:30｜香港稅務學會 TIHK（The Taxation Institute of Hong Kong）｜稅務｜HK$180 / HK$240（原文票價列示，未標明票種類別）｜實體"
+      ],
+      "id": 23,
+      "lastActivityAt": 1798506038011,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 8,
+      "startedAt": 1798505829736,
+      "status": "done",
+      "summary": "今次日常檢查（runId=23）覆蓋17個啟用來源：種子媒體Instagram五個已知帳號逐篇讀2026-12-28起帖文（共36篇）未見新講座；Facebook六個種子專頁因connector 403未能逐頁讀時間線，改用關鍵字搜尋未見新宣傳，如實標failed；AAStocks官方IG handle仍未核實標failed；Meta廣告庫因PROFESSIONAL_CONSENT_REQUIRED需用戶授權未能讀取標failed，唔代表冇新廣告。公開帖文搜尋、活動平台及主辦網站搜尋完成但屬索引式覆蓋，唔保證窮盡。新發現5項：FM財自2027跨市場研討會（1月17日）、萬通保險《喜氣洋羊》客戶講座（1月9日，附公開報名連結）、RICS商業地產講座（1月14日）、HKPC知識產權融資培訓（1月6日）、TIHK知識產權稅務扣除講座（1月20日）。已知ALLWELL 1月7日講座仍在宣傳，覆核日期地點無重要變更；iGM 1月16日等已知項目覆核亦無變更。",
+      "updatedCount": 0
+    },
+    {
       "finishedAt": 1798441783832,
       "foundNew": 1,
       "highlights": [
@@ -4744,33 +4975,14 @@
       "status": "failed",
       "summary": "檢查逾時：運行超過60分鐘未有回報，已標記失敗，可重新啟動檢查。",
       "updatedCount": 0
-    },
-    {
-      "finishedAt": 1797997159726,
-      "foundNew": 4,
-      "highlights": [
-        "股神投資 12 法則工作坊｜26/12（週六） 上午11:00｜小富派 Master of Trend｜股票／價值投資／港股｜免費｜網上",
-        "Hong Kong Info Session and Masterclass on \"2027 Economic Outlook: Implications for Hong Kong and the Greater Bay Area\"｜21/1（週四） 上午12:00｜CUHK EMBA Programme（香港中文大學工商管理碩士課程）｜宏觀／市場展望｜實體",
-        "AI 2030 Summit Hong Kong 2027｜25/1（週一） 上午9:00｜AI 2030｜AI與金融服務／銀行／保險／財富管理／融資與投資｜US$49起（Eventbrite票價US$52.60–519.25，以結帳頁為準）｜實體",
-        "Bitcoin Hong Kong 2027｜26/8（週四） 上午8:00｜Bitcoin Hong Kong｜加密貨幣｜GA US$62起（假期優惠至1月4日23:59 HKT）；GA+ US$116；Whale Pass US$1,349｜實體"
-      ],
-      "id": 3,
-      "lastActivityAt": null,
-      "mode": "routine",
-      "sourcesChecked": 9,
-      "sourcesFailed": 8,
-      "startedAt": 1797997048814,
-      "status": "done",
-      "summary": "日常檢查完成：新發現4項（小富派股神投資12法則12/26免費Zoom、CUHK EMBA 2027經濟展望大師班1/21、AI 2030 Summit 1/25、Bitcoin Hong Kong 2027年8/26-27），並回報已知TC Sir仍宣傳以合併新FB連結。覆核已知TC Sir、01智勝、方德、郭Sir、耀才、退休三寶、ULI（截止1月18日）、HKU SPACE、HKICPA、灼見名家、中銀保誠MPF、ONC稅務、Consensus、Asia Private Equity等仍宣傳，未見日期地點費用截止重要變更。需審批的Solana Accelerate及The Forum、只限資深營銷人員的Marketing Society場次已排除。限制：Meta廣告庫403覆蓋為零、六間種子媒體FB timeline不可讀、AAStocks官方IG未核實、IG數據可能延遲、全港帖文及活動平台屬排名/索引搜尋非全覽，可能遺漏。",
-      "updatedCount": 0
     }
   ],
   "sources": [
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1798441783832,
-      "lastNote": "專頁 timeline 403 讀唔到；作者過濾關鍵字搜尋只見《美股FocUS》日常節目帖，無講座宣傳命中，覆蓋不完整。",
+      "lastCheckedAt": 1798506008535,
+      "lastNote": "facebook connector讀專頁回HTTP 403 Profile Not Accessible（只支援本人/好友）；改用social.search按作者@hketpage加講座關鍵字查2026-12-28起帖文回0結果，闊搜只見日常市況直播，未能逐頁讀原文時間線，未發現新講座宣傳。",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -4779,8 +4991,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1798441783832,
-      "lastNote": "已讀 @hket_news 2026-12-24至27日帖文，無講座宣傳。",
+      "lastCheckedAt": 1798506008535,
+      "lastNote": "instagram connector讀@hket_news自2026-12-28起6篇帖文，未見投資理財講座宣傳。",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -4789,8 +5001,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1798441783832,
-      "lastNote": "專頁可解析但 timeline 讀唔到；關鍵字搜尋無講座帖回傳，覆蓋不完整。",
+      "lastCheckedAt": 1798506008535,
+      "lastNote": "facebook connector無法讀非好友專頁時間線（403）；social.search按作者@etnet.com.hk加講座關鍵字查2026-12-28起回0結果，未能逐頁讀原文，未發現新講座宣傳。",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -4799,8 +5011,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1798441783832,
-      "lastNote": "已讀 @etnet.hk 近期帖文（新聞／生活資訊），無講座宣傳。",
+      "lastCheckedAt": 1798506008535,
+      "lastNote": "instagram connector讀@etnet.hk自2026-12-28起7篇帖文，只見新聞及稅貸產品比較，未見講座宣傳。",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -4809,8 +5021,8 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1798441783832,
-      "lastNote": "FB handle 未能核實，關鍵字及網頁搜尋無講座帖回傳，未能逐帖查專頁。",
+      "lastCheckedAt": 1798506008535,
+      "lastNote": "FB主頁handle未核實且connector無法讀專頁時間線；social.search以香港01加投資講座/01智勝投資講座關鍵字查2026-12-28起回0結果，未能逐頁讀原文，未發現新講座宣傳（已知01智勝講座未見新帖）。",
       "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
@@ -4819,8 +5031,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1798441783832,
-      "lastNote": "已讀 @hk01_hk 近期帖文，無講座宣傳；已知01智勝投資講座（2027-01-09）無新變更帖。",
+      "lastCheckedAt": 1798506008535,
+      "lastNote": "instagram connector讀@hk01_hk自2026-12-28起16篇帖文，未見投資理財講座宣傳。",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -4829,8 +5041,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1798441783832,
-      "lastNote": "專頁可解析但 timeline 讀唔到；關鍵字搜尋無講座帖回傳，覆蓋不完整。",
+      "lastCheckedAt": 1798506008535,
+      "lastNote": "facebook connector無法讀非好友專頁時間線（403）；social.search按作者@hongkongeconomicjournal加講座關鍵字查2026-12-28起回0結果，未能逐頁讀原文，未發現新講座宣傳。",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -4839,8 +5051,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1798441783832,
-      "lastNote": "已讀 @hkej1973 近期帖文（專欄／新聞），無講座宣傳。",
+      "lastCheckedAt": 1798506008535,
+      "lastNote": "instagram connector讀@hkej1973自2026-12-28起4篇帖文，均為新聞/專欄，未見講座宣傳。",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -4849,8 +5061,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1798441783832,
-      "lastNote": "專頁可解析但 timeline 讀唔到；關鍵字搜尋無講座帖回傳，覆蓋不完整。",
+      "lastCheckedAt": 1798506008535,
+      "lastNote": "facebook connector無法讀非好友專頁時間線（403）；social.search按作者@businessfocus.io加講座關鍵字查2026-12-28起回0結果，未能逐頁讀原文，未發現新講座宣傳。",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -4859,8 +5071,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1798441783832,
-      "lastNote": "已讀 @businessfocus.io 近期帖文（社會／財經新聞），無講座宣傳。",
+      "lastCheckedAt": 1798506008535,
+      "lastNote": "instagram connector讀@businessfocus.io自2026-12-28起3篇帖文，只見慳稅攻略及專欄，未見講座宣傳。",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -4869,8 +5081,8 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1798441783832,
-      "lastNote": "專頁可解析但 timeline 讀唔到；關鍵字及網頁搜尋無講座帖回傳，覆蓋不完整。已知TC Sir講座（2027-01-16）無新變更帖。",
+      "lastCheckedAt": 1798506008535,
+      "lastNote": "facebook connector無法讀非好友專頁時間線（403）；social.search按作者@AAStocks.com.Limited加講座關鍵字查2026-12-28起回0結果，闊搜只見日常市況直播，未能逐頁讀原文，未發現新講座宣傳。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
@@ -4879,8 +5091,8 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1798441783832,
-      "lastNote": "官方 handle 仍未核實；搜尋所得 @aastocks 為私人帳戶，明顯非官方，無法檢查。",
+      "lastCheckedAt": 1798506008535,
+      "lastNote": "官方IG handle未核實；account-search候選@aastocks經profile核實為私人個人帳號，非官方專頁，不敢估用，故未能檢查。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Instagram",
@@ -4889,8 +5101,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1798441534527,
-      "lastNote": "facebook/instagram connector 無廣告庫查詢功能，本次無 live browser 可查廣告庫，browser.search 只搵到使用指南、無實際香港廣告結果；未能以投資講座、財經講座、研討會、分享會、投資展望、市場展望、理財講座、webinar、seminar 等關鍵字查投放地區香港的廣告，覆蓋有缺口。",
+      "lastCheckedAt": 1798506008535,
+      "lastNote": "meta_ads ads_library_search呼叫（投資講座、HK、ACTIVE）回PROFESSIONAL_CONSENT_REQUIRED，需用戶在Meta Business Manager同意卡授權後先可查；今次未能讀取任何廣告庫內容，唔代表冇新廣告。",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -4899,8 +5111,8 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1798441534527,
-      "lastNote": "以 social.search 多組關鍵字（投資講座／理財講座／投資展望／物業／加密貨幣／MPF／保險退休／證券／銀行 webinar／英文 seminar 等，2026-12-24 起）搜尋，並以 facebook events discover 查投資講座／investment seminar 無結果；新發現1項網上理財分享會。限制：語意搜尋非平台原生全量關鍵字搜尋，覆蓋不保證完整。",
+      "lastCheckedAt": 1798506008535,
+      "lastNote": "social.search（since 2026-12-28）以投資講座/2027投資展望/理財講座/退休/MPF/物業按揭/加密貨幣等關鍵字搜FB/IG/Threads，再開原文核實。發現FM財自1月17日、萬通保險客戶講座1月9日，已知ALLWELL 1月7日仍宣傳且無變更。其餘多為已知講座、日常直播、課程招生或無具體場次，已排除。公開搜尋覆蓋有限。",
       "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
@@ -4909,8 +5121,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1798441476474,
-      "lastNote": "以投資講座、理財講座、investment seminar、finance 等關鍵字搜尋 Eventbrite 香港及 eventbrite.hk；找到的相關未舉行場次均為已知講座（如 iGM 2027-01-16、Hong Kong and China Economic Outlook 2027-01-27），無新公眾投資理財講座，無已知講座重要變更。搜尋索引未必涵蓋平台全部活動。",
+      "lastCheckedAt": 1798506038011,
+      "lastNote": "以中英文關鍵字（投資講座/理財講座/investment seminar/finance/wealth）搜尋並開啟Eventbrite香港列表及個別活動頁核實。結果多為已過期或已知項目（如iGM 1月16日場，覆核無變更）；新發現1項商業地產投資講座。限制：列表只顯示部分精選活動，搜尋索引可能延遲，未能保證涵蓋全部新上架活動。",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -4919,8 +5131,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1798441476474,
-      "lastNote": "搜尋 Meetup 香港投資／理財／finance／investing／trading 活動；相關場次均為已知講座（如 MOTIVATE Community、大灣區稅務、外匯煉金術簡介會），其餘為創業網絡、社交或海外場次。無新符合準則講座，無已知講座重要變更。搜尋索引未必涵蓋平台全部活動。",
+      "lastCheckedAt": 1798506038011,
+      "lastNote": "搜尋Meetup、Accupass、KKTIX、活動通及Luma並開啟群組頁核實。Accupass/KKTIX多為舊活動或台灣活動；Luma多為已知或邀請制已排除；Meetup/StartmeupHK新發現1項IP融資培訓。已知MOTIVATE、60分鐘大灣區稅務等覆核無重要變更。限制：依賴搜尋引擎索引，覆蓋不完整。",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -4929,8 +5141,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1798441476474,
-      "lastNote": "搜尋銀行、證券、基金、保險、交易所、課程機構及專業團體 2027 年投資展望／理財／強積金／退休／物業／加密貨幣講座；相關公眾場次均為已知講座。新候選經原文核實後分別屬學生、客戶／核准參與者、高級專業人士、指定成員、行政培訓、邀請制或長期課程招生，已排除。無已知講座重要變更。",
+      "lastCheckedAt": 1798506038011,
+      "lastNote": "以多組關鍵字及site:搜尋銀行（滙豐、恒生、中銀）、證券/基金、保險、港交所、HKU SPACE、稅務學會、家族辦公室/傳承、物業及加密貨幣等主辦網站並開原文核實。搜尋索引並非窮盡。今次新增1項TIHK稅務講座；其餘符合範圍者多屬已知項目，未見重要變更。只限特區政府僱員、exclusive或只限學生者已排除；無日期地點費用者未回報以免臆測。",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
