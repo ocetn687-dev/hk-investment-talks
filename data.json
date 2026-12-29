@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T01:03:40.052497Z",
+  "updatedAt": "2026-12-29T04:01:36.204175Z",
   "seminars": [
     {
       "changedNote": null,
@@ -592,6 +592,47 @@
         "主動及被動收入"
       ],
       "venue": "Zoom（網上）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799139600000,
+      "eventStart": 1799136000000,
+      "feeLabel": "HKIRA會員免費；非會員HK$100",
+      "firstSeenAt": 1798516686894,
+      "format": "網上",
+      "id": 119,
+      "isFree": false,
+      "language": "English",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798516686894,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "HKIRA - Hong Kong Investor Relations Association",
+          "url": "https://www.facebook.com/hkira.official/posts/pfbid0Wwa9LAuDcRfZjqhmHMCxQZKwzELsmvKqqMc3VrsNhTu8YTmA1io3Ap6QLgRjzYzhl"
+        }
+      ],
+      "organizer": "HKIRA - Hong Kong Investor Relations Association（香港投資者關係協會）× Vialto Partners",
+      "organizerType": "專業團體",
+      "regDeadline": 1798732799000,
+      "registrationUrl": "https://hkira.glueup.com/event/203463/",
+      "speakers": "Hayley Chan（Associate Director, Vialto Partners Hong Kong）；Gertie Chen（Partner, Vialto Partners Tax Advisory, Shanghai）；Iris Lai（Director, Vialto Partners Hong Kong）",
+      "summary": "探討跨司法管轄區員工股權獎勵的稅務、薪酬及流動規則治理風險，附案例研究；可申請1 CPD小時。",
+      "tags": [
+        "會員優先",
+        "CPD"
+      ],
+      "timeLabel": "2027年1月5日（星期二）下午4:00–5:00",
+      "title": "Strengthening Investor Confidence Through Effective Equity Governance and Global Compliance",
+      "topics": [
+        "稅務",
+        "股權激勵／薪酬治理",
+        "跨境合規",
+        "投資者關係"
+      ],
+      "venue": "Online via Zoom"
     },
     {
       "changedNote": null,
@@ -1447,14 +1488,14 @@
       "claimWarning": false,
       "eventEnd": 1799481600000,
       "eventStart": 1799470800000,
-      "feeLabel": "免費",
+      "feeLabel": "費用全免，名額有限，先到先得",
       "firstSeenAt": 1797994211790,
       "format": "實體",
       "id": 6,
       "isFree": true,
       "language": "廣東話",
-      "lastChangedAt": 1798430451858,
-      "lastSeenAt": 1798430451858,
+      "lastChangedAt": 1798516686894,
+      "lastSeenAt": 1798516686894,
       "links": [
         {
           "platform": "Facebook",
@@ -1503,14 +1544,20 @@
           "postType": "帖文",
           "sourceName": "陳刀仔",
           "url": "https://facebook.com/100058705011206/posts/pfbid02oK9ouunLWfRo9ph1ocGEbTZr7hsaViCc1XnuF7QHRtHjAdsmUnePPQZjvHDhhBoFl/"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "陳刀仔",
+          "url": "https://www.facebook.com/littleknifechan/posts/pfbid02oK9ouunLWfRo9ph1ocGEbTZr7hsaViCc1XnuF7QHRtHjAdsmUnePPQZjvHDhhBoFl"
         }
       ],
       "organizer": "方德證券／方德智投",
       "organizerType": "證券行",
       "regDeadline": null,
       "registrationUrl": "https://forms.gle/Cb2yzD8QZ5bK6zWw5",
-      "speakers": "陳刀仔、李聲揚、張建泰、黃偉豪、K. Ho",
-      "summary": "2026-12-28帖文再次宣傳已知場次，詳情與已知一致，未見變更。",
+      "speakers": "陳刀仔",
+      "summary": "已知講座的新宣傳帖文（陳刀仔專頁2026-12-28發布）：講2027年守攻策略、倉位現金比例、止蝕及板塊輪動部署；報名方式為留言／DM「投資講座」。時間地點與已知記錄一致，無重要變更，供合併連結。",
       "tags": [
         "產品推銷型",
         "免費",
@@ -1518,7 +1565,7 @@
         "已知講座仍在宣傳",
         "免費講座"
       ],
-      "timeLabel": "2027年1月9日下午1:00–4:00",
+      "timeLabel": "2027年1月9日（星期六）下午1:00–4:00（12:00入場）",
       "title": "陳李張黃何：2027年宜守．宜攻策略",
       "topics": [
         "宏觀市場",
@@ -2304,18 +2351,18 @@
       "venue": "屯門啟民徑18號仁愛堂賽馬會社區及體育中心2樓「仁愛堂賽馬會職涯發展及創業支援中心」"
     },
     {
-      "changedNote": null,
+      "changedNote": "地點有變、費用有變",
       "claimWarning": false,
       "eventEnd": 1800079200000,
       "eventStart": 1800072000000,
-      "feeLabel": "HK$0",
+      "feeLabel": "免費",
       "firstSeenAt": 1797994211790,
       "format": "實體",
       "id": 11,
       "isFree": true,
       "language": "廣東話",
-      "lastChangedAt": null,
-      "lastSeenAt": 1797994405613,
+      "lastChangedAt": 1798516754901,
+      "lastSeenAt": 1798516754901,
       "links": [
         {
           "platform": "活動平台",
@@ -2328,15 +2375,15 @@
       "organizerType": "金融機構",
       "regDeadline": null,
       "registrationUrl": "https://www.eventbrite.hk/e/2027-igm-what-where-to-invest-2027-1h-seminar-tickets-2004800730954?aff=oddtdtcreator",
-      "speakers": "黃梓泓、梁貫洋、林健榮",
-      "summary": "11:30開始登記入場；刊登日期未有提及。",
+      "speakers": "黃梓泓（PIMCO 客戶經理）；梁貫洋（iFAST Global Markets HK 高級投資顧問）；林健榮（Global X by Mirae Asset 中介業務主管）",
+      "summary": "已知講座仍在 Eventbrite 宣傳，日期、時間、地點及免費安排與已知資料一致，未見重要變更；剖析2027年宏觀局勢及以債券、ETF、互惠基金作多元資產配置。",
       "tags": [
         "產品推銷型",
         "免費",
         "實體",
         "廣東話"
       ],
-      "timeLabel": "1月16日中午12:00–下午2:00",
+      "timeLabel": "下午12:00至2:00（11:30入場）",
       "title": "免費投資講座｜2027投資市場前瞻：多元靈活資產配置攻略 - iGM What & Where to Invest 2027 1H Seminar",
       "topics": [
         "宏觀市場",
@@ -2348,7 +2395,7 @@
         "市場展望",
         "基金"
       ],
-      "venue": "Suite 702, Tower 5, The Gateway, 15 Canton Road, Tsim Sha Tsui, Hong Kong"
+      "venue": "Suite 702, Tower 5, The Gateway, 15號 Canton Road, Hong Kong（尖沙咀港威大廈）"
     },
     {
       "changedNote": null,
@@ -2558,6 +2605,45 @@
         "投資決策"
       ],
       "venue": "HSBC Main Building, 1 Queen's Road Central, Central, Hong Kong"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1800288000000,
+      "feeLabel": null,
+      "firstSeenAt": 1798516686894,
+      "format": "實體",
+      "id": 120,
+      "isFree": null,
+      "language": "廣東話／中文",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798516686894,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "香港市場先生",
+          "url": "https://www.facebook.com/Mr.Market.HK/posts/pfbid02PwkDvbmSWyCAdafSbvU9Wksrw97Gimzu1PKcYVsQoCLHKMdWyefzG2ify63khBrrl"
+        }
+      ],
+      "organizer": "香港市場先生",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": "香港市場先生",
+      "summary": "主辦者於2026-12-29帖文宣布2027年看好保險股，1月19日有一場投資講座講解保險股投資邏輯；帖文未公布時間、地點、形式、費用或報名方法，待跟進。",
+      "tags": [
+        "資料待公布"
+      ],
+      "timeLabel": "2027年1月19日，時間待公布",
+      "title": "香港市場先生投資講座：保險股投資邏輯",
+      "topics": [
+        "股票",
+        "保險股",
+        "市場展望"
+      ],
+      "venue": null
     },
     {
       "changedNote": null,
@@ -3459,6 +3545,48 @@
         "退休"
       ],
       "venue": "The Corner，觀塘海濱道133號萬兆豐中心8樓F室（近牛頭角站B6出口）；亦可選 Zoom 參加"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1801040400000,
+      "eventStart": 1801033200000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798516754901,
+      "format": "實體",
+      "id": 121,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798516754901,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Eventbrite 香港",
+          "url": "https://www.eventbrite.hk/e/2008014478359?aff=ebdssbdestsearch"
+        }
+      ],
+      "organizer": "Unicorn Wealth",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.eventbrite.hk/e/2008014478359?aff=ebdssbdestsearch",
+      "speakers": null,
+      "summary": "Unicorn Wealth 在 Eventbrite 新列示的一對一免費諮詢場次，涵蓋財務健檢、退休規劃、保單信託及家庭信託、稅務及跨代規劃；屬諮詢而非一般講座，已加標籤供區分。",
+      "tags": [
+        "一對一諮詢",
+        "產品推銷型"
+      ],
+      "timeLabel": "下午3:00至5:00",
+      "title": "財富傳承，未雨綢繆｜一對一免費財務策劃及信託安排諮詢",
+      "topics": [
+        "財富傳承",
+        "家族辦公室",
+        "退休",
+        "保險理財",
+        "稅務"
+      ],
+      "venue": "Harbour City, Canton Road, Tsim Sha Tsui, KOW（尖沙咀海港城）"
     },
     {
       "changedNote": null,
@@ -4428,6 +4556,56 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1811952000000,
+      "feeLabel": "$5,000（資產管理公司及服務供應商；合資格投資者免費登記）",
+      "firstSeenAt": 1798516754901,
+      "format": "實體",
+      "id": 122,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798516754901,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "Markets Group",
+          "url": "https://www.marketsgroup.org/forums/altshk"
+        },
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "LiquidityFinder",
+          "url": "https://liquidityfinder.com/events/altshk-alternative-investment-forum-2027"
+        }
+      ],
+      "organizer": "Markets Group（與 CAIA Association 合辦）",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.marketsgroup.org/forums/altshk",
+      "speakers": null,
+      "summary": "Markets Group 與 CAIA Association 合辦的一天另類投資論壇，面向機構投資者、家族辦公室及資產管理人；官方頁確認地點及票價，2027年6月3日日期由 LiquidityFinder 活動列示核實，官方頁抽取文字未顯示日期及時間。",
+      "tags": [
+        "機構投資者",
+        "專業論壇"
+      ],
+      "timeLabel": "時間待公布",
+      "title": "Alternative Investment Forum Hong Kong (ALTSHK 2027)",
+      "topics": [
+        "另類投資",
+        "私募股權",
+        "私募信貸",
+        "房地產",
+        "加密貨幣",
+        "資產配置",
+        "家族辦公室"
+      ],
+      "venue": "St. Regis Hong Kong, One Harbour Drive, Wan Chai, Hong Kong"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1814270400000,
       "eventStart": 1814266800000,
       "feeLabel": "免費（電話登記）",
@@ -4560,6 +4738,50 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1822838400000,
+      "feeLabel": "$3,000（資產管理公司及服務供應商；合資格投資者免費登記）",
+      "firstSeenAt": 1798516754901,
+      "format": "實體",
+      "id": 123,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798516754901,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "Markets Group",
+          "url": "https://www.marketsgroup.org/forums/Hong-Kong-Investors-Forum"
+        }
+      ],
+      "organizer": "Markets Group",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.marketsgroup.org/forums/Hong-Kong-Investors-Forum",
+      "speakers": null,
+      "summary": "Markets Group 第8屆香港投資者論壇，面向機構投資者、資產配置者及私人財富領袖，討論宏觀、私募市場、固定收益、實物資產及組合建構；官方頁已開放登記。",
+      "tags": [
+        "機構投資者",
+        "專業論壇"
+      ],
+      "timeLabel": "時間待公布",
+      "title": "Hong Kong Investment Summit & Asset Management Forum（8th Hong Kong Investors Forum 2027）",
+      "topics": [
+        "資產配置",
+        "另類投資",
+        "私募市場",
+        "固定收益",
+        "股票",
+        "ESG",
+        "家族辦公室"
+      ],
+      "venue": "St. Regis Hong Kong, One Harbour Drive, Wan Chai, Hong Kong"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1823615999000,
       "eventStart": 1823356800000,
       "feeLabel": null,
@@ -4600,6 +4822,28 @@
     }
   ],
   "runs": [
+    {
+      "finishedAt": 1798516754901,
+      "foundNew": 5,
+      "highlights": [
+        "Strengthening Investor Confidence Through Effective Equity Governance and Global Compliance｜5/1（週二） 下午4:00｜HKIRA - Hong Kong Investor Relations Association（香港投資者關係協會）× Vialto Partners｜稅務／股權激勵／薪酬治理／跨境合規｜HKIRA會員免費；非會員HK$100｜網上",
+        "香港市場先生投資講座：保險股投資邏輯｜19/1（週二） 上午12:00｜香港市場先生｜股票／保險股／市場展望｜實體",
+        "【變更】陳李張黃何：2027年宜守．宜攻策略｜9/1（週六） 下午1:00｜方德證券／方德智投｜股票／港股／美股｜費用全免，名額有限，先到先得｜實體（費用有變）",
+        "【變更】免費投資講座｜2027投資市場前瞻：多元靈活資產配置攻略 - iGM What & Where to Invest 2027 1H Seminar｜16/1（週六） 下午12:00｜iFAST Global Markets HK 奕豐環球市場（香港）有限公司｜市場展望／資產配置／債券｜免費｜實體（地點有變、費用有變）",
+        "財富傳承，未雨綢繆｜一對一免費財務策劃及信託安排諮詢｜27/1（週三） 下午3:00｜Unicorn Wealth｜財富傳承／家族辦公室／退休｜免費｜實體",
+        "Alternative Investment Forum Hong Kong (ALTSHK 2027)｜3/6（週四） 上午12:00｜Markets Group（與 CAIA Association 合辦）｜另類投資／私募股權／私募信貸｜$5,000（資產管理公司及服務供應商；合資格投資者免費登記）｜實體",
+        "Hong Kong Investment Summit & Asset Management Forum（8th Hong Kong Investors Forum 2027）｜7/10（週四） 上午12:00｜Markets Group｜資產配置／另類投資／私募市場｜$3,000（資產管理公司及服務供應商；合資格投資者免費登記）｜實體"
+      ],
+      "id": 24,
+      "lastActivityAt": 1798516754901,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 8,
+      "startedAt": 1798516561794,
+      "status": "done",
+      "summary": "今次日常檢查（runId=24）完成17個來源：種子媒體IG五帳號未見新講座宣傳，FB六專頁無法經connector直接讀取、AAStocks IG未核實、Meta廣告庫回403，均已如實標failed，覆蓋不完整；全港公開帖文搜尋及活動平台/主辦網站為索引式搜尋，非窮盡。共新增5項（HKIRA股權治理網上研討會、香港市場先生保險股講座、Unicorn Wealth一對一諮詢、Markets Group ALTSHK 2027及香港投資者論壇2027），已知講座合併/更新2項（陳刀仔方德講座新帖、iGM Eventbrite仍在宣傳），未見已知未舉行講座日期地點費用有重要變更。",
+      "updatedCount": 2
+    },
     {
       "finishedAt": 1798506038011,
       "foundNew": 5,
@@ -4961,28 +5205,14 @@
       "status": "failed",
       "summary": "檢查逾時：運行超過60分鐘未有回報，已標記失敗，可重新啟動檢查。",
       "updatedCount": 0
-    },
-    {
-      "finishedAt": 1798012075338,
-      "foundNew": 0,
-      "highlights": [],
-      "id": 4,
-      "lastActivityAt": null,
-      "mode": "routine",
-      "sourcesChecked": 0,
-      "sourcesFailed": 0,
-      "startedAt": 1797997747444,
-      "status": "failed",
-      "summary": "檢查逾時：運行超過60分鐘未有回報，已標記失敗，可重新啟動檢查。",
-      "updatedCount": 0
     }
   ],
   "sources": [
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1798506008535,
-      "lastNote": "facebook connector讀專頁回HTTP 403 Profile Not Accessible（只支援本人/好友）；改用social.search按作者@hketpage加講座關鍵字查2026-12-28起帖文回0結果，闊搜只見日常市況直播，未能逐頁讀原文時間線，未發現新講座宣傳。",
+      "lastCheckedAt": 1798516715132,
+      "lastNote": "connector 無法讀取專頁帖文（403 Profile Not Accessible）；關鍵字搜尋只找到日常節目帖，未見講座宣傳，覆蓋不完整",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -4991,8 +5221,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1798506008535,
-      "lastNote": "instagram connector讀@hket_news自2026-12-28起6篇帖文，未見投資理財講座宣傳。",
+      "lastCheckedAt": 1798516715132,
+      "lastNote": "@hket_news 最新10帖（2026-12-27至12-28）逐帖檢視，未見投資理財講座宣傳或已知講座變更；只覆蓋最新10帖",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -5001,8 +5231,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1798506008535,
-      "lastNote": "facebook connector無法讀非好友專頁時間線（403）；social.search按作者@etnet.com.hk加講座關鍵字查2026-12-28起回0結果，未能逐頁讀原文，未發現新講座宣傳。",
+      "lastCheckedAt": 1798516715132,
+      "lastNote": "connector 無法直接讀取專頁帖文；關鍵字搜尋零講座結果，覆蓋不完整",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -5011,8 +5241,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1798506008535,
-      "lastNote": "instagram connector讀@etnet.hk自2026-12-28起7篇帖文，只見新聞及稅貸產品比較，未見講座宣傳。",
+      "lastCheckedAt": 1798516715132,
+      "lastNote": "@etnet.hk 最新10帖逐帖檢視，未見講座宣傳或變更；只覆蓋最新10帖",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -5021,8 +5251,8 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1798506008535,
-      "lastNote": "FB主頁handle未核實且connector無法讀專頁時間線；social.search以香港01加投資講座/01智勝投資講座關鍵字查2026-12-28起回0結果，未能逐頁讀原文，未發現新講座宣傳（已知01智勝講座未見新帖）。",
+      "lastCheckedAt": 1798516715132,
+      "lastNote": "FB專頁handle未核實，connector無法直接讀取；關鍵字搜尋零結果，覆蓋不完整",
       "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
@@ -5031,8 +5261,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1798506008535,
-      "lastNote": "instagram connector讀@hk01_hk自2026-12-28起16篇帖文，未見投資理財講座宣傳。",
+      "lastCheckedAt": 1798516715132,
+      "lastNote": "@hk01_hk 最新14帖逐帖檢視，未見講座宣傳或變更；只覆蓋最新帖文",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -5041,8 +5271,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1798506008535,
-      "lastNote": "facebook connector無法讀非好友專頁時間線（403）；social.search按作者@hongkongeconomicjournal加講座關鍵字查2026-12-28起回0結果，未能逐頁讀原文，未發現新講座宣傳。",
+      "lastCheckedAt": 1798516715132,
+      "lastNote": "connector 無法直接讀取專頁帖文；關鍵字搜尋零講座結果，覆蓋不完整",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -5051,8 +5281,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1798506008535,
-      "lastNote": "instagram connector讀@hkej1973自2026-12-28起4篇帖文，均為新聞/專欄，未見講座宣傳。",
+      "lastCheckedAt": 1798516715132,
+      "lastNote": "@hkej1973 最新10帖逐帖檢視，未見講座宣傳或變更；只覆蓋最新10帖",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -5061,8 +5291,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1798506008535,
-      "lastNote": "facebook connector無法讀非好友專頁時間線（403）；social.search按作者@businessfocus.io加講座關鍵字查2026-12-28起回0結果，未能逐頁讀原文，未發現新講座宣傳。",
+      "lastCheckedAt": 1798516715132,
+      "lastNote": "connector 無法直接讀取專頁帖文；關鍵字搜尋零講座結果，覆蓋不完整",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -5071,8 +5301,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1798506008535,
-      "lastNote": "instagram connector讀@businessfocus.io自2026-12-28起3篇帖文，只見慳稅攻略及專欄，未見講座宣傳。",
+      "lastCheckedAt": 1798516715132,
+      "lastNote": "@businessfocus.io 最新10帖逐帖檢視，未見講座宣傳或變更；只覆蓋最新10帖",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -5081,8 +5311,8 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1798506008535,
-      "lastNote": "facebook connector無法讀非好友專頁時間線（403）；social.search按作者@AAStocks.com.Limited加講座關鍵字查2026-12-28起回0結果，闊搜只見日常市況直播，未能逐頁讀原文，未發現新講座宣傳。",
+      "lastCheckedAt": 1798516715132,
+      "lastNote": "connector 無法直接讀取專頁帖文；關鍵字搜尋零結果，覆蓋不完整",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
@@ -5091,8 +5321,8 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1798506008535,
-      "lastNote": "官方IG handle未核實；account-search候選@aastocks經profile核實為私人個人帳號，非官方專頁，不敢估用，故未能檢查。",
+      "lastCheckedAt": 1798516715132,
+      "lastNote": "IG handle未核實，候選帳號非官方，未臆測採用，今次未能檢查",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Instagram",
@@ -5101,8 +5331,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1798506008535,
-      "lastNote": "meta_ads ads_library_search呼叫（投資講座、HK、ACTIVE）回PROFESSIONAL_CONSENT_REQUIRED，需用戶在Meta Business Manager同意卡授權後先可查；今次未能讀取任何廣告庫內容，唔代表冇新廣告。",
+      "lastCheckedAt": 1798516686894,
+      "lastNote": "以香港為投放地區、關鍵字「投資講座」開啟 facebook.com/ads/library 公開搜尋頁，browser.open 回 HTTP 403 access denied，未能讀取任何廣告內容；其餘關鍵字因同一入口被拒未能逐一核實，不作已查論。",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -5111,8 +5341,8 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1798506008535,
-      "lastNote": "social.search（since 2026-12-28）以投資講座/2027投資展望/理財講座/退休/MPF/物業按揭/加密貨幣等關鍵字搜FB/IG/Threads，再開原文核實。發現FM財自1月17日、萬通保險客戶講座1月9日，已知ALLWELL 1月7日仍宣傳且無變更。其餘多為已知講座、日常直播、課程招生或無具體場次，已排除。公開搜尋覆蓋有限。",
+      "lastCheckedAt": 1798516686894,
+      "lastNote": "多組關鍵字搜尋（since=2026-12-27，location=Hong Kong）並開原文核實；命中多為已知講座，新發現2項、已知合併1項。覆蓋受索引及排名限制，非全港帖文窮盡搜尋。",
       "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
@@ -5121,8 +5351,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1798506038011,
-      "lastNote": "以中英文關鍵字（投資講座/理財講座/investment seminar/finance/wealth）搜尋並開啟Eventbrite香港列表及個別活動頁核實。結果多為已過期或已知項目（如iGM 1月16日場，覆核無變更）；新發現1項商業地產投資講座。限制：列表只顯示部分精選活動，搜尋索引可能延遲，未能保證涵蓋全部新上架活動。",
+      "lastCheckedAt": 1798516754901,
+      "lastNote": "索引式搜尋及發現頁核查，核實 iFAST 1月16日已知講座仍在宣傳無變更，及 Unicorn Wealth 1月27日新場次；未被索引的新上架活動可能遺漏",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -5131,8 +5361,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1798506038011,
-      "lastNote": "搜尋Meetup、Accupass、KKTIX、活動通及Luma並開啟群組頁核實。Accupass/KKTIX多為舊活動或台灣活動；Luma多為已知或邀請制已排除；Meetup/StartmeupHK新發現1項IP融資培訓。已知MOTIVATE、60分鐘大灣區稅務等覆核無重要變更。限制：依賴搜尋引擎索引，覆蓋不完整。",
+      "lastCheckedAt": 1798516754901,
+      "lastNote": "索引式搜尋 Meetup 香港 investing/finance，未發現符合準則新場次；活動索引不完整，覆蓋有限",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -5141,8 +5371,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1798506038011,
-      "lastNote": "以多組關鍵字及site:搜尋銀行（滙豐、恒生、中銀）、證券/基金、保險、港交所、HKU SPACE、稅務學會、家族辦公室/傳承、物業及加密貨幣等主辦網站並開原文核實。搜尋索引並非窮盡。今次新增1項TIHK稅務講座；其餘符合範圍者多屬已知項目，未見重要變更。只限特區政府僱員、exclusive或只限學生者已排除；無日期地點費用者未回報以免臆測。",
+      "lastCheckedAt": 1798516754901,
+      "lastNote": "索引式搜尋銀行/證券/基金/保險/交易所/課程機構活動頁，已知講座仍在宣傳未見重要變更；邀請制/限專業人士/長期課程招生已排除；新核實 Markets Group 兩個2027論壇；覆蓋有限",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
