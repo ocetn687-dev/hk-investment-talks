@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T04:01:36.204175Z",
+  "updatedAt": "2026-12-29T07:05:15.127180Z",
   "seminars": [
     {
       "changedNote": null,
@@ -2763,6 +2763,89 @@
       "venue": "香港會議展覽中心，灣仔博覽道1號（Meetup 列示 Hkcec, 1號 Expo Dr, Wan Chai）"
     },
     {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800423000000,
+      "eventStart": 1800405000000,
+      "feeLabel": null,
+      "firstSeenAt": 1798527671561,
+      "format": "實體",
+      "id": 124,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798527671561,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "Fitch Ratings",
+          "url": "https://events.fitchratings.com/creditoutlook2027apac"
+        }
+      ],
+      "organizer": "Fitch Ratings",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://events.fitchratings.com/creditoutlook2027apac",
+      "speakers": "Christopher Hui、Kwong Li、Helen Qiao、Jan Friederich、Thomas Rookmaaker、Jeremy Zook、Jonathan Cornish、Tania Gold、Jeffrey Liew、Lan Wang、Laura Zhai、Cathy Chao、Tyran Kam、Michelle Leong、Samuel Kwok、Borhan Lin、Jean Luo、Sherry Zhao、Harry Hu、Julien Martin、Crystal Guo、Sajal Kishore、Ben McCarthy、Helen Wong",
+      "summary": "Fitch Ratings 2027年亞太信貸展望論壇，討論環球經濟、金融機構、企業信貸、公共財政及AI投資的信貸風險與機會；原文註明出席可能只限獲批准的市場參與者及客戶。",
+      "tags": [
+        "需審批",
+        "專業人士",
+        "主辦保留拒絕報名權利"
+      ],
+      "timeLabel": "2027年1月20日上午8:30–下午1:30",
+      "title": "Credit Outlook 2027 APAC (Hong Kong)",
+      "topics": [
+        "宏觀／市場展望",
+        "債券／信貸市場",
+        "銀行／保險",
+        "房地產",
+        "AI投資"
+      ],
+      "venue": "Four Seasons Hong Kong, 8 Finance Street, Central, Hong Kong"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800433800000,
+      "eventStart": 1800424800000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798527671561,
+      "format": "網上",
+      "id": 125,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798527671561,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "積金易 eMPF",
+          "url": "https://www.empf.org.hk/publicity-and-promotions/free-empf-training-workshop"
+        }
+      ],
+      "organizer": "積金易 eMPF",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.empf.org.hk/publicity-and-promotions/free-empf-training-workshop",
+      "speakers": null,
+      "summary": "介紹「積金易」平台功能、註冊及帳戶設定、僱員登記和供款管理，主要協助僱主及人力資源從業員處理強積金行政；原文同時列出2027-02-25第八場及2027-03-16第九場。",
+      "tags": [
+        "免費",
+        "僱主／人力資源從業員",
+        "平台培訓"
+      ],
+      "timeLabel": "2027年1月20日下午2:00–4:30",
+      "title": "「積金易」免費培訓工作坊（第七場）",
+      "topics": [
+        "MPF／強積金",
+        "退休理財行政"
+      ],
+      "venue": "Zoom（網上）"
+    },
+    {
       "changedNote": "地點有變、費用有變、報名截止有變",
       "claimWarning": false,
       "eventEnd": 1800442800000,
@@ -4823,6 +4906,23 @@
   ],
   "runs": [
     {
+      "finishedAt": 1798527671561,
+      "foundNew": 2,
+      "highlights": [
+        "Credit Outlook 2027 APAC (Hong Kong)｜20/1（週三） 上午8:30｜Fitch Ratings｜宏觀／市場展望／債券／信貸市場／銀行／保險｜實體",
+        "「積金易」免費培訓工作坊（第七場）｜20/1（週三） 下午2:00｜積金易 eMPF｜MPF／強積金／退休理財行政｜免費｜網上"
+      ],
+      "id": 25,
+      "lastActivityAt": 1798527671561,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 8,
+      "startedAt": 1798527464887,
+      "status": "done",
+      "summary": "今次檢查17個來源：9個可讀（5個種子IG、FB/IG公開帖文搜尋、Eventbrite、其他活動平台、主辦網站），8個未能完整查（6個種子FB專頁403/未核實、AAStocks IG handle未核實、Meta廣告庫403），故廣告專屬或種子FB專頁專屬宣傳仍可能漏報。發現2項新講座：Fitch Ratings Credit Outlook 2027 APAC（1月20日，需審批）及「積金易」免費培訓工作坊第七場（1月20日網上）。覆核已知重推（FSM、01智勝、TC Sir、香港市場先生等）及亞洲金融論壇Deal-making截止2026-12-31，均無重要變更。",
+      "updatedCount": 0
+    },
+    {
       "finishedAt": 1798516754901,
       "foundNew": 5,
       "highlights": [
@@ -5191,28 +5291,14 @@
       "status": "failed",
       "summary": "檢查逾時：運行超過60分鐘未有回報，已標記失敗，可重新啟動檢查。",
       "updatedCount": 0
-    },
-    {
-      "finishedAt": 1798017190202,
-      "foundNew": 0,
-      "highlights": [],
-      "id": 5,
-      "lastActivityAt": null,
-      "mode": "routine",
-      "sourcesChecked": 0,
-      "sourcesFailed": 0,
-      "startedAt": 1798012091372,
-      "status": "failed",
-      "summary": "檢查逾時：運行超過60分鐘未有回報，已標記失敗，可重新啟動檢查。",
-      "updatedCount": 0
     }
   ],
   "sources": [
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1798516715132,
-      "lastNote": "connector 無法讀取專頁帖文（403 Profile Not Accessible）；關鍵字搜尋只找到日常節目帖，未見講座宣傳，覆蓋不完整",
+      "lastCheckedAt": 1798527671561,
+      "lastNote": "facebook-cli profile info回HTTP 403 Profile Not Accessible；公開搜尋無相關講座帖文，未能核實專頁最新帖文。",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -5221,8 +5307,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1798516715132,
-      "lastNote": "@hket_news 最新10帖（2026-12-27至12-28）逐帖檢視，未見投資理財講座宣傳或已知講座變更；只覆蓋最新10帖",
+      "lastCheckedAt": 1798527671561,
+      "lastNote": "@hket_news讀取近期9帖，全為新聞/節目宣傳，無講座；資料只到12-29清晨HKT，下午新帖未回傳。",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -5231,8 +5317,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1798516715132,
-      "lastNote": "connector 無法直接讀取專頁帖文；關鍵字搜尋零講座結果，覆蓋不完整",
+      "lastCheckedAt": 1798527671561,
+      "lastNote": "FB connector無法讀公開專頁（403模式）；公開搜尋無etnet FB講座帖文索引。",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -5241,8 +5327,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1798516715132,
-      "lastNote": "@etnet.hk 最新10帖逐帖檢視，未見講座宣傳或變更；只覆蓋最新10帖",
+      "lastCheckedAt": 1798527671561,
+      "lastNote": "@etnet.hk讀取12帖（最新HKT 12-29 06:45），全為新聞/生活優惠，無講座。",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -5251,8 +5337,8 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1798516715132,
-      "lastNote": "FB專頁handle未核實，connector無法直接讀取；關鍵字搜尋零結果，覆蓋不完整",
+      "lastCheckedAt": 1798527671561,
+      "lastNote": "FB handle仍未核實且connector不能讀公開專頁；公開搜尋只見已知01智勝投資講座（1月9日），詳情無變更。",
       "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
@@ -5261,8 +5347,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1798516715132,
-      "lastNote": "@hk01_hk 最新14帖逐帖檢視，未見講座宣傳或變更；只覆蓋最新帖文",
+      "lastCheckedAt": 1798527671561,
+      "lastNote": "@hk01_hk讀取18帖，全為新聞，無講座宣傳。",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -5271,8 +5357,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1798516715132,
-      "lastNote": "connector 無法直接讀取專頁帖文；關鍵字搜尋零講座結果，覆蓋不完整",
+      "lastCheckedAt": 1798527671561,
+      "lastNote": "FB connector無法讀公開專頁；公開搜尋無HKEJ FB講座帖文索引。",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -5281,8 +5367,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1798516715132,
-      "lastNote": "@hkej1973 最新10帖逐帖檢視，未見講座宣傳或變更；只覆蓋最新10帖",
+      "lastCheckedAt": 1798527671561,
+      "lastNote": "@hkej1973讀取8帖，全為專欄/新聞，無講座。",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -5291,8 +5377,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1798516715132,
-      "lastNote": "connector 無法直接讀取專頁帖文；關鍵字搜尋零講座結果，覆蓋不完整",
+      "lastCheckedAt": 1798527671561,
+      "lastNote": "FB connector無法讀公開專頁；公開搜尋無講座宣傳。",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -5301,8 +5387,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1798516715132,
-      "lastNote": "@businessfocus.io 最新10帖逐帖檢視，未見講座宣傳或變更；只覆蓋最新10帖",
+      "lastCheckedAt": 1798527671561,
+      "lastNote": "@businessfocus.io讀取6帖，全為新聞/專欄，無講座。",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -5311,8 +5397,8 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1798516715132,
-      "lastNote": "connector 無法直接讀取專頁帖文；關鍵字搜尋零結果，覆蓋不完整",
+      "lastCheckedAt": 1798527671561,
+      "lastNote": "FB connector無法讀公開專頁；公開搜尋只見已知TC Sir講座（1月16日）仍宣傳，詳情無變更，無FB原文帖可核實。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
@@ -5321,8 +5407,8 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1798516715132,
-      "lastNote": "IG handle未核實，候選帳號非官方，未臆測採用，今次未能檢查",
+      "lastCheckedAt": 1798527671561,
+      "lastNote": "官方handle仍未核實，候選帳戶無官方標識，未採用猜測帳戶。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Instagram",
@@ -5331,8 +5417,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1798516686894,
-      "lastNote": "以香港為投放地區、關鍵字「投資講座」開啟 facebook.com/ads/library 公開搜尋頁，browser.open 回 HTTP 403 access denied，未能讀取任何廣告內容；其餘關鍵字因同一入口被拒未能逐一核實，不作已查論。",
+      "lastCheckedAt": 1798527600981,
+      "lastNote": "試開Meta Ad Library原文回傳HTTP 403 access denied，未能讀取廣告庫內容，無法核實全港關鍵字廣告；今次不能當查晒廣告庫，亦無由廣告庫核實到講座。",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -5341,8 +5427,8 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1798516686894,
-      "lastNote": "多組關鍵字搜尋（since=2026-12-27，location=Hong Kong）並開原文核實；命中多為已知講座，新發現2項、已知合併1項。覆蓋受索引及排名限制，非全港帖文窮盡搜尋。",
+      "lastCheckedAt": 1798527600981,
+      "lastNote": "以投資講座、財經講座、研討會、分享會、投資展望、市場展望、理財講座、webinar、seminar及退休/MPF/物業/加密貨幣/家族辦公室等關鍵字搜尋近期香港公開帖文並覆核原文；未舉行公眾講座均屬已知重推（如FSM Global 1月9日、香港市場先生1月19日），未發現新講座或重要變更。",
       "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
@@ -5351,8 +5437,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1798516754901,
-      "lastNote": "索引式搜尋及發現頁核查，核實 iFAST 1月16日已知講座仍在宣傳無變更，及 Unicorn Wealth 1月27日新場次；未被索引的新上架活動可能遺漏",
+      "lastCheckedAt": 1798527671561,
+      "lastNote": "多組查詢檢查，未發現新合資格講座；結果中的iGM及Algorithmic Trading Workshop均屬已知。",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -5361,8 +5447,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1798516754901,
-      "lastNote": "索引式搜尋 Meetup 香港 investing/finance，未發現符合準則新場次；活動索引不完整，覆蓋有限",
+      "lastCheckedAt": 1798527671561,
+      "lastNote": "檢查Meetup及Luma香港finance/investment，結果多屬已知；DAT Summit及SIGMA CIRCLE為邀請制已排除，未發現新公開講座。",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -5371,8 +5457,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1798516754901,
-      "lastNote": "索引式搜尋銀行/證券/基金/保險/交易所/課程機構活動頁，已知講座仍在宣傳未見重要變更；邀請制/限專業人士/長期課程招生已排除；新核實 Markets Group 兩個2027論壇；覆蓋有限",
+      "lastCheckedAt": 1798527671561,
+      "lastNote": "多組查詢發現Fitch Credit Outlook 2027及積金易第七場並開原文核實；亞洲金融論壇Deal-making截止經HKVCA覆核仍為2026-12-31，無變更。恒生強積金講座未能確認公眾可報名、CUHK講座屬學生限定，均不收錄。",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
