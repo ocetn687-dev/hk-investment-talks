@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:05:15.127180Z",
+  "updatedAt": "2026-12-30T01:02:29.139609Z",
   "seminars": [
     {
       "changedNote": null,
@@ -1778,6 +1778,47 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1799483400000,
+      "eventStart": 1799476200000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798592347397,
+      "format": "實體",
+      "id": 127,
+      "isFree": true,
+      "language": "粵語",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798592347397,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "SignatureSymbol",
+          "url": "https://www.facebook.com/signaturesymbol/posts/pfbid022eUGTTbjZxQiZZ3DiK6tKMj1QbYsAUhVsaAfVv6pnJiBWiTfPP2uyWJuUCBvcnAwl"
+        }
+      ],
+      "organizer": "SignatureSymbol",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeCGA02Cz1FwqzlvmZBVgPM1yfUU_NxsQ8X7KrVdqV4BJT7fg/viewform",
+      "speakers": "黃鎮華律師",
+      "summary": "免費講座講香港遺產法、平安紙、持久授權書、預設醫療指示及信託/保險互補；限50位，附平安紙範本。",
+      "tags": [
+        "免費"
+      ],
+      "timeLabel": "2027年1月9日（星期六）下午2:30-4:30",
+      "title": "香港安老工具及資產傳承方法講座",
+      "topics": [
+        "財富傳承",
+        "平安紙",
+        "持久授權書",
+        "信託",
+        "保險理財"
+      ],
+      "venue": "尖沙咀海港城"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1799577000000,
       "eventStart": 1799571600000,
       "feeLabel": "免費",
@@ -2761,6 +2802,45 @@
         "大灣區營商"
       ],
       "venue": "香港會議展覽中心，灣仔博覽道1號（Meetup 列示 Hkcec, 1號 Expo Dr, Wan Chai）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800363600000,
+      "eventStart": 1800356400000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798592347397,
+      "format": "實體",
+      "id": 126,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798592347397,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "香港市場先生",
+          "url": "https://www.facebook.com/Mr.Market.HK/posts/pfbid0jydjvUa4Z3RPwTTpFXv7ZWrDkGsdUnwhm4DYfr2HGAhtpJLg1zyswZNXwPnTidKol"
+        }
+      ],
+      "organizer": "香港市場先生 × 老虎證券",
+      "organizerType": "證券行",
+      "regDeadline": null,
+      "registrationUrl": "https://docs.google.com/forms/d/1Oy89evN8ssFAh0lr_gzi930RNUTSMhkNG9uAxVsO9fk/edit",
+      "speakers": "市場先生 Andy、馬俊宏（老虎證券高級用戶增長經理）",
+      "summary": "2026-12-29新帖文：以低估值、高潛力為主題講2027選股新思維，免費實體講座。",
+      "tags": [
+        "免費"
+      ],
+      "timeLabel": "2027年1月19日（星期二）晚上7:00-9:00",
+      "title": "【2027強勢登場】低估值、高潛力！2027 選股新思維",
+      "topics": [
+        "股票",
+        "選股",
+        "2027市場展望"
+      ],
+      "venue": "金鐘統一中心5樓"
     },
     {
       "changedNote": null,
@@ -4004,6 +4084,49 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1801472400000,
+      "eventStart": 1801450800000,
+      "feeLabel": "免費，申請制，須獲批；不設即場入場",
+      "firstSeenAt": 1798592347397,
+      "format": "實體",
+      "id": 128,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798592347397,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "活動頁",
+          "sourceName": "BackersStage",
+          "url": "https://www.backersstage.com/events/hong-kong-2027?utm_medium=email&utm_source=fintechweeklycom"
+        }
+      ],
+      "organizer": "BackersStage × Luvon Labs",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.backersstage.com/events/hong-kong-2027?utm_medium=email&utm_source=fintechweeklycom",
+      "speakers": null,
+      "summary": "Consensus Hong Kong 2027同期舉行的AI × Web3及現實世界資產Demo Day，12間初創向機構投資者路演，並設代幣化資產及融資專題討論；免費但須申請及獲批，確實灣仔地點只通知獲批者。",
+      "tags": [
+        "申請制",
+        "須審批",
+        "Consensus Hong Kong 2027同期活動",
+        "Demo Day"
+      ],
+      "timeLabel": "2027年2月1日（星期一）上午11時至下午5時",
+      "title": "Institutional Intelligence Summit, Hong Kong (during Consensus week)",
+      "topics": [
+        "加密貨幣",
+        "RWA／代幣化資產",
+        "AI × Web3",
+        "機構投資"
+      ],
+      "venue": "灣仔（確實地點只通知獲批參加者）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": null,
       "eventStart": 1801458000000,
       "feeLabel": "免費",
@@ -4906,6 +5029,24 @@
   ],
   "runs": [
     {
+      "finishedAt": 1798592387305,
+      "foundNew": 3,
+      "highlights": [
+        "【2027強勢登場】低估值、高潛力！2027 選股新思維｜19/1（週二） 下午7:00｜香港市場先生 × 老虎證券｜股票／選股／2027市場展望｜免費｜實體",
+        "香港安老工具及資產傳承方法講座｜9/1（週六） 下午2:30｜SignatureSymbol｜財富傳承／平安紙／持久授權書｜免費｜實體",
+        "Institutional Intelligence Summit, Hong Kong (during Consensus week)｜1/2（週一） 上午11:00｜BackersStage × Luvon Labs｜加密貨幣／RWA／代幣化資產／AI × Web3｜免費，申請制，須獲批；不設即場入場｜實體"
+      ],
+      "id": 26,
+      "lastActivityAt": 1798592387305,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 7,
+      "startedAt": 1798592222030,
+      "status": "done",
+      "summary": "今次日常檢查共回寫3場新講座：香港市場先生×老虎證券2027選股新思維（1月19日）、SignatureSymbol香港安老工具及資產傳承方法講座（1月9日）、Institutional Intelligence Summit Hong Kong（2月1日，申請制須獲批）。未發現已知講座日期、地點、費用或報名截止重要變更。覆蓋：17個來源中9個可讀（5個種子Instagram、全港公開帖文、Eventbrite、其他活動平台、主辦網站），7個未能讀取（6個種子Facebook專頁回403或handle未核實、Meta廣告庫未能讀取香港投放廣告原文），1個跳過（AAStocks Instagram官方handle未核實）；專頁獨有或廣告形式宣傳仍可能漏掉，不能視為全查晒。",
+      "updatedCount": 0
+    },
+    {
       "finishedAt": 1798527671561,
       "foundNew": 2,
       "highlights": [
@@ -5277,28 +5418,14 @@
       "status": "failed",
       "summary": "檢查逾時：運行超過60分鐘未有回報，已標記失敗，可重新啟動檢查。",
       "updatedCount": 0
-    },
-    {
-      "finishedAt": 1798070016956,
-      "foundNew": 0,
-      "highlights": [],
-      "id": 6,
-      "lastActivityAt": null,
-      "mode": "routine",
-      "sourcesChecked": 0,
-      "sourcesFailed": 0,
-      "startedAt": 1798021772170,
-      "status": "failed",
-      "summary": "檢查逾時：運行超過60分鐘未有回報，已標記失敗，可重新啟動檢查。",
-      "updatedCount": 0
     }
   ],
   "sources": [
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1798527671561,
-      "lastNote": "facebook-cli profile info回HTTP 403 Profile Not Accessible；公開搜尋無相關講座帖文，未能核實專頁最新帖文。",
+      "lastCheckedAt": 1798592387305,
+      "lastNote": "@hketpage profile/timeline回HTTP 403，未能直接讀取專頁時間線；作者過濾搜尋無帖文。",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -5307,8 +5434,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1798527671561,
-      "lastNote": "@hket_news讀取近期9帖，全為新聞/節目宣傳，無講座；資料只到12-29清晨HKT，下午新帖未回傳。",
+      "lastCheckedAt": 1798592387305,
+      "lastNote": "@hket_news讀取14則，12月29日帖文無投資理財講座報名帖。",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -5317,8 +5444,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1798527671561,
-      "lastNote": "FB connector無法讀公開專頁（403模式）；公開搜尋無etnet FB講座帖文索引。",
+      "lastCheckedAt": 1798592387305,
+      "lastNote": "@etnet.com.hk回HTTP 403，未能直接讀取專頁時間線。",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -5327,8 +5454,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1798527671561,
-      "lastNote": "@etnet.hk讀取12帖（最新HKT 12-29 06:45），全為新聞/生活優惠，無講座。",
+      "lastCheckedAt": 1798592387305,
+      "lastNote": "@etnet.hk讀取15則，12月29日帖文無講座報名帖。",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -5337,8 +5464,8 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1798527671561,
-      "lastNote": "FB handle仍未核實且connector不能讀公開專頁；公開搜尋只見已知01智勝投資講座（1月9日），詳情無變更。",
+      "lastCheckedAt": 1798592387305,
+      "lastNote": "Facebook主頁handle仍未核實，未能定位原帖；只見已知01智勝網頁版，無變更證據。",
       "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
@@ -5347,8 +5474,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1798527671561,
-      "lastNote": "@hk01_hk讀取18帖，全為新聞，無講座宣傳。",
+      "lastCheckedAt": 1798592387305,
+      "lastNote": "@hk01_hk讀取19則，12月29日帖文無新講座或已知講座變更。",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -5357,8 +5484,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1798527671561,
-      "lastNote": "FB connector無法讀公開專頁；公開搜尋無HKEJ FB講座帖文索引。",
+      "lastCheckedAt": 1798592387305,
+      "lastNote": "@hongkongeconomicjournal回HTTP 403，未能直接讀取專頁時間線。",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -5367,8 +5494,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1798527671561,
-      "lastNote": "@hkej1973讀取8帖，全為專欄/新聞，無講座。",
+      "lastCheckedAt": 1798592387305,
+      "lastNote": "@hkej1973讀取11則，12月29日帖文均為專欄宣傳，無講座報名帖。",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -5377,8 +5504,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1798527671561,
-      "lastNote": "FB connector無法讀公開專頁；公開搜尋無講座宣傳。",
+      "lastCheckedAt": 1798592387305,
+      "lastNote": "@businessfocus.io回HTTP 403，未能直接讀取專頁時間線。",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -5387,8 +5514,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1798527671561,
-      "lastNote": "@businessfocus.io讀取6帖，全為新聞/專欄，無講座。",
+      "lastCheckedAt": 1798592387305,
+      "lastNote": "@businessfocus.io讀取12則，12月29日帖文無公眾投資講座報名帖。",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -5397,8 +5524,8 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1798527671561,
-      "lastNote": "FB connector無法讀公開專頁；公開搜尋只見已知TC Sir講座（1月16日）仍宣傳，詳情無變更，無FB原文帖可核實。",
+      "lastCheckedAt": 1798592387305,
+      "lastNote": "@AAStocks.com.Limited回HTTP 403，未能直接讀取專頁時間線；只見已知TC Sir講座其他版本，無變更證據。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
@@ -5407,9 +5534,9 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1798527671561,
-      "lastNote": "官方handle仍未核實，候選帳戶無官方標識，未採用猜測帳戶。",
-      "lastStatus": "failed",
+      "lastCheckedAt": 1798592387305,
+      "lastNote": "官方IG handle仍未核實，候選帳戶不能證明為官方，故不猜測、今次未查其帖文。",
+      "lastStatus": "skipped",
       "name": "AAStocks",
       "platform": "Instagram",
       "url": null
@@ -5417,8 +5544,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1798527600981,
-      "lastNote": "試開Meta Ad Library原文回傳HTTP 403 access denied，未能讀取廣告庫內容，無法核實全港關鍵字廣告；今次不能當查晒廣告庫，亦無由廣告庫核實到講座。",
+      "lastCheckedAt": 1798592347397,
+      "lastNote": "未能直接讀取Meta廣告庫以香港投放地區篩選的廣告清單/原文，搜尋只回傳指南及已知講座網頁，未能核實廣告庫新投放。",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -5427,8 +5554,8 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1798527600981,
-      "lastNote": "以投資講座、財經講座、研討會、分享會、投資展望、市場展望、理財講座、webinar、seminar及退休/MPF/物業/加密貨幣/家族辦公室等關鍵字搜尋近期香港公開帖文並覆核原文；未舉行公眾講座均屬已知重推（如FSM Global 1月9日、香港市場先生1月19日），未發現新講座或重要變更。",
+      "lastCheckedAt": 1798592347397,
+      "lastNote": "social.search多組關鍵字掃FB/IG公開帖文並開原文核實，發現新講座；其餘多為已知重複，無重要變更證據。另有一場ETL退休講座因帖文稱以同事聯絡客戶確認、無公開報名連結，未能確認公眾可報名，故未收錄。",
       "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
@@ -5437,8 +5564,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1798527671561,
-      "lastNote": "多組查詢檢查，未發現新合資格講座；結果中的iGM及Algorithmic Trading Workshop均屬已知。",
+      "lastCheckedAt": 1798592347397,
+      "lastNote": "關鍵字搜尋未發現2026-12-29以來新發布、未收錄且符合準則的講座；相關結果主要為已知講座或非投資活動。",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -5447,8 +5574,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1798527671561,
-      "lastNote": "檢查Meetup及Luma香港finance/investment，結果多屬已知；DAT Summit及SIGMA CIRCLE為邀請制已排除，未發現新公開講座。",
+      "lastCheckedAt": 1798592347397,
+      "lastNote": "搜尋Meetup及Luma，結果主要為已知講座或非投資活動，未發現其他真正新項目。",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -5457,8 +5584,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1798527671561,
-      "lastNote": "多組查詢發現Fitch Credit Outlook 2027及積金易第七場並開原文核實；亞洲金融論壇Deal-making截止經HKVCA覆核仍為2026-12-31，無變更。恒生強積金講座未能確認公眾可報名、CUHK講座屬學生限定，均不收錄。",
+      "lastCheckedAt": 1798592347397,
+      "lastNote": "多角度搜尋結果以已知講座為主，未見重要變更；核實Institutional Intelligence Summit主辦頁並列為新發現。學生專屬、邀請制及無公開報名活動已排除。",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
