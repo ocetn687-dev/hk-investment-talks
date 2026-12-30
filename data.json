@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T04:01:40.878705Z",
+  "updatedAt": "2026-12-30T07:01:00.254967Z",
   "seminars": [
     {
       "changedNote": null,
@@ -5650,6 +5650,20 @@
   ],
   "runs": [
     {
+      "finishedAt": 1798614003821,
+      "foundNew": 0,
+      "highlights": [],
+      "id": 28,
+      "lastActivityAt": 1798614003821,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 7,
+      "startedAt": 1798613862560,
+      "status": "done",
+      "summary": "今次日常檢查（run28）完成：17個來源中9個可讀（5個種子Instagram、全港公開帖文搜尋、Eventbrite、其他活動平台、主辦網站），7個未能讀取（6個種子Facebook專頁403、Meta廣告庫403），1個未查（AAStocks Instagram handle未核實）。可讀範圍內未發現新講座，已知講座（01智勝、AAStocks兩場、ALLWELL等）仍在宣傳且日期地點費用無重要變更。因Facebook專頁、廣告庫未能讀取及Instagram數據或延遲至12-29晚，廣告專屬或專頁新帖宣傳仍可能漏失，不能斷言全港無新講座。",
+      "updatedCount": 0
+    },
+    {
       "finishedAt": 1798603198799,
       "foundNew": 15,
       "highlights": [
@@ -6031,40 +6045,14 @@
       "status": "done",
       "summary": "今次 routine 檢查（2026-12-24）分四組並行完成17個來源：新發現6項（MOTIVATE Community免費理財工作坊12月27日、有錢人供樓秘技講座1月6日、持久授權書免費講座1月7日、仁愛堂AI工具強化投資策略初階1月9日及進階1月16日、平安三寶傳承講座1月30日），另覆核已知01智勝投資講座無重要變更。限制如實交代：Meta廣告庫全港關鍵字搜尋因403未能讀取（failed），廣告新宣傳可能遺漏；種子媒體Facebook專頁 timeline 多數403無法逐帖查閱（HKET、etnet、HKEJ、Business Focus、AAStocks標failed，僅搜尋覆蓋，不能斷言無新宣傳），AAStocks Instagram官方handle未核實（failed）；Instagram五個種子帳戶、公開帖文搜尋、Eventbrite/Meetup等活動平台及主辦網站搜尋已完成，但搜尋/索引非全量列舉，新發布未被索引者可能漏網。",
       "updatedCount": 1
-    },
-    {
-      "finishedAt": 1798080889617,
-      "foundNew": 9,
-      "highlights": [
-        "Liquidity 2027 | One Platform, Connected Markets｜1/2（週一） 上午8:00｜LTP（LiquidityTech Limited）｜資本市場／機構投資／加密貨幣｜General Admission US$288｜實體",
-        "RWA SUMMIT Hong Kong 2027｜3/2（週三） 上午10:00｜Uvecon｜RWA 代幣化／加密貨幣／代幣化基金及債券｜實體",
-        "The Forum Hong Kong｜3/2（週三） 上午9:00｜The Forum｜加密貨幣／RWA／代幣化／DeFi｜免費（需審批）｜實體",
-        "PRI in Person 2027｜13/10（週三） 上午12:00｜PRI（Principles for Responsible Investment）｜責任投資／ESG／宏觀／市場展望｜實體",
-        "全球宏觀大局部署分析｜「港美股主題．交流聚會」（Ben sir × Perry）｜29/12（週二） 下午7:00｜股金幣導航 - MarketBeacon｜宏觀／市場展望／股票／ETF｜實體",
-        "退休後，點先有穩定收入？（長者退休理財講座）｜3/1（週日） 上午10:00｜安樂窩｜退休及家庭保障｜退休／保險理財／財富傳承｜免費入場，名額30位｜實體",
-        "Breakfast Talk — HONG KONG 2027 OUTLOOK & NORTHERN METROPOLIS: Turning Blueprints into Business Opportunities｜15/1（週五） 上午9:00｜The Italian Chamber of Commerce in Hong Kong and Macao（與 InvestHK 合作）｜宏觀／市場展望／本地物業｜會員免費｜非會員 HKD 100｜實體",
-        "Beyond the IPO: Building Investor Confidence and Unlocking Long-Term Value（上市之後：提振投資者信心，釋放長期價值）｜21/1（週四） 下午6:15｜The Hong Kong Chartered Governance Institute（HKCGI）｜股票／宏觀／市場展望｜實體",
-        "The Corner [轉角] 2027年1月輕鬆Lunch Talk — 管理強積金，積極管理定躺平管理？｜27/1（週三） 下午1:00｜The Corner 轉角｜MPF／退休｜費用全免（可自備午餐；免費三文治和飲品須於聚會兩個工作天下午1:00前報名）｜混合",
-        "【變更】01智勝投資講座 - 開局篇：迎戰羊年 先拔頭籌｜最新港美股、ETF、AI股及輪證攻防｜9/1（週六） 下午2:00｜香港01（MoneyFlow財策薈）｜港美股／ETF／AI股｜免費報名｜實體（地點有變、費用有變）",
-        "【變更】TC Sir 第一季實戰部署：港美股資金流向 + 3個入市訊號｜16/1（週六） 下午2:00｜AAStocks／aacat 貓達人金融｜港股／美股／加密貨幣｜費用全免，aacat 會員優先留座｜實體（地點有變、費用有變）"
-      ],
-      "id": 8,
-      "lastActivityAt": 1798080889617,
-      "mode": "routine",
-      "sourcesChecked": 9,
-      "sourcesFailed": 8,
-      "startedAt": 1798080790946,
-      "status": "done",
-      "summary": "日常檢查完成（2026-12-24）：共新核實9項講座（12月29日港美股交流聚會、1月3日長者退休理財、1月15日意大利商會2027展望早餐講座、1月21日HKCGI IPO研討會、1月27日MPF Lunch Talk、2月1日Liquidity 2027、2月3日RWA SUMMIT及The Forum Hong Kong、10月13日PRI in Person 2027）；已知01智勝及TC Sir仍宣傳無重要變更，AFF/ULI/CFA LIVE/iGM/AI 2030等覆核無變更。覆蓋限制如實交代：Meta廣告庫403未能查（failed，不代表無新廣告）；6個種子Facebook專頁因connector權限不可逐頁讀（failed，靠關鍵字搜尋補充）；AAStocks IG官方handle未核實（failed）；種子IG近3日帖已篩查無新講座；FB/IG全港搜尋及活動平台/主辦網站靠語意搜尋與搜尋索引，非全量，未被索引的新宣傳可能遺漏。",
-      "updatedCount": 2
     }
   ],
   "sources": [
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1798603148600,
-      "lastNote": "connector讀取專頁回HTTP 403 PROFILE_NOT_ACCESSIBLE；輔助搜尋未找到FB講座帖，未能逐帖檢查。",
+      "lastCheckedAt": 1798614003821,
+      "lastNote": "專頁帖文未能讀取（HTTP 403 Profile Not Accessible），已用關鍵字搜尋補查，冇新講座。",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -6073,8 +6061,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1798603148600,
-      "lastNote": "@hket_news回傳7帖至12-29 18:48，均新聞/節目宣傳，無講座；未見12-30上午帖。",
+      "lastCheckedAt": 1798614003821,
+      "lastNote": "讀到2026-12-29帖文，全屬新聞/日常直播宣傳，冇講座；12-30帖文未見於connector，數據或有延遲。",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -6083,8 +6071,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1798603148600,
-      "lastNote": "connector回HTTP 403 PROFILE_NOT_ACCESSIBLE；輔助搜尋無新FB講座帖。",
+      "lastCheckedAt": 1798614003821,
+      "lastNote": "專頁帖文未能讀取（HTTP 403），搜尋補查只見已舉行講座回顧及展望文章，冇新場次。",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -6093,8 +6081,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1798603148600,
-      "lastNote": "@etnet.hk回傳7帖至12-29 19:09，無講座宣傳。",
+      "lastCheckedAt": 1798614003821,
+      "lastNote": "2026-12-29帖文為新聞/生活內容，冇講座宣傳。",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -6103,8 +6091,8 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1798603148600,
-      "lastNote": "FB handle未核實，未能以connector讀取；輔助搜尋只找到已知講座hk01.com宣傳頁今早更新。",
+      "lastCheckedAt": 1798614003821,
+      "lastNote": "專頁帖文未能讀取，搜尋補查見已知01智勝投資講座仍在宣傳，詳情不變，冇新場次。",
       "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
@@ -6113,8 +6101,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1798603148600,
-      "lastNote": "@hk01_hk回傳11帖至12-29 19:01，無講座宣傳。",
+      "lastCheckedAt": 1798614003821,
+      "lastNote": "2026-12-29帖文為新聞/娛樂，冇講座宣傳。",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -6123,8 +6111,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1798603148600,
-      "lastNote": "connector回HTTP 403 PROFILE_NOT_ACCESSIBLE；輔助搜尋無新講座。",
+      "lastCheckedAt": 1798614003821,
+      "lastNote": "專頁帖文未能讀取（HTTP 403），搜尋補查只見日常直播節目及市場分析，冇新講座。",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -6133,8 +6121,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1798603148600,
-      "lastNote": "@hkej1973回傳7帖至12-29 03:30，無講座宣傳。",
+      "lastCheckedAt": 1798614003821,
+      "lastNote": "2026-12-29帖文為新聞/專欄，冇講座宣傳。",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -6143,8 +6131,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1798603148600,
-      "lastNote": "connector回HTTP 403 PROFILE_NOT_ACCESSIBLE；輔助搜尋無新講座。",
+      "lastCheckedAt": 1798614003821,
+      "lastNote": "專頁帖文未能讀取（HTTP 403），搜尋補查只見已舉行機構策略會報道，冇新公眾講座。",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -6153,8 +6141,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1798603148600,
-      "lastNote": "@businessfocus.io回傳11帖至12-29 19:28，無講座宣傳。",
+      "lastCheckedAt": 1798614003821,
+      "lastNote": "2026-12-29帖文為新聞分析，冇講座宣傳。",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -6163,8 +6151,8 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1798603148600,
-      "lastNote": "connector回HTTP 403 PROFILE_NOT_ACCESSIBLE；輔助搜尋於AASTOCKS今早影片說明發現1項新講座（1月23日）。",
+      "lastCheckedAt": 1798614003821,
+      "lastNote": "專頁帖文未能讀取（HTTP 403），搜尋補查見已知TC Sir（1月16日）及紅磡索螺絲（1月23日）仍在宣傳，詳情不變。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
@@ -6173,9 +6161,9 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1798603148600,
-      "lastNote": "官方IG handle仍未核實，搜尋候選非官方，未採用。",
-      "lastStatus": "failed",
+      "lastCheckedAt": 1798614003821,
+      "lastNote": "官方帳號handle未核實，今次未查，唔猜測。",
+      "lastStatus": "skipped",
       "name": "AAStocks",
       "platform": "Instagram",
       "url": null
@@ -6183,8 +6171,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1798603198799,
-      "lastNote": "Meta Ad Library公開頁回HTTP 403，未能讀取廣告內容，今次未能完成廣告庫關鍵字搜尋，不可當作無新廣告。",
+      "lastCheckedAt": 1798614003821,
+      "lastNote": "官方Meta Ad Library回傳HTTP 403 access denied，無法進行香港地區關鍵字廣告搜尋，唔係查無結果。",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -6193,8 +6181,8 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1798603198799,
-      "lastNote": "social.search多組關鍵字（香港定位，12-27起）及FB events搜尋；結果以已知重複宣傳為主，新發現ETL長者講座、HKCGI管治講座及Unicorn Wealth 1月多場（只列日期）。覆蓋屬索引式，非全量。",
+      "lastCheckedAt": 1798614003821,
+      "lastNote": "公開帖文關鍵字搜尋及活動搜尋完成（覆蓋有限、索引式），結果多為已知講座或海外/新聞內容；一則Threads帖文宣傳2027-01-26羊年投資攻略屬Threads-only來源，按既定範圍不收錄。",
       "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
@@ -6203,8 +6191,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1798603148600,
-      "lastNote": "多組查詢結果多為已結束/非投資/已知講座；搜尋索引覆蓋有限。",
+      "lastCheckedAt": 1798613976994,
+      "lastNote": "關鍵字搜尋香港投資/理財活動，結果主要為已知或不合資格（藝術博覽、已結束/邀請制、海外）；摘要曾見物業 networking 活動但未能取得直接原文連結，按原則不回報。未發現可核實新講座。",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -6213,8 +6201,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1798603148600,
-      "lastNote": "查Meetup及Accupass，結果多已知或不符合香港公眾準則。",
+      "lastCheckedAt": 1798613976994,
+      "lastNote": "Meetup/Luma 關鍵字搜尋，結果多為已知場次、純 networking/創業、邀請審批制或海外實體，未發現符合準則新場次。",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -6223,8 +6211,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1798603148600,
-      "lastNote": "多組查詢，大部分已知或長期課程；新發現HKIB黃金市場及積金易第八、九場。",
+      "lastCheckedAt": 1798613976994,
+      "lastNote": "多組關鍵字搜尋銀行/證券/基金/保險/課程機構並開原文核實候選，結果主要為已知講座或不合資格（學生限定、政府僱員限定、已舉行、長期課程招生），未發現可核實新講座。",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
