@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T01:02:29.139609Z",
+  "updatedAt": "2026-12-30T04:01:40.878705Z",
   "seminars": [
     {
       "changedNote": null,
@@ -1238,6 +1238,48 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1799330400000,
+      "eventStart": 1799319600000,
+      "feeLabel": "HK$990／HK$1,200／HK$1,320（按會員類別）",
+      "firstSeenAt": 1798603148600,
+      "format": "網上",
+      "id": 130,
+      "isFree": false,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798603148600,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "香港銀行學會 HKIB",
+          "url": "https://www.hkib.org/storage/files/254/THRCC00P27011 Hong Kong's Gold Market Hub Development under the HKSAR Government's Five-Year Plan_20270107.pdf"
+        }
+      ],
+      "organizer": "香港銀行學會 HKIB",
+      "organizerType": "專業團體",
+      "regDeadline": 1798646400000,
+      "registrationUrl": "https://www.hkib.org/storage/files/254/THRCC00P27011 Hong Kong's Gold Market Hub Development under the HKSAR Government's Five-Year Plan_20270107.pdf",
+      "speakers": null,
+      "summary": "探討香港黃金市場樞紐發展、銀行業務機遇及黃金／商品融資風險，附案例分析；非會員亦可付費報名。",
+      "tags": [
+        "CPD/CPT專業培訓",
+        "會員優先",
+        "收費"
+      ],
+      "timeLabel": "2027年1月7日（星期四）晚上7:00–10:00",
+      "title": "Hong Kong's Gold Market Hub Development under the HKSAR Government's Five-Year Plan: Opportunities and Key Considerations",
+      "topics": [
+        "黃金市場",
+        "銀行業務",
+        "市場展望",
+        "商品融資"
+      ],
+      "venue": "Virtual Classroom (Zoom)"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1799393400000,
       "eventStart": 1799389800000,
       "feeLabel": "免費",
@@ -1365,6 +1407,45 @@
         "扣稅"
       ],
       "venue": "網上（Muse 平台）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1799424000000,
+      "feeLabel": null,
+      "firstSeenAt": 1798603198799,
+      "format": "實體",
+      "id": 135,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798603198799,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "香港理財及金融活動平台",
+          "url": "https://facebook.com/61574295552650/posts/pfbid02PWC6et5UoFWax5Uda3aF5fU19VW5sx9TB5CpVR8rB7bHbtSuhdDCciUAiAxDYV73l/"
+        }
+      ],
+      "organizer": "Unicorn Wealth",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.unicornwealth.org/",
+      "speakers": "楊雲峰律師 (Martin Yeung)",
+      "summary": "由楊雲峰律師講解香港遺產法及平安紙安排；宣傳只列日期，時間、地點及形式待公布。",
+      "tags": [
+        "時間待公布"
+      ],
+      "timeLabel": "時間待公布",
+      "title": "香港遺產法簡介及平安紙講座（1月9日場）",
+      "topics": [
+        "財富傳承",
+        "遺產法",
+        "平安紙"
+      ],
+      "venue": null
     },
     {
       "changedNote": null,
@@ -1584,18 +1665,18 @@
       "venue": "旺角帝京酒店6樓喜宴堂"
     },
     {
-      "changedNote": "費用有變",
+      "changedNote": "地點有變、費用有變",
       "claimWarning": false,
       "eventEnd": 1799481600000,
       "eventStart": 1799474400000,
-      "feeLabel": "免費報名",
+      "feeLabel": "免費報名（尚餘少量名額）",
       "firstSeenAt": 1797994211790,
       "format": "實體",
       "id": 7,
       "isFree": true,
       "language": "中文",
-      "lastChangedAt": 1798419624761,
-      "lastSeenAt": 1798419624761,
+      "lastChangedAt": 1798603148600,
+      "lastSeenAt": 1798603148600,
       "links": [
         {
           "platform": "主辦單位網站",
@@ -1662,21 +1743,33 @@
           "postType": "帖文",
           "sourceName": "Money Flow 財策薈",
           "url": "https://facebook.com/100063713058840/posts/pfbid0L7qC6mQTfVGaDrYRtnLNXodNv7vaEceeT6UPkLWmkjenHG2hvW5oF9Bh7dZRmR7pl/"
+        },
+        {
+          "platform": "報名連結",
+          "postType": "報名",
+          "sourceName": "香港01（MoneyFlow財策薈）",
+          "url": "https://space.hk01.com/event/6b0d220f202c5ea07385bc6e"
+        },
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "香港01",
+          "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%AB%E5%BF%AB%E8%A8%8A/60426614/01%E6%99%BA%E5%8B%9D%E6%8A%95%E8%B3%87%E8%AC%9B%E5%BA%A7-%E9%96%8B%E5%B1%80%E7%AF%87-2027%E6%9C%80%E6%96%B0%E6%B8%AF%E7%BE%8E%E8%82%A1%E5%B8%83%E5%B1%80-etf%E5%8F%8A%E8%BC%AA%E8%AD%89%E6%94%BB%E9%98%B2"
         }
       ],
       "organizer": "香港01（MoneyFlow財策薈）",
       "organizerType": "媒體",
       "regDeadline": null,
       "registrationUrl": "https://space.hk01.com/event/6b0d220f202c5ea07385bc6e/01%E6%99%BA%E5%8B%9D%E6%8A%95%E8%B3%87%E8%AC%9B%E5%BA%A7-%E9%96%8B%E5%B1%80%E7%AF%87%E8%BF%8E%E6%88%B0%E7%BE%8A%E5%B9%B4%E5%85%88%E6%8B%94%E9%A0%AD%E7%B1%8C%E6%9C%80%E6%96%B0%E6%B8%AF%E7%BE%8E%E8%82%A1-etf-ai%E8%82%A1%E5%8F%8A%E8%BC%AA%E8%AD%89%E6%94%BB%E9%98%B2?itm_source=mini_banner_web&itm_medium=referral&itm_campaign=_mini_banner_web1&itm_content=member",
-      "speakers": "溫傑（聯同多位投資專家，其餘未具名）",
-      "summary": "拆解2027首季港美股布局、AI股走勢、ETF配置及輪證攻防，主打被動現金流部署。",
+      "speakers": "溫傑、伍禮賢、譚智樂、麥穎儀",
+      "summary": "四位嘉賓拆解2027年初港美股資金輪動、AI股、ETF配置及輪證攻防；宣傳頁於2026-12-30 11:10更新，稱尚餘少量名額。",
       "tags": [
         "產品推銷型",
         "免費",
         "實體",
         "已知講座覆核"
       ],
-      "timeLabel": "2027年1月9日（星期六）下午2時至4時",
+      "timeLabel": "2027年1月9日（六）下午2時至4時",
       "title": "01智勝投資講座 - 開局篇：迎戰羊年 先拔頭籌｜最新港美股、ETF、AI股及輪證攻防",
       "topics": [
         "港股",
@@ -1689,7 +1782,7 @@
         "資產配置",
         "港美股"
       ],
-      "venue": "尖沙咀美麗華酒店"
+      "venue": "九龍尖沙咀彌敦道118-130號 The Mira Hong Kong 美麗華酒店 3樓會議廳1-3"
     },
     {
       "changedNote": "地點有變",
@@ -1861,6 +1954,44 @@
       "changedNote": null,
       "claimWarning": false,
       "eventEnd": null,
+      "eventStart": 1799596800000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798603198799,
+      "format": "實體",
+      "id": 142,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798603198799,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "香港理財及金融活動平台",
+          "url": "https://facebook.com/61574295552650/posts/pfbid02PWC6et5UoFWax5Uda3aF5fU19VW5sx9TB5CpVR8rB7bHbtSuhdDCciUAiAxDYV73l/"
+        }
+      ],
+      "organizer": "Unicorn Wealth",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.unicornwealth.org/",
+      "speakers": null,
+      "summary": "一對一香港稅務免費諮詢；宣傳只列日期，時間、地點及形式待公布。",
+      "tags": [
+        "一對一諮詢",
+        "時間待公布"
+      ],
+      "timeLabel": "時間待公布",
+      "title": "一對一香港稅務免費諮詢（1月11日場）",
+      "topics": [
+        "稅務"
+      ],
+      "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
       "eventStart": 1799665200000,
       "feeLabel": "HK$1300",
       "firstSeenAt": 1797995314298,
@@ -1946,6 +2077,46 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1799683200000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798603198799,
+      "format": "實體",
+      "id": 141,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798603198799,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "香港理財及金融活動平台",
+          "url": "https://facebook.com/61574295552650/posts/pfbid02PWC6et5UoFWax5Uda3aF5fU19VW5sx9TB5CpVR8rB7bHbtSuhdDCciUAiAxDYV73l/"
+        }
+      ],
+      "organizer": "Unicorn Wealth",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.unicornwealth.org/",
+      "speakers": null,
+      "summary": "一對一香港保單保障免費諮詢；宣傳只列日期，時間、地點及形式待公布。",
+      "tags": [
+        "一對一諮詢",
+        "產品推銷型",
+        "時間待公布"
+      ],
+      "timeLabel": "時間待公布",
+      "title": "一對一香港保單保障免費諮詢（1月12日場）",
+      "topics": [
+        "保險理財",
+        "保單保障"
+      ],
+      "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1799728200000,
       "eventStart": 1799726400000,
       "feeLabel": "免費",
@@ -1985,6 +2156,129 @@
         "量化交易"
       ],
       "venue": "網上"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1799769600000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798603198799,
+      "format": "實體",
+      "id": 140,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798603198799,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "香港理財及金融活動平台",
+          "url": "https://facebook.com/61574295552650/posts/pfbid02PWC6et5UoFWax5Uda3aF5fU19VW5sx9TB5CpVR8rB7bHbtSuhdDCciUAiAxDYV73l/"
+        }
+      ],
+      "organizer": "Unicorn Wealth",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.unicornwealth.org/",
+      "speakers": null,
+      "summary": "免費財務策劃及信託安排諮詢；宣傳只列日期，時間、地點及形式待公布。",
+      "tags": [
+        "一對一諮詢",
+        "時間待公布"
+      ],
+      "timeLabel": "時間待公布",
+      "title": "免費財務策劃及信託安排諮詢（1月13日場）",
+      "topics": [
+        "財務策劃",
+        "信託",
+        "財富傳承"
+      ],
+      "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1799856000000,
+      "feeLabel": null,
+      "firstSeenAt": 1798603198799,
+      "format": "實體",
+      "id": 138,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798603198799,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "香港理財及金融活動平台",
+          "url": "https://facebook.com/61574295552650/posts/pfbid02PWC6et5UoFWax5Uda3aF5fU19VW5sx9TB5CpVR8rB7bHbtSuhdDCciUAiAxDYV73l/"
+        }
+      ],
+      "organizer": "Unicorn Wealth",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.unicornwealth.org/",
+      "speakers": "家族辦公室創辦人（未具名）",
+      "summary": "由家族辦公室創辦人講解家族辦公室安排；宣傳只列日期，時間、地點及形式待公布。",
+      "tags": [
+        "時間待公布"
+      ],
+      "timeLabel": "時間待公布",
+      "title": "家族辦公室講座（1月14日場）",
+      "topics": [
+        "家族辦公室",
+        "財富傳承"
+      ],
+      "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799901000000,
+      "eventStart": 1799895600000,
+      "feeLabel": "免費（名額100位，先到先得）",
+      "firstSeenAt": 1798603198799,
+      "format": "實體",
+      "id": 133,
+      "isFree": true,
+      "language": "粵語",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798603198799,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "ETL Wealth Management",
+          "url": "https://facebook.com/100063801263968/posts/pfbid0X4LuwCySrJwjEG5o2M94nWVNnd8SkPz9dhonxdz33Et8KS9kvuVc4b3jrAXjkKt5l/"
+        },
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "香港理財及金融活動平台",
+          "url": "https://facebook.com/61574295552650/posts/pfbid02PWC6et5UoFWax5Uda3aF5fU19VW5sx9TB5CpVR8rB7bHbtSuhdDCciUAiAxDYV73l/"
+        }
+      ],
+      "organizer": "ETL Wealth Management（eternity）",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": "周先生（前區議會議員）",
+      "summary": "講解長者生活津貼資產審查、覆檢安排，以及透過物業逆按揭與保單逆按揭自製長糧；帖文註明以同事聯絡客戶、電話確認為準。",
+      "tags": [],
+      "timeLabel": "2027年1月14日（四）11:00–12:30",
+      "title": "長者退休規劃及自製長糧講座",
+      "topics": [
+        "退休",
+        "長者福利",
+        "長生津",
+        "安老按揭",
+        "保單逆按揭"
+      ],
+      "venue": "尖沙咀海港城"
     },
     {
       "changedNote": null,
@@ -3213,6 +3507,45 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1800633600000,
+      "feeLabel": null,
+      "firstSeenAt": 1798603198799,
+      "format": "實體",
+      "id": 136,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798603198799,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "香港理財及金融活動平台",
+          "url": "https://facebook.com/61574295552650/posts/pfbid02PWC6et5UoFWax5Uda3aF5fU19VW5sx9TB5CpVR8rB7bHbtSuhdDCciUAiAxDYV73l/"
+        }
+      ],
+      "organizer": "Unicorn Wealth",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.unicornwealth.org/",
+      "speakers": "楊雲峰律師 (Martin Yeung)",
+      "summary": "由楊雲峰律師講解香港遺產法及平安紙安排；宣傳只列日期，時間、地點及形式待公布。",
+      "tags": [
+        "時間待公布"
+      ],
+      "timeLabel": "時間待公布",
+      "title": "香港遺產法簡介及平安紙講座（1月23日場）",
+      "topics": [
+        "財富傳承",
+        "遺產法",
+        "平安紙"
+      ],
+      "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1800679200000,
       "eventStart": 1800673200000,
       "feeLabel": "19元",
@@ -3250,6 +3583,47 @@
         "儲蓄規劃"
       ],
       "venue": "Zoom 網上講座"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800691200000,
+      "eventStart": 1800684000000,
+      "feeLabel": "費用全免，aacat 會員優先留座",
+      "firstSeenAt": 1798603148600,
+      "format": "實體",
+      "id": 129,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798603148600,
+      "links": [
+        {
+          "platform": "YouTube",
+          "postType": "帖文",
+          "sourceName": "AASTOCKS",
+          "url": "https://www.youtube.com/watch?v=zHm_nGlIg_I"
+        }
+      ],
+      "organizer": "AASTOCKS（全力支持：aacat 貓達人金融）",
+      "organizerType": "媒體",
+      "regDeadline": null,
+      "registrationUrl": "https://www.aacat.com/Register_AACAT",
+      "speakers": "紅磡索螺絲（獨立股評人）",
+      "summary": "拆解2027年市場主線、增長行業機會，以及收息與攻守平衡、現金流和波動管理。宣傳見於AASTOCKS 2026-12-30影片說明。",
+      "tags": [
+        "會員優先"
+      ],
+      "timeLabel": "2027年1月23日（六）14:00–16:00（13:30 登記）",
+      "title": "紅磡索螺絲 之 2027 攻守道：增長 × 收息 × 避險",
+      "topics": [
+        "股票",
+        "市場展望",
+        "收息",
+        "資產配置",
+        "風險管理"
+      ],
+      "venue": "金鐘統一中心5樓"
     },
     {
       "changedNote": "地點有變",
@@ -3446,6 +3820,44 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1800806400000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798603198799,
+      "format": "實體",
+      "id": 143,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798603198799,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "香港理財及金融活動平台",
+          "url": "https://facebook.com/61574295552650/posts/pfbid02PWC6et5UoFWax5Uda3aF5fU19VW5sx9TB5CpVR8rB7bHbtSuhdDCciUAiAxDYV73l/"
+        }
+      ],
+      "organizer": "Unicorn Wealth",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.unicornwealth.org/",
+      "speakers": null,
+      "summary": "一對一香港稅務免費諮詢；宣傳只列日期，時間、地點及形式待公布。",
+      "tags": [
+        "一對一諮詢",
+        "時間待公布"
+      ],
+      "timeLabel": "時間待公布",
+      "title": "一對一香港稅務免費諮詢（1月25日場）",
+      "topics": [
+        "稅務"
+      ],
+      "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1800867600000,
       "eventStart": 1800838800000,
       "feeLabel": "US$49起（Eventbrite票價US$52.60–519.25，以結帳頁為準）",
@@ -3532,6 +3944,58 @@
         "債券",
         "基金",
         "金融科技"
+      ],
+      "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800869400000,
+      "eventStart": 1800864000000,
+      "feeLabel": null,
+      "firstSeenAt": 1798603198799,
+      "format": "混合",
+      "id": 134,
+      "isFree": null,
+      "language": "English",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798603198799,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "The Hong Kong Chartered Governance Institute",
+          "url": "https://facebook.com/100064028828243/posts/pfbid025uQS9JvwVEgpqgYXiXtQ3E2vXb2cAD7CRZQc8CpTSFqkQYSQwQ9cDhzMuCrZVoTsl/"
+        },
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "hkcgi_official",
+          "url": "https://www.instagram.com/p/Dhhixe0hp2-/"
+        },
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "HKCGI",
+          "url": "https://www.hkcgi.org.hk/professional-development/forthcoming-ecpd-seminar"
+        }
+      ],
+      "organizer": "The Hong Kong Chartered Governance Institute（HKCGI）",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": "Mr Eugene Liu、Mr Joe Yan、Ms Cerin Yip、Mr Ingram Cheung、Ms Anna Barreira（主持）",
+      "summary": "專家小組探討企業管治如何創造價值、提升投資者信心，及ESG管治與持份者參與實務；報名連結在帖文留言區，未能讀取。",
+      "tags": [
+        "專業進修 ECPD"
+      ],
+      "timeLabel": "2027年1月25日 16:00–17:30",
+      "title": "The Governance Premium: How Trust Turns Asia's Capital into Durable Growth",
+      "topics": [
+        "企業管治",
+        "投資者信心",
+        "ESG",
+        "市場展望"
       ],
       "venue": null
     },
@@ -3630,6 +4094,49 @@
         "家族辦公室"
       ],
       "venue": "香港會議展覽中心，灣仔博覽道1號"
+    },
+    {
+      "changedNote": "費用有變",
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1800892800000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798603198799,
+      "format": "實體",
+      "id": 137,
+      "isFree": true,
+      "language": null,
+      "lastChangedAt": 1798603198799,
+      "lastSeenAt": 1798603198799,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "香港理財及金融活動平台",
+          "url": "https://facebook.com/61574295552650/posts/pfbid02PWC6et5UoFWax5Uda3aF5fU19VW5sx9TB5CpVR8rB7bHbtSuhdDCciUAiAxDYV73l/"
+        }
+      ],
+      "organizer": "Unicorn Wealth",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.unicornwealth.org/",
+      "speakers": "周先生（前區議會議員）",
+      "summary": "一對一香港保單保障免費諮詢；宣傳只列日期，時間、地點及形式待公布。",
+      "tags": [
+        "時間待公布",
+        "一對一諮詢",
+        "產品推銷型"
+      ],
+      "timeLabel": "時間待公布",
+      "title": "香港長者福利及長生津講座（1月26日場）",
+      "topics": [
+        "退休",
+        "長者福利",
+        "長生津",
+        "保險理財",
+        "保單保障"
+      ],
+      "venue": null
     },
     {
       "changedNote": null,
@@ -3830,6 +4337,44 @@
         "全球分散投資"
       ],
       "venue": "香港實體（邀請制）及網上直播"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1801065600000,
+      "feeLabel": null,
+      "firstSeenAt": 1798603198799,
+      "format": "實體",
+      "id": 139,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798603198799,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "香港理財及金融活動平台",
+          "url": "https://facebook.com/61574295552650/posts/pfbid02PWC6et5UoFWax5Uda3aF5fU19VW5sx9TB5CpVR8rB7bHbtSuhdDCciUAiAxDYV73l/"
+        }
+      ],
+      "organizer": "Unicorn Wealth",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.unicornwealth.org/",
+      "speakers": "家族辦公室創辦人（未具名）",
+      "summary": "由家族辦公室創辦人講解家族辦公室安排；宣傳只列日期，時間、地點及形式待公布。",
+      "tags": [
+        "時間待公布"
+      ],
+      "timeLabel": "時間待公布",
+      "title": "家族辦公室講座（1月28日場）",
+      "topics": [
+        "家族辦公室",
+        "財富傳承"
+      ],
+      "venue": null
     },
     {
       "changedNote": null,
@@ -4454,6 +4999,44 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1803544200000,
+      "eventStart": 1803535200000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798603148600,
+      "format": "網上",
+      "id": 131,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798603148600,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "積金易 eMPF",
+          "url": "https://www.empf.org.hk/publicity-and-promotions/free-empf-training-workshop"
+        }
+      ],
+      "organizer": "積金易 eMPF",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.empf.org.hk/publicity-and-promotions/free-empf-training-workshop",
+      "speakers": null,
+      "summary": "介紹「積金易」平台主要功能、註冊及帳戶設定、登記僱員與管理供款操作。",
+      "tags": [
+        "免費"
+      ],
+      "timeLabel": "2027年2月25日下午2:00–4:30",
+      "title": "「積金易」免費培訓工作坊（第八場）",
+      "topics": [
+        "MPF強積金",
+        "退休"
+      ],
+      "venue": "Zoom（網上）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1803718800000,
       "eventStart": 1803693600000,
       "feeLabel": "學費 HK$2,900；60歲以上年長學員優惠 HK$2,320",
@@ -4683,6 +5266,44 @@
         "投資"
       ],
       "venue": "香港"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1805185800000,
+      "eventStart": 1805176800000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798603148600,
+      "format": "網上",
+      "id": 132,
+      "isFree": true,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798603148600,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "積金易 eMPF",
+          "url": "https://www.empf.org.hk/publicity-and-promotions/free-empf-training-workshop"
+        }
+      ],
+      "organizer": "積金易 eMPF",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.empf.org.hk/publicity-and-promotions/free-empf-training-workshop",
+      "speakers": null,
+      "summary": "第九場次，介紹「積金易」平台功能及強積金行政操作。",
+      "tags": [
+        "免費"
+      ],
+      "timeLabel": "2027年3月16日下午2:00–4:30",
+      "title": "「積金易」免費培訓工作坊（第九場）",
+      "topics": [
+        "MPF強積金",
+        "退休"
+      ],
+      "venue": "Zoom（網上）"
     },
     {
       "changedNote": null,
@@ -5028,6 +5649,38 @@
     }
   ],
   "runs": [
+    {
+      "finishedAt": 1798603198799,
+      "foundNew": 15,
+      "highlights": [
+        "紅磡索螺絲 之 2027 攻守道：增長 × 收息 × 避險｜23/1（週六） 下午2:00｜AASTOCKS（全力支持：aacat 貓達人金融）｜股票／市場展望／收息｜費用全免，aacat 會員優先留座｜實體",
+        "【變更】01智勝投資講座 - 開局篇：迎戰羊年 先拔頭籌｜最新港美股、ETF、AI股及輪證攻防｜9/1（週六） 下午2:00｜香港01（MoneyFlow財策薈）｜港股／美股／ETF｜免費報名（尚餘少量名額）｜實體（地點有變、費用有變）",
+        "Hong Kong's Gold Market Hub Development under the HKSAR Government's Five-Year Plan: Opportunities and Key Considerations｜7/1（週四） 下午7:00｜香港銀行學會 HKIB｜黃金市場／銀行業務／市場展望｜HK$990／HK$1,200／HK$1,320（按會員類別）｜網上",
+        "「積金易」免費培訓工作坊（第八場）｜25/2（週四） 下午2:00｜積金易 eMPF｜MPF強積金／退休｜免費｜網上",
+        "「積金易」免費培訓工作坊（第九場）｜16/3（週二） 下午2:00｜積金易 eMPF｜MPF強積金／退休｜免費｜網上",
+        "長者退休規劃及自製長糧講座｜14/1（週四） 上午11:00｜ETL Wealth Management（eternity）｜退休／長者福利／長生津｜免費（名額100位，先到先得）｜實體",
+        "The Governance Premium: How Trust Turns Asia's Capital into Durable Growth｜25/1（週一） 下午4:00｜The Hong Kong Chartered Governance Institute（HKCGI）｜企業管治／投資者信心／ESG｜混合",
+        "香港遺產法簡介及平安紙講座（1月9日場）｜9/1（週六） 上午12:00｜Unicorn Wealth｜財富傳承／遺產法／平安紙｜實體",
+        "香港遺產法簡介及平安紙講座（1月23日場）｜23/1（週六） 上午12:00｜Unicorn Wealth｜財富傳承／遺產法／平安紙｜實體",
+        "香港長者福利及長生津講座（1月26日場）｜26/1（週二） 上午12:00｜Unicorn Wealth｜退休／長者福利／長生津｜實體",
+        "家族辦公室講座（1月14日場）｜14/1（週四） 上午12:00｜Unicorn Wealth｜家族辦公室／財富傳承｜實體",
+        "家族辦公室講座（1月28日場）｜28/1（週四） 上午12:00｜Unicorn Wealth｜家族辦公室／財富傳承｜實體",
+        "免費財務策劃及信託安排諮詢（1月13日場）｜13/1（週三） 上午12:00｜Unicorn Wealth｜財務策劃／信託／財富傳承｜免費｜實體",
+        "一對一香港保單保障免費諮詢（1月12日場）｜12/1（週二） 上午12:00｜Unicorn Wealth｜保險理財／保單保障｜免費｜實體",
+        "【變更】一對一香港保單保障免費諮詢（1月26日場）｜26/1（週二） 上午12:00｜Unicorn Wealth｜保險理財／保單保障｜免費｜實體（費用有變）",
+        "一對一香港稅務免費諮詢（1月11日場）｜11/1（週一） 上午12:00｜Unicorn Wealth｜稅務｜免費｜實體",
+        "一對一香港稅務免費諮詢（1月25日場）｜25/1（週一） 上午12:00｜Unicorn Wealth｜稅務｜免費｜實體"
+      ],
+      "id": 27,
+      "lastActivityAt": 1798603198799,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 8,
+      "startedAt": 1798602974322,
+      "status": "done",
+      "summary": "今次日常檢查（run27）完成：17個來源中9個可讀（5個種子IG、全港公開帖文搜尋、Eventbrite、其他活動平台、主辦網站），8個未能完整讀取（6個種子FB專頁connector回403或handle未核實、AAStocks IG未核實、Meta廣告庫403），廣告專屬或FB專頁專屬宣傳可能遺漏。新發現包括AASTOCKS紅磡索螺絲2027攻守道（1月23日）、HKIB黃金市場樞紐（1月7日，報名12月31日截止）、積金易第八/九場、ETL長者退休規劃（1月14日）、HKCGI管治講座（1月25日）及Unicorn Wealth 1月10場只列日期的講座/諮詢；01智勝講座宣傳更新稱尚餘少量名額。",
+      "updatedCount": 2
+    },
     {
       "finishedAt": 1798592387305,
       "foundNew": 3,
@@ -5404,28 +6057,14 @@
       "status": "done",
       "summary": "日常檢查完成（2026-12-24）：共新核實9項講座（12月29日港美股交流聚會、1月3日長者退休理財、1月15日意大利商會2027展望早餐講座、1月21日HKCGI IPO研討會、1月27日MPF Lunch Talk、2月1日Liquidity 2027、2月3日RWA SUMMIT及The Forum Hong Kong、10月13日PRI in Person 2027）；已知01智勝及TC Sir仍宣傳無重要變更，AFF/ULI/CFA LIVE/iGM/AI 2030等覆核無變更。覆蓋限制如實交代：Meta廣告庫403未能查（failed，不代表無新廣告）；6個種子Facebook專頁因connector權限不可逐頁讀（failed，靠關鍵字搜尋補充）；AAStocks IG官方handle未核實（failed）；種子IG近3日帖已篩查無新講座；FB/IG全港搜尋及活動平台/主辦網站靠語意搜尋與搜尋索引，非全量，未被索引的新宣傳可能遺漏。",
       "updatedCount": 2
-    },
-    {
-      "finishedAt": 1798080564614,
-      "foundNew": 0,
-      "highlights": [],
-      "id": 7,
-      "lastActivityAt": null,
-      "mode": "routine",
-      "sourcesChecked": 0,
-      "sourcesFailed": 0,
-      "startedAt": 1798073838863,
-      "status": "failed",
-      "summary": "檢查逾時：運行超過60分鐘未有回報，已標記失敗，可重新啟動檢查。",
-      "updatedCount": 0
     }
   ],
   "sources": [
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1798592387305,
-      "lastNote": "@hketpage profile/timeline回HTTP 403，未能直接讀取專頁時間線；作者過濾搜尋無帖文。",
+      "lastCheckedAt": 1798603148600,
+      "lastNote": "connector讀取專頁回HTTP 403 PROFILE_NOT_ACCESSIBLE；輔助搜尋未找到FB講座帖，未能逐帖檢查。",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -5434,8 +6073,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1798592387305,
-      "lastNote": "@hket_news讀取14則，12月29日帖文無投資理財講座報名帖。",
+      "lastCheckedAt": 1798603148600,
+      "lastNote": "@hket_news回傳7帖至12-29 18:48，均新聞/節目宣傳，無講座；未見12-30上午帖。",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -5444,8 +6083,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1798592387305,
-      "lastNote": "@etnet.com.hk回HTTP 403，未能直接讀取專頁時間線。",
+      "lastCheckedAt": 1798603148600,
+      "lastNote": "connector回HTTP 403 PROFILE_NOT_ACCESSIBLE；輔助搜尋無新FB講座帖。",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -5454,8 +6093,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1798592387305,
-      "lastNote": "@etnet.hk讀取15則，12月29日帖文無講座報名帖。",
+      "lastCheckedAt": 1798603148600,
+      "lastNote": "@etnet.hk回傳7帖至12-29 19:09，無講座宣傳。",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -5464,8 +6103,8 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1798592387305,
-      "lastNote": "Facebook主頁handle仍未核實，未能定位原帖；只見已知01智勝網頁版，無變更證據。",
+      "lastCheckedAt": 1798603148600,
+      "lastNote": "FB handle未核實，未能以connector讀取；輔助搜尋只找到已知講座hk01.com宣傳頁今早更新。",
       "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
@@ -5474,8 +6113,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1798592387305,
-      "lastNote": "@hk01_hk讀取19則，12月29日帖文無新講座或已知講座變更。",
+      "lastCheckedAt": 1798603148600,
+      "lastNote": "@hk01_hk回傳11帖至12-29 19:01，無講座宣傳。",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -5484,8 +6123,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1798592387305,
-      "lastNote": "@hongkongeconomicjournal回HTTP 403，未能直接讀取專頁時間線。",
+      "lastCheckedAt": 1798603148600,
+      "lastNote": "connector回HTTP 403 PROFILE_NOT_ACCESSIBLE；輔助搜尋無新講座。",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -5494,8 +6133,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1798592387305,
-      "lastNote": "@hkej1973讀取11則，12月29日帖文均為專欄宣傳，無講座報名帖。",
+      "lastCheckedAt": 1798603148600,
+      "lastNote": "@hkej1973回傳7帖至12-29 03:30，無講座宣傳。",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -5504,8 +6143,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1798592387305,
-      "lastNote": "@businessfocus.io回HTTP 403，未能直接讀取專頁時間線。",
+      "lastCheckedAt": 1798603148600,
+      "lastNote": "connector回HTTP 403 PROFILE_NOT_ACCESSIBLE；輔助搜尋無新講座。",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -5514,8 +6153,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1798592387305,
-      "lastNote": "@businessfocus.io讀取12則，12月29日帖文無公眾投資講座報名帖。",
+      "lastCheckedAt": 1798603148600,
+      "lastNote": "@businessfocus.io回傳11帖至12-29 19:28，無講座宣傳。",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -5524,8 +6163,8 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1798592387305,
-      "lastNote": "@AAStocks.com.Limited回HTTP 403，未能直接讀取專頁時間線；只見已知TC Sir講座其他版本，無變更證據。",
+      "lastCheckedAt": 1798603148600,
+      "lastNote": "connector回HTTP 403 PROFILE_NOT_ACCESSIBLE；輔助搜尋於AASTOCKS今早影片說明發現1項新講座（1月23日）。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
@@ -5534,9 +6173,9 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1798592387305,
-      "lastNote": "官方IG handle仍未核實，候選帳戶不能證明為官方，故不猜測、今次未查其帖文。",
-      "lastStatus": "skipped",
+      "lastCheckedAt": 1798603148600,
+      "lastNote": "官方IG handle仍未核實，搜尋候選非官方，未採用。",
+      "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Instagram",
       "url": null
@@ -5544,8 +6183,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1798592347397,
-      "lastNote": "未能直接讀取Meta廣告庫以香港投放地區篩選的廣告清單/原文，搜尋只回傳指南及已知講座網頁，未能核實廣告庫新投放。",
+      "lastCheckedAt": 1798603198799,
+      "lastNote": "Meta Ad Library公開頁回HTTP 403，未能讀取廣告內容，今次未能完成廣告庫關鍵字搜尋，不可當作無新廣告。",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -5554,8 +6193,8 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1798592347397,
-      "lastNote": "social.search多組關鍵字掃FB/IG公開帖文並開原文核實，發現新講座；其餘多為已知重複，無重要變更證據。另有一場ETL退休講座因帖文稱以同事聯絡客戶確認、無公開報名連結，未能確認公眾可報名，故未收錄。",
+      "lastCheckedAt": 1798603198799,
+      "lastNote": "social.search多組關鍵字（香港定位，12-27起）及FB events搜尋；結果以已知重複宣傳為主，新發現ETL長者講座、HKCGI管治講座及Unicorn Wealth 1月多場（只列日期）。覆蓋屬索引式，非全量。",
       "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
@@ -5564,8 +6203,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1798592347397,
-      "lastNote": "關鍵字搜尋未發現2026-12-29以來新發布、未收錄且符合準則的講座；相關結果主要為已知講座或非投資活動。",
+      "lastCheckedAt": 1798603148600,
+      "lastNote": "多組查詢結果多為已結束/非投資/已知講座；搜尋索引覆蓋有限。",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -5574,8 +6213,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1798592347397,
-      "lastNote": "搜尋Meetup及Luma，結果主要為已知講座或非投資活動，未發現其他真正新項目。",
+      "lastCheckedAt": 1798603148600,
+      "lastNote": "查Meetup及Accupass，結果多已知或不符合香港公眾準則。",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -5584,8 +6223,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1798592347397,
-      "lastNote": "多角度搜尋結果以已知講座為主，未見重要變更；核實Institutional Intelligence Summit主辦頁並列為新發現。學生專屬、邀請制及無公開報名活動已排除。",
+      "lastCheckedAt": 1798603148600,
+      "lastNote": "多組查詢，大部分已知或長期課程；新發現HKIB黃金市場及積金易第八、九場。",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
