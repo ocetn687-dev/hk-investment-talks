@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T02:39:49.145852Z",
+  "updatedAt": "2026-12-31T04:00:34.351498Z",
   "seminars": [
     {
       "changedNote": null,
@@ -495,6 +495,44 @@
       "venue": "啟德 Airside（完整地址確認留位後 DM）"
     },
     {
+      "changedNote": null,
+      "claimWarning": true,
+      "eventEnd": null,
+      "eventStart": 1798801200000,
+      "feeLabel": null,
+      "firstSeenAt": 1798689609601,
+      "format": "實體",
+      "id": 153,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798689609601,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "OneJoy（地產同業拯救隊）",
+          "url": "https://onejoy.io/event/142536"
+        }
+      ],
+      "organizer": "地產同業拯救隊（主持 Kathy Li）",
+      "organizerType": "課程機構",
+      "regDeadline": null,
+      "registrationUrl": "https://onejoy.io/event/142536",
+      "speakers": null,
+      "summary": "外匯核心課程簡介會，聲稱即場真實戶口落單示範及分享「五行外匯心法」；每月第一個星期五晚舉行。",
+      "tags": [
+        "課程銷售型"
+      ],
+      "timeLabel": "晚上7:00開始（結束時間未列）",
+      "title": "《外匯煉金術。核心課程簡介會》（1月1日場）",
+      "topics": [
+        "外匯",
+        "衍生工具"
+      ],
+      "venue": "油麻地砵蘭街61-63號長盛中心13樓B室（油麻地站A1出口行1分鐘），Hong Kong"
+    },
+    {
       "changedNote": "地點有變、費用有變",
       "claimWarning": false,
       "eventEnd": 1798952400000,
@@ -927,6 +965,54 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1799242200000,
+      "eventStart": 1799231400000,
+      "feeLabel": "會員HK$660；非會員HK$810",
+      "firstSeenAt": 1798689609601,
+      "format": "網上",
+      "id": 151,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798689609601,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "IFPHK CE 專業進修",
+          "url": "https://www.facebook.com/ifphkce/posts/pfbid02PrwbPPUfBxC3SJRXHxsFronzftiNrd5VJRt27qHC5GouSWPdFyXafoR8gJKPgqiHl"
+        },
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "IFPHK CE 專業進修（ifphk.ce）",
+          "url": "https://www.instagram.com/p/DhkXxp7Or4-/"
+        }
+      ],
+      "organizer": "IFPHK 香港財務策劃師學會",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": "https://www.ifphk.org/membership/login.php?lang=en",
+      "speakers": "Dr. Francis Lau",
+      "summary": "IFPHK Zoom持續進修課程，講解金融市場網絡安全威脅、監管期望及準備程度，可獲IA CPD、SFC CPT等學分。",
+      "tags": [
+        "課程銷售型",
+        "專業進修",
+        "會員優先但非會員可報名"
+      ],
+      "timeLabel": "2027年1月6日晚上6:30–9:30",
+      "title": "Cybersecurity for the Financial Market（金融市場的網絡安全）",
+      "topics": [
+        "金融市場",
+        "網絡安全",
+        "合規",
+        "持續進修"
+      ],
+      "venue": "Zoom Webinar"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1799240400000,
       "eventStart": 1799235000000,
       "feeLabel": "免費",
@@ -1276,6 +1362,47 @@
         "商品融資"
       ],
       "venue": "Virtual Classroom (Zoom)"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1799396100000,
+      "eventStart": 1799388000000,
+      "feeLabel": null,
+      "firstSeenAt": 1798689609601,
+      "format": "網上",
+      "id": 150,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798689609601,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "活動頁",
+          "sourceName": "方德證券",
+          "url": "https://www.facebook.com/events/1602998508636065/"
+        }
+      ],
+      "organizer": "方德證券",
+      "organizerType": "證券行",
+      "regDeadline": null,
+      "registrationUrl": "https://www.facebook.com/events/1602998508636065/",
+      "speakers": "陳啟泰（「贏+」體驗官）、方德管理層及投研團隊",
+      "summary": "方德證券公布「專屬投顧 × 深度投研 × AI智投」服務升級，並分享2027年度投資展望及市場方向；公開Facebook活動，邀請預約直播。",
+      "tags": [
+        "產品／服務發布型",
+        "直播"
+      ],
+      "timeLabel": "2027年1月8日下午2:00–4:15（直播時間）",
+      "title": "方德證券「贏+」服務升級發布暨2027年度投資展望首發",
+      "topics": [
+        "2027投資展望",
+        "市場格局",
+        "AI智投",
+        "投顧服務"
+      ],
+      "venue": "香港中環德輔道中188號金龍中心地下7號舖，1樓至3樓（活動頁列示地點；活動標示為網上）"
     },
     {
       "changedNote": null,
@@ -4177,6 +4304,49 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1800880200000,
+      "eventStart": 1800874800000,
+      "feeLabel": "TIHK會員HK$180；非會員HK$240",
+      "firstSeenAt": 1798689609601,
+      "format": "混合",
+      "id": 152,
+      "isFree": false,
+      "language": "廣東話",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798689609601,
+      "links": [
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "TIHK（tihk_official）",
+          "url": "https://www.instagram.com/p/DhmPYApTdrM/"
+        }
+      ],
+      "organizer": "香港稅務學會 TIHK（The Taxation Institute of Hong Kong）",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": "https://www.tihk.org.hk/event/20270125/",
+      "speakers": "袁偉基博士",
+      "summary": "探討2027年香港作為全球科技與資本亞洲交匯點的新定位，以及企業與個人在AI、ESG、跨境理財等方面的機遇。",
+      "tags": [
+        "專業進修",
+        "會員優先但非會員可報名"
+      ],
+      "timeLabel": "2027年1月25日晚上7:00–8:30（1.5 CPD Hours）",
+      "title": "TIHK 研討會– 從宏觀到微觀：2027年企業與個人如何把握香港與世界的經濟新定位與機遇",
+      "topics": [
+        "宏觀經濟",
+        "2027展望",
+        "家族辦公室",
+        "跨境理財",
+        "綠色金融",
+        "稅務"
+      ],
+      "venue": "香港稅務學會辦公室（香港灣仔皇后大道東213號胡忠大廈22樓2205室）及網上直播"
+    },
+    {
+      "changedNote": "報名截止更正：Deal-making 登記至12月31日",
+      "claimWarning": false,
       "eventEnd": 1801065540000,
       "eventStart": 1800892800000,
       "feeLabel": "Full Pass USD 1,400 / HKD 11,000；Standard Pass USD 1,030 / HKD 8,030；Networking Pass USD 200 / HKD 1,600",
@@ -4185,8 +4355,8 @@
       "id": 14,
       "isFree": false,
       "language": null,
-      "lastChangedAt": null,
-      "lastSeenAt": 1797994211790,
+      "lastChangedAt": 1798684745000,
+      "lastSeenAt": 1797994415359,
       "links": [
         {
           "platform": "主辦單位網站",
@@ -4218,25 +4388,25 @@
       "regDeadline": 1798732740000,
       "registrationUrl": "https://www.asianfinancialforum.com/conference/aff/en/participant-registration",
       "speakers": null,
-      "summary": "實體論壇2027-01-26至27日，Deal-making網上延伸至1月28-29日；每日具體時間未核實，起訖時間只標日期。官方頁指報名須主辦單位最終確認；Deal-making登記截止2026-12-31；此截止為 Deal-making 登記截止，並非論壇本身報名截止。",
+      "summary": "實體論壇2027-01-26至27日，Deal-making網上延伸至1月28-29日；每日具體時間未核實，起訖時間只標日期。官方頁指報名須主辦單位最終確認；Deal-making登記截止2026-12-31。 報名截止（Deal-making 登記）：2026年12月31日23:59（香港時間）；此為 Deal-making 登記截止，並非論壇本身報名截止。",
       "tags": [
-        "非銷售型",
+        "代表報名",
         "收費",
-        "混合",
         "業界論壇",
-        "代表報名"
+        "混合",
+        "非銷售型"
       ],
       "timeLabel": "2027年1月26至27日；每日具體時間未有提及",
       "title": "第20屆亞洲金融論壇 Asian Financial Forum 2027",
       "topics": [
-        "金融",
-        "投資",
         "創新",
-        "環球投資項目對接",
-        "私募基金",
+        "基金",
         "家族辦公室",
         "市場展望",
-        "基金"
+        "投資",
+        "環球投資項目對接",
+        "私募基金",
+        "金融"
       ],
       "venue": "香港會議展覽中心，灣仔"
     },
@@ -5566,6 +5736,44 @@
     },
     {
       "changedNote": null,
+      "claimWarning": true,
+      "eventEnd": 1809694800000,
+      "eventStart": 1809687600000,
+      "feeLabel": null,
+      "firstSeenAt": 1798689609601,
+      "format": "實體",
+      "id": 154,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798689609601,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Meetup（地產同業拯救隊）",
+          "url": "https://www.meetup.com/hong-kong-property-agency-survival-team-%e5%9c%b0%e7%94%a2%e5%90%8c%e6%a5%ad%e6%b1%82%e6%95%91%e9%9a%8a/events/kjmnvnykchbkb/"
+        }
+      ],
+      "organizer": "地產同業拯救隊（主持 Kathy Li）",
+      "organizerType": "課程機構",
+      "regDeadline": null,
+      "registrationUrl": "https://www.meetup.com/hong-kong-property-agency-survival-team-%e5%9c%b0%e7%94%a2%e5%90%8c%e6%a5%ad%e6%b1%82%e6%95%91%e9%9a%8a/events/kjmnvnykchbkb/",
+      "speakers": "Kathy Li",
+      "summary": "外匯核心課程簡介會，聲稱即場真實戶口落單示範及分享「五行外匯心法」；每月第一個星期五晚舉行。",
+      "tags": [
+        "課程銷售型"
+      ],
+      "timeLabel": "晚上7:00–9:00",
+      "title": "《外匯煉金術。核心課程簡介會》（5月7日場）",
+      "topics": [
+        "外匯",
+        "衍生工具"
+      ],
+      "venue": "油麻地砵蘭街61-63號長盛中心13樓B室（油麻地站A1出口行1分鐘），Hong Kong"
+    },
+    {
+      "changedNote": null,
       "claimWarning": false,
       "eventEnd": null,
       "eventStart": 1811520000000,
@@ -5699,6 +5907,44 @@
     },
     {
       "changedNote": null,
+      "claimWarning": true,
+      "eventEnd": 1814533200000,
+      "eventStart": 1814526000000,
+      "feeLabel": null,
+      "firstSeenAt": 1798689609601,
+      "format": "實體",
+      "id": 155,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798689609601,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Meetup（地產同業拯救隊）",
+          "url": "https://www.meetup.com/hong-kong-property-agency-survival-team-%e5%9c%b0%e7%94%a2%e5%90%8c%e6%a5%ad%e6%b1%82%e6%95%91%e9%9a%8a/events/kjmnvnykckbdb/?eventOrigin=group_events_list"
+        }
+      ],
+      "organizer": "地產同業拯救隊（主持 Kathy Li）",
+      "organizerType": "課程機構",
+      "regDeadline": null,
+      "registrationUrl": "https://www.meetup.com/hong-kong-property-agency-survival-team-%e5%9c%b0%e7%94%a2%e5%90%8c%e6%a5%ad%e6%b1%82%e6%95%91%e9%9a%8a/events/kjmnvnykckbdb/?eventOrigin=group_events_list",
+      "speakers": null,
+      "summary": "外匯核心課程簡介會，聲稱即場真實戶口落單示範及分享「五行外匯心法」；每月第一個星期五晚舉行。",
+      "tags": [
+        "課程銷售型"
+      ],
+      "timeLabel": "晚上7:00–9:00",
+      "title": "《外匯煉金術。核心課程簡介會》（7月2日場）",
+      "topics": [
+        "外匯",
+        "衍生工具"
+      ],
+      "venue": "油麻地砵蘭街61-63號長盛中心13樓B室（油麻地站A1出口行1分鐘），Hong Kong"
+    },
+    {
+      "changedNote": null,
       "claimWarning": false,
       "eventEnd": 1819353600000,
       "eventStart": 1819238400000,
@@ -5734,6 +5980,44 @@
         "加密貨幣"
       ],
       "venue": "Hong Kong Convention and Exhibition Centre, 1 Expo Drive, Wan Chai, Hong Kong"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": true,
+      "eventEnd": 1819976400000,
+      "eventStart": 1819969200000,
+      "feeLabel": null,
+      "firstSeenAt": 1798689609601,
+      "format": "實體",
+      "id": 156,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798689609601,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Meetup（地產同業拯救隊）",
+          "url": "https://www.meetup.com/hong-kong-property-agency-survival-team-%e5%9c%b0%e7%94%a2%e5%90%8c%e6%a5%ad%e6%b1%82%e6%95%91%e9%9a%8a/events/kjmnvnykcmbfb/?eventOrigin=group_events_list"
+        }
+      ],
+      "organizer": "地產同業拯救隊（主持 Kathy Li）",
+      "organizerType": "課程機構",
+      "regDeadline": null,
+      "registrationUrl": "https://www.meetup.com/hong-kong-property-agency-survival-team-%e5%9c%b0%e7%94%a2%e5%90%8c%e6%a5%ad%e6%b1%82%e6%95%91%e9%9a%8a/events/kjmnvnykcmbfb/?eventOrigin=group_events_list",
+      "speakers": null,
+      "summary": "外匯核心課程簡介會，聲稱即場真實戶口落單示範及分享「五行外匯心法」；每月第一個星期五晚舉行。",
+      "tags": [
+        "課程銷售型"
+      ],
+      "timeLabel": "晚上7:00–9:00",
+      "title": "《外匯煉金術。核心課程簡介會》（9月3日場）",
+      "topics": [
+        "外匯",
+        "衍生工具"
+      ],
+      "venue": "油麻地砵蘭街61-63號長盛中心13樓B室（油麻地站A1出口行1分鐘），Hong Kong"
     },
     {
       "changedNote": null,
@@ -5785,6 +6069,44 @@
         "資本市場"
       ],
       "venue": "Regent Hong Kong"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": true,
+      "eventEnd": 1822395600000,
+      "eventStart": 1822388400000,
+      "feeLabel": null,
+      "firstSeenAt": 1798689609601,
+      "format": "實體",
+      "id": 157,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798689609601,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Meetup（地產同業拯救隊）",
+          "url": "https://www.meetup.com/hong-kong-property-agency-survival-team-%e5%9c%b0%e7%94%a2%e5%90%8c%e6%a5%ad%e6%b1%82%e6%95%91%e9%9a%8a/events/kjmnvnykcnbcb/?eventOrigin=group_events_list"
+        }
+      ],
+      "organizer": "地產同業拯救隊（主持 Kathy Li）",
+      "organizerType": "課程機構",
+      "regDeadline": null,
+      "registrationUrl": "https://www.meetup.com/hong-kong-property-agency-survival-team-%e5%9c%b0%e7%94%a2%e5%90%8c%e6%a5%ad%e6%b1%82%e6%95%91%e9%9a%8a/events/kjmnvnykcnbcb/?eventOrigin=group_events_list",
+      "speakers": null,
+      "summary": "外匯核心課程簡介會，聲稱即場真實戶口落單示範及分享「五行外匯心法」；每月第一個星期五晚舉行。",
+      "tags": [
+        "課程銷售型"
+      ],
+      "timeLabel": "晚上7:00–9:00",
+      "title": "《外匯煉金術。核心課程簡介會》（10月1日場）",
+      "topics": [
+        "外匯",
+        "衍生工具"
+      ],
+      "venue": "油麻地砵蘭街61-63號長盛中心13樓B室（油麻地站A1出口行1分鐘），Hong Kong"
     },
     {
       "changedNote": null,
@@ -5870,9 +6192,110 @@
         "資產配置"
       ],
       "venue": "The Kerry Hotel, Hong Kong（香港嘉里酒店）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": true,
+      "eventEnd": 1825419600000,
+      "eventStart": 1825412400000,
+      "feeLabel": null,
+      "firstSeenAt": 1798689609601,
+      "format": "實體",
+      "id": 158,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798689609601,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Meetup（地產同業拯救隊）",
+          "url": "https://www.meetup.com/hong-kong-property-agency-survival-team-%e5%9c%b0%e7%94%a2%e5%90%8c%e6%a5%ad%e6%b1%82%e6%95%91%e9%9a%8a/events/kjmnvnykcpbhb/?eventOrigin=group_events_list"
+        }
+      ],
+      "organizer": "地產同業拯救隊（主持 Kathy Li）",
+      "organizerType": "課程機構",
+      "regDeadline": null,
+      "registrationUrl": "https://www.meetup.com/hong-kong-property-agency-survival-team-%e5%9c%b0%e7%94%a2%e5%90%8c%e6%a5%ad%e6%b1%82%e6%95%91%e9%9a%8a/events/kjmnvnykcpbhb/?eventOrigin=group_events_list",
+      "speakers": null,
+      "summary": "外匯核心課程簡介會，聲稱即場真實戶口落單示範及分享「五行外匯心法」；每月第一個星期五晚舉行。",
+      "tags": [
+        "課程銷售型"
+      ],
+      "timeLabel": "晚上7:00–9:00",
+      "title": "《外匯煉金術。核心課程簡介會》（11月5日場）",
+      "topics": [
+        "外匯",
+        "衍生工具"
+      ],
+      "venue": "油麻地砵蘭街61-63號長盛中心13樓B室（油麻地站A1出口行1分鐘），Hong Kong"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": true,
+      "eventEnd": 1827838800000,
+      "eventStart": 1827831600000,
+      "feeLabel": null,
+      "firstSeenAt": 1798689609601,
+      "format": "實體",
+      "id": 159,
+      "isFree": null,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798689609601,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Meetup（地產同業拯救隊）",
+          "url": "https://www.meetup.com/hong-kong-property-agency-survival-team-%e5%9c%b0%e7%94%a2%e5%90%8c%e6%a5%ad%e6%b1%82%e6%95%91%e9%9a%8a/events/kjmnvnykcqbfb/?eventOrigin=group_events_list"
+        }
+      ],
+      "organizer": "地產同業拯救隊（主持 Kathy Li）",
+      "organizerType": "課程機構",
+      "regDeadline": null,
+      "registrationUrl": "https://www.meetup.com/hong-kong-property-agency-survival-team-%e5%9c%b0%e7%94%a2%e5%90%8c%e6%a5%ad%e6%b1%82%e6%95%91%e9%9a%8a/events/kjmnvnykcqbfb/?eventOrigin=group_events_list",
+      "speakers": null,
+      "summary": "外匯核心課程簡介會，聲稱即場真實戶口落單示範及分享「五行外匯心法」；每月第一個星期五晚舉行。",
+      "tags": [
+        "課程銷售型"
+      ],
+      "timeLabel": "晚上7:00–9:00",
+      "title": "《外匯煉金術。核心課程簡介會》（12月3日場）",
+      "topics": [
+        "外匯",
+        "衍生工具"
+      ],
+      "venue": "油麻地砵蘭街61-63號長盛中心13樓B室（油麻地站A1出口行1分鐘），Hong Kong"
     }
   ],
   "runs": [
+    {
+      "finishedAt": 1798689609601,
+      "foundNew": 10,
+      "highlights": [
+        "方德證券「贏+」服務升級發布暨2027年度投資展望首發｜8/1（週五） 下午2:00｜方德證券｜2027投資展望／市場格局／AI智投｜網上",
+        "Cybersecurity for the Financial Market（金融市場的網絡安全）｜6/1（週三） 下午6:30｜IFPHK 香港財務策劃師學會｜金融市場／網絡安全／合規｜會員HK$660；非會員HK$810｜網上",
+        "TIHK 研討會– 從宏觀到微觀：2027年企業與個人如何把握香港與世界的經濟新定位與機遇｜25/1（週一） 下午7:00｜香港稅務學會 TIHK（The Taxation Institute of Hong Kong）｜宏觀經濟／2027展望／家族辦公室｜TIHK會員HK$180；非會員HK$240｜混合",
+        "《外匯煉金術。核心課程簡介會》（1月1日場）｜1/1（週五） 下午7:00｜地產同業拯救隊（主持 Kathy Li）｜外匯／衍生工具｜實體",
+        "《外匯煉金術。核心課程簡介會》（5月7日場）｜7/5（週五） 下午7:00｜地產同業拯救隊（主持 Kathy Li）｜外匯／衍生工具｜實體",
+        "《外匯煉金術。核心課程簡介會》（7月2日場）｜2/7（週五） 下午7:00｜地產同業拯救隊（主持 Kathy Li）｜外匯／衍生工具｜實體",
+        "《外匯煉金術。核心課程簡介會》（9月3日場）｜3/9（週五） 下午7:00｜地產同業拯救隊（主持 Kathy Li）｜外匯／衍生工具｜實體",
+        "《外匯煉金術。核心課程簡介會》（10月1日場）｜1/10（週五） 下午7:00｜地產同業拯救隊（主持 Kathy Li）｜外匯／衍生工具｜實體",
+        "《外匯煉金術。核心課程簡介會》（11月5日場）｜5/11（週五） 下午7:00｜地產同業拯救隊（主持 Kathy Li）｜外匯／衍生工具｜實體",
+        "《外匯煉金術。核心課程簡介會》（12月3日場）｜3/12（週五） 下午7:00｜地產同業拯救隊（主持 Kathy Li）｜外匯／衍生工具｜實體"
+      ],
+      "id": 30,
+      "lastActivityAt": 1798689609601,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 8,
+      "startedAt": 1798689384435,
+      "status": "done",
+      "summary": "今次檢查17個來源中9個成功、8個未能完整查閱。種子媒體Instagram五帳號直讀無新講座，Facebook六專頁connector回403無法逐帖直讀、AAStocks IG官方帳號未核實、Meta廣告庫未能直接讀取，均如實標failed。公開帖文、活動平台及主辦網站搜尋核實10項未收錄講座：方德2027展望、IFPHK金融網絡安全、TIHK宏觀研討會，以及《外匯煉金術》簡介會7個新日期場次（帶盈利聲稱警示）。已知講座未發現日期、地點、費用或報名截止重要變更。",
+      "updatedCount": 0
+    },
     {
       "finishedAt": 1798678751955,
       "foundNew": 6,
@@ -6247,36 +6670,14 @@
       "status": "done",
       "summary": "今次日常檢查（2026-12-25早上）分三批回寫完成：共新增5項已核實講座（香港IFA海外資產形成網上講座、HKVCA私募市場監管講座、Money Expo Hong Kong、SUC Pacific輕資產創業分享會12月28及29日兩場，後者有收入倍增聲稱已標claimWarning），另覆核已知01智勝投資講座仍宣傳且無重要變更。覆蓋限制：Meta廣告庫403完全未能讀取，只投廣告無公開帖文者會漏；種子媒體Facebook專頁多數403無法直接讀時間線（HKET、etnet、信報、Business Focus、AAStocks標failed，靠搜尋輔助），AAStocks Instagram官方handle未核實標failed；Instagram種子帳號、全港公開帖文搜尋、Eventbrite/Meetup等活動平台及主辦網站搜尋完成，但屬索引/關鍵字覆蓋，非全站逐頁瀏覽，可能漏檢未被索引或用字不同嘅宣傳。已知講座未見日期/地點/費用/報名截止重要變更。",
       "updatedCount": 1
-    },
-    {
-      "finishedAt": 1798095617162,
-      "foundNew": 4,
-      "highlights": [
-        "AI TRADE CAFE 免費 AI 交易分享會｜6/1（週三） 下午7:30｜AI Trade Cafe｜AI交易／宏觀分析／風險評估｜免費｜實體",
-        "AI TRADE CAFE 免費 AI 交易分享會｜15/1（週五） 下午7:30｜AI Trade Cafe｜AI交易／宏觀分析／風險評估｜免費｜實體",
-        "【變更】退休三寶：活化資產自製終身穩定長糧｜23/1（週六） 下午2:30｜Portfolio Management Group｜退休／香港年金／逆按揭｜實體（地點有變）",
-        "【變更】退休後，點先有穩定收入？（長者退休理財講座）｜3/1（週日） 上午10:00｜安樂窩｜退休及家庭保障｜退休／長生津／香港年金｜免費（名額30位）｜實體（地點有變、費用有變）",
-        "Exploring Money, Mindset & Financial Freedom | Free 4-Part Sunday Workshop｜3/1（週日） 下午5:00｜MOTIVATE Community｜理財基礎／投資基礎／現金流｜免費｜網上",
-        "Exploring Money, Mindset & Financial Freedom | Free 4-Part Sunday Workshop｜10/1（週日） 下午5:00｜MOTIVATE Community｜理財基礎／投資基礎／現金流｜免費｜網上",
-        "【變更】ULI Hong Kong: Emerging Trends in Real Estate Asia Pacific 2027 - Hong Kong Launch｜20/1（週三） 下午5:00｜ULI Hong Kong｜亞太房地產／物業投資展望｜會員 HKD 180；非會員 HKD 380（包茶點）｜實體（地點有變、費用有變）"
-      ],
-      "id": 10,
-      "lastActivityAt": 1798095617162,
-      "mode": "routine",
-      "sourcesChecked": 9,
-      "sourcesFailed": 8,
-      "startedAt": 1798095480061,
-      "status": "done",
-      "summary": "今次日常檢查（run 10）覆蓋17個來源：種子媒體 Instagram 五個帳號可直接讀取，今日中午後無新講座帖文；Facebook 六個種子專頁 connector 回403，只能靠關鍵字索引（回0項但未能確認完整），AAStocks IG 官方帳號仍未核實，Meta 廣告庫今次完全未能讀取（覆蓋為零，唔代表無新廣告）。全港公開帖文搜尋發現2場新 AI TRADE CAFE 免費 AI 交易分享會（1月6日及15日），Meetup 發現 MOTIVATE 工作坊1月3日及10日新增場次（描述未同步，可能是系列延續或平台自動延伸）；已知講座方面，退休三寶及安樂窩退休講座仍在宣傳並已合併連結，ULI 房地產展望補充費用及報名截止，未見其他日期／地點／費用重要變更。活動平台及主辦網站搜尋靠索引，覆蓋唔保證完整。",
-      "updatedCount": 3
     }
   ],
   "sources": [
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1798678751955,
-      "lastNote": "@hketpage讀取回HTTP 403 PROFILE_NOT_ACCESSIBLE；關鍵字搜尋無種子專頁帖文，未能逐帖核實，唔代表無新宣傳",
+      "lastCheckedAt": 1798689548464,
+      "lastNote": "connector讀專頁回403 Profile Not Accessible，無法逐帖查timeline；關鍵字及公開索引補查無新講座帖",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -6285,8 +6686,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1798678751955,
-      "lastNote": "@hket_news讀到2026-12-30共5帖，全為新聞/生活內容，無投資講座宣傳",
+      "lastCheckedAt": 1798689548464,
+      "lastNote": "@hket_news自12-30共7帖逐帖篩選，無講座宣傳",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -6295,8 +6696,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1798678751955,
-      "lastNote": "@etnet.com.hk未能以connector讀取專頁帖文（403類限制）；關鍵字搜尋無種子專頁帖文",
+      "lastCheckedAt": 1798689548464,
+      "lastNote": "connector無法讀專頁；補查無新講座帖",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -6305,8 +6706,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1798678751955,
-      "lastNote": "@etnet.hk讀到2026-12-30共4帖，全為新聞內容，無投資講座宣傳",
+      "lastCheckedAt": 1798689548464,
+      "lastNote": "@etnet.hk自12-30共7帖，無講座宣傳",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -6315,8 +6716,8 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1798678751955,
-      "lastNote": "主專頁handle未核實；關鍵字搜尋無種子專頁帖文；另以web核實已知01智勝講座（1月9日）無日期/地點/費用變更",
+      "lastCheckedAt": 1798689548464,
+      "lastNote": "connector無法讀專頁；補查只見已知01智勝講座（1月9日）仍宣傳，無變更",
       "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
@@ -6325,8 +6726,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1798678751955,
-      "lastNote": "@hk01_hk讀到2026-12-30共9帖，全為新聞/娛樂內容，無投資講座宣傳",
+      "lastCheckedAt": 1798689548464,
+      "lastNote": "@hk01_hk自12-30共13帖，無講座宣傳",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -6335,8 +6736,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1798678751955,
-      "lastNote": "@hongkongeconomicjournal未能以connector讀取專頁帖文；關鍵字搜尋無種子專頁帖文",
+      "lastCheckedAt": 1798689548464,
+      "lastNote": "connector無法讀專頁；補查無新講座帖",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -6345,8 +6746,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1798678751955,
-      "lastNote": "@hkej1973最新帖為2026-12-29，內容為新聞/專欄，無投資講座宣傳",
+      "lastCheckedAt": 1798689548464,
+      "lastNote": "@hkej1973自12-30共2帖，無講座宣傳",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -6355,8 +6756,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1798678751955,
-      "lastNote": "@businessfocus.io未能以connector讀取專頁帖文；關鍵字搜尋無種子專頁帖文",
+      "lastCheckedAt": 1798689548464,
+      "lastNote": "connector無法讀專頁；補查無新講座帖",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -6365,8 +6766,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1798678751955,
-      "lastNote": "@businessfocus.io讀到2026-12-30共4帖，為專欄/社會熱話/企業活動，無公眾投資講座宣傳",
+      "lastCheckedAt": 1798689548464,
+      "lastNote": "@businessfocus.io自12-30共6帖，無講座宣傳",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -6375,8 +6776,8 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1798678751955,
-      "lastNote": "@AAStocks.com.Limited未能以connector讀取專頁帖文；已知TC Sir（1月16日）及紅磡索螺絲（1月23日）經web核實無變更",
+      "lastCheckedAt": 1798689548464,
+      "lastNote": "connector無法讀專頁；補查只見已知TC Sir（1月16日）、紅磡索螺絲（1月23日）仍宣傳，無變更",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
@@ -6385,9 +6786,9 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1798678751955,
-      "lastNote": "官方Instagram handle未核實，唔猜測帳號，今次跳過",
-      "lastStatus": "skipped",
+      "lastCheckedAt": 1798689548464,
+      "lastNote": "官方帳號仍未核實，未能查閱",
+      "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Instagram",
       "url": null
@@ -6395,8 +6796,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1798678751955,
-      "lastNote": "讀取Meta廣告庫原文回傳HTTP 403 access denied，未能以香港地區及關鍵字核實新投放廣告",
+      "lastCheckedAt": 1798689609601,
+      "lastNote": "未能直接讀取Meta廣告庫香港投放廣告清單，connector無廣告庫查詢功能，公開索引未返回可核實廣告原文；不能確認新投放廣告",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -6405,8 +6806,8 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1798678751955,
-      "lastNote": "以投資講座、研討會、分享會、投資展望、理財講座、webinar、seminar、香港、2027及退休/MPF等關鍵字搜尋12月30日起FB/IG公開帖文並逐項開原文核實；平台索引未能保證涵蓋全部",
+      "lastCheckedAt": 1798689609601,
+      "lastNote": "公開索引及connector關鍵字搜尋完成，核實3項新講座；非全平台窮盡覆蓋，未被索引帖文可能漏檢",
       "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
@@ -6415,8 +6816,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1798678751955,
-      "lastNote": "多組搜尋結果多為已收錄場次或非投資活動；一項物業交流未能取得原文連結核實故不回報；今次無新增可核實場次",
+      "lastCheckedAt": 1798689609601,
+      "lastNote": "已查香港活動頁及關鍵字搜尋，投資唯一命中為已知iGM講座（1月16日），無新場次；分類頁為推薦排序，未能保證涵蓋全部",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -6425,8 +6826,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1798678751955,
-      "lastNote": "搜尋Meetup/Luma等；新增Signal Circle 2027（1月18日）及外匯煉金術簡介會3月5日場；邀請制Family Office Gala已排除",
+      "lastCheckedAt": 1798689609601,
+      "lastNote": "查Meetup、OneJoy、ACCUPASS、Luma，發現7場未收錄外匯簡介會日期；4/6/8月場次未能確認",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -6435,8 +6836,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1798678751955,
-      "lastNote": "多組搜尋命中多為已收錄場次；只限政府僱員/持牌人及長期課程招生按準則排除；未見已知場次重要變更",
+      "lastCheckedAt": 1798689609601,
+      "lastNote": "搜尋銀行、券商、保險、HKEX、HKU SPACE等活動頁，無公眾可報名新講座；部分會員專區未能登入核實",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
