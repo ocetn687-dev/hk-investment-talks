@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T01:01:05.058051Z",
+  "updatedAt": "2026-12-31T02:39:49.145852Z",
   "seminars": [
     {
       "changedNote": null,
@@ -4205,18 +4205,26 @@
           "postType": "帖文",
           "sourceName": "Hong Kong Trade Development Council",
           "url": "https://www.linkedin.com/posts/hong-kong-trade-development-council_aff-economic-finance-activity-7539528621674336256-B8Up"
+        },
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "Asian Financial Forum",
+          "url": "https://www.asianfinancialforum.com/"
         }
       ],
       "organizer": "香港特別行政區政府及香港貿易發展局",
       "organizerType": "政府／貿發機構",
-      "regDeadline": 1798127940000,
+      "regDeadline": 1798732740000,
       "registrationUrl": "https://www.asianfinancialforum.com/conference/aff/en/participant-registration",
       "speakers": null,
-      "summary": "實體論壇2027-01-26至27日，Deal-making網上延伸至1月28-29日；每日具體時間未核實，起訖時間只標日期。官方頁指報名須主辦單位最終確認；Deal-making登記截止2026-12-31。",
+      "summary": "實體論壇2027-01-26至27日，Deal-making網上延伸至1月28-29日；每日具體時間未核實，起訖時間只標日期。官方頁指報名須主辦單位最終確認；Deal-making登記截止2026-12-31；此截止為 Deal-making 登記截止，並非論壇本身報名截止。",
       "tags": [
         "非銷售型",
         "收費",
-        "混合"
+        "混合",
+        "業界論壇",
+        "代表報名"
       ],
       "timeLabel": "2027年1月26至27日；每日具體時間未有提及",
       "title": "第20屆亞洲金融論壇 Asian Financial Forum 2027",
@@ -4226,49 +4234,11 @@
         "創新",
         "環球投資項目對接",
         "私募基金",
-        "家族辦公室"
+        "家族辦公室",
+        "市場展望",
+        "基金"
       ],
       "venue": "香港會議展覽中心，灣仔"
-    },
-    {
-      "changedNote": null,
-      "claimWarning": false,
-      "eventEnd": 1800979200000,
-      "eventStart": 1800892800000,
-      "feeLabel": null,
-      "firstSeenAt": 1797994415359,
-      "format": "實體",
-      "id": 40,
-      "isFree": null,
-      "language": null,
-      "lastChangedAt": null,
-      "lastSeenAt": 1797994415359,
-      "links": [
-        {
-          "platform": "主辦網站",
-          "postType": "網頁",
-          "sourceName": "Asian Financial Forum",
-          "url": "https://www.asianfinancialforum.com/"
-        }
-      ],
-      "organizer": "香港特區政府及香港貿易發展局",
-      "organizerType": "其他",
-      "regDeadline": null,
-      "registrationUrl": "https://www.asianfinancialforum.com/",
-      "speakers": null,
-      "summary": "第20屆亞洲金融論壇；費用以官網為準。",
-      "tags": [
-        "業界論壇",
-        "代表報名"
-      ],
-      "timeLabel": "1月26–27日，時間待公布",
-      "title": "20th Asian Financial Forum (AFF 2027) 亞洲金融論壇",
-      "topics": [
-        "市場展望",
-        "基金",
-        "家族辦公室"
-      ],
-      "venue": "香港會議展覽中心，灣仔博覽道1號"
     },
     {
       "changedNote": "費用有變",
