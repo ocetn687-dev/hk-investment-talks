@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T04:00:34.641289Z",
+  "updatedAt": "2027-01-01T07:09:03.958889Z",
   "seminars": [
     {
       "changedNote": null,
@@ -1544,6 +1544,51 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1799398800000,
+      "eventStart": 1799395200000,
+      "feeLabel": "HKIB會員免費；非會員 HK$200",
+      "firstSeenAt": 1798786946635,
+      "format": "混合",
+      "id": 167,
+      "isFree": false,
+      "language": "English",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798786946635,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "香港銀行學會 HKIB",
+          "url": "https://www.hkib.org/page/106"
+        },
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "香港銀行學會 HKIB",
+          "url": "https://www.hkib.org/storage/files/268/Cybersecurity%20in%20the%20AI%20Era_Defending%20Digital%20Banking%20Against%20Evolving%20Cyber%20Threats.pdf"
+        }
+      ],
+      "organizer": "香港銀行學會 HKIB（與 IBM 合作）",
+      "organizerType": "專業團體",
+      "regDeadline": null,
+      "registrationUrl": "https://www.hkib.org/page/106",
+      "speakers": "Peter LEE（Chief Technology Officer, IBM Hong Kong）；Jeff LAU（Associate Director, PwC DarkLab）",
+      "summary": "HKIB與IBM合辦混合研討會，探討AI時代數碼銀行網絡威脅、香港近期事故及網絡韌性策略。",
+      "tags": [
+        "會員優先"
+      ],
+      "timeLabel": "2027年1月8日（五）下午4:00–5:00（3:30開始登記）",
+      "title": "Free Membership Event ─ Cybersecurity in the AI Era: Defending Digital Banking Against Evolving Cyber Threats",
+      "topics": [
+        "金融科技",
+        "網絡安全",
+        "數碼銀行"
+      ],
+      "venue": "HKIB, 3/F, Guangdong Investment Tower, 148 Connaught Road Central／Zoom"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": null,
       "eventStart": 1799406000000,
       "feeLabel": "免費",
@@ -2888,6 +2933,45 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1799992800000,
+      "eventStart": 1799985600000,
+      "feeLabel": "會員／學生／IA HK$280；非會員 HK$500",
+      "firstSeenAt": 1798786946635,
+      "format": "網上",
+      "id": 168,
+      "isFree": false,
+      "language": "Cantonese with English terminology",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798786946635,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "HKICPA",
+          "url": "https://mas.hkicpa.org.hk/mycpa/public/event/view/40289545a2343f4701a2356af87e174d"
+        }
+      ],
+      "organizer": "HKICPA 香港會計師公會",
+      "organizerType": "專業團體",
+      "regDeadline": 1799769540000,
+      "registrationUrl": "https://mas.hkicpa.org.hk/mycpa/public/event/view/40289545a2343f4701a2356af87e174d",
+      "speakers": null,
+      "summary": "HKICPA網上研討會，講解2026年年結財務報告注意事項，公眾（非會員）可付費報名。",
+      "tags": [
+        "會員優先",
+        "CPD"
+      ],
+      "timeLabel": "2027年1月15日 中午12:00–下午2:00",
+      "title": "Live webinar: Year-end Financial Reporting Reminders for 2026",
+      "topics": [
+        "財務報告",
+        "會計"
+      ],
+      "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1800000000000,
       "eventStart": 1799994600000,
       "feeLabel": "免費",
@@ -3939,6 +4023,45 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1800536400000,
+      "eventStart": 1800525600000,
+      "feeLabel": null,
+      "firstSeenAt": 1798786983087,
+      "format": "實體",
+      "id": 170,
+      "isFree": null,
+      "language": "英文",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798786983087,
+      "links": [
+        {
+          "platform": "Instagram",
+          "postType": "帖文",
+          "sourceName": "Eight Public Relations",
+          "url": "https://www.instagram.com/p/DhnZeL9RhQt/"
+        }
+      ],
+      "organizer": "Eight Public Relations × Finceler8 Limited",
+      "organizerType": "其他",
+      "regDeadline": 1800287940000,
+      "registrationUrl": "https://luma.com/r6tjbfa6",
+      "speakers": "Daniel Xystus (AOP Capital)；Dharma Laloobhai (BlackRock)；Anna Gates (Xcollective / AlixPartners)；Pádraig Seif (Precious Metals Asia)；Eleanor Coleman (St James's Place，主持)",
+      "summary": "金融服務業資深嘉賓座談，探討2027羊年亞洲及全球市場、經濟與機遇，會後設社交環節；須於1月18日前經Luma登記，費用未公布。",
+      "tags": [
+        "座談會",
+        "社交交流"
+      ],
+      "timeLabel": "2027年1月21日 下午6時至9時",
+      "title": "Asia Yields: The Economic Outlook — Year of the Goat / 2027",
+      "topics": [
+        "市場展望",
+        "宏觀經濟"
+      ],
+      "venue": "Net·Work, Central, Hong Kong"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1800532800000,
       "eventStart": 1800526500000,
       "feeLabel": null,
@@ -4509,6 +4632,88 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1800856800000,
+      "eventStart": 1800853200000,
+      "feeLabel": "稅務學會會員 HK$230；HKICPA會員／學生／IA HK$280；非會員 HK$410",
+      "firstSeenAt": 1798786946635,
+      "format": "網上",
+      "id": 169,
+      "isFree": false,
+      "language": "Cantonese",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798786946635,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "網頁",
+          "sourceName": "HKICPA",
+          "url": "https://mas.hkicpa.org.hk/mycpa/public/event/view/40289545a254046701a277f79a2300ef"
+        }
+      ],
+      "organizer": "HKICPA 香港會計師公會",
+      "organizerType": "專業團體",
+      "regDeadline": 1800547140000,
+      "registrationUrl": "https://mas.hkicpa.org.hk/mycpa/public/event/view/40289545a254046701a277f79a2300ef",
+      "speakers": null,
+      "summary": "HKICPA網上研討會，匯報與國家稅務總局2026年年度會議的中國稅務最新消息，公眾（非會員）可付費報名。",
+      "tags": [
+        "會員優先",
+        "CPD"
+      ],
+      "timeLabel": "2027年1月25日 下午1:00–2:00",
+      "title": "China tax updates from the Institute's 2026 annual meeting with the State Taxation Administration",
+      "topics": [
+        "稅務",
+        "中國稅務"
+      ],
+      "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800871200000,
+      "eventStart": 1800856800000,
+      "feeLabel": "免費（General Admission: 0 usd；定向邀約及報名審批制）",
+      "firstSeenAt": 1798787006785,
+      "format": "實體",
+      "id": 171,
+      "isFree": true,
+      "language": "中文及英文",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798787006785,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Luma - Cregis IO & BlockSec",
+          "url": "https://luma.com/9tunnfal"
+        }
+      ],
+      "organizer": "Cregis IO & BlockSec",
+      "organizerType": "加密貨幣",
+      "regDeadline": null,
+      "registrationUrl": "https://luma.com/9tunnfal",
+      "speakers": null,
+      "summary": "Cregis與BlockSec合辦的數字金融行業峰會，討論穩定幣支付、資產代幣化、托管、安全合規及金融基建；講者名單活動頁稱將陸續公布。",
+      "tags": [
+        "報名審批",
+        "行業峰會",
+        "Consensus周邊活動"
+      ],
+      "timeLabel": "2027年1月25日 下午2:00-6:00",
+      "title": "Trust At Scale. 聚信成势 · 香港",
+      "topics": [
+        "數字金融",
+        "穩定幣",
+        "資產代幣化",
+        "加密貨幣",
+        "金融基建"
+      ],
+      "venue": "Soho House Hong Kong, 33 Des Voeux Road West, Sheung Wan, Hong Kong"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1800869400000,
       "eventStart": 1800864000000,
       "feeLabel": null,
@@ -4749,6 +4954,47 @@
         "AI投資"
       ],
       "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800964800000,
+      "eventStart": 1800957600000,
+      "feeLabel": "HK$250",
+      "firstSeenAt": 1798787006785,
+      "format": "實體",
+      "id": 172,
+      "isFree": false,
+      "language": "英文",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798787006785,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Luma - What You Building?",
+          "url": "https://luma.com/0c0pm0qw"
+        }
+      ],
+      "organizer": "What You Building?",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://luma.com/0c0pm0qw",
+      "speakers": "Richard Yang (楊小龍), Managing Partner at Sinovation Ventures；Casey Lau（主持）",
+      "summary": "創新工場管理合夥人Richard Yang分享中國AI、機械人及新興科技投資機會、2027年可投資初創特質，以及香港創辦人如何吸引資本。",
+      "tags": [
+        "投資者分享",
+        "Fireside Chat"
+      ],
+      "timeLabel": "2027年1月26日 下午6:00-8:00",
+      "title": "WyB Presents Investor Series 002: Richard Yang of Sinovation Ventures",
+      "topics": [
+        "創投",
+        "AI投資",
+        "機械人",
+        "投資趨勢"
+      ],
+      "venue": "Hong Kong Island, Hong Kong（確實地點見報名頁）"
     },
     {
       "changedNote": null,
@@ -5320,6 +5566,47 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": 1801488600000,
+      "eventStart": 1801477800000,
+      "feeLabel": "免費（General Admission: 0 usd）",
+      "firstSeenAt": 1798787006785,
+      "format": "實體",
+      "id": 173,
+      "isFree": true,
+      "language": "中文及英文",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798787006785,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Luma - Pay.News & DogPay",
+          "url": "https://luma.com/oomnke8h"
+        }
+      ],
+      "organizer": "Pay.News & DogPay",
+      "organizerType": "加密貨幣",
+      "regDeadline": null,
+      "registrationUrl": "https://luma.com/oomnke8h",
+      "speakers": null,
+      "summary": "Pay.News與DogPay舉辦晚間圓桌，討論穩定幣如何改變跨境支付、支付基建、合規及商業合作。",
+      "tags": [
+        "圓桌討論",
+        "Consensus周邊活動"
+      ],
+      "timeLabel": "2027年2月1日 下午6:30-9:30（議程列6:00開始接待）",
+      "title": "THE NEW RAILS OF GLOBAL PAYMENTS",
+      "topics": [
+        "穩定幣",
+        "跨境支付",
+        "金融科技",
+        "合規"
+      ],
+      "venue": "Hong Kong Island, Hong Kong（確實地點見報名頁）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": null,
       "eventStart": 1801530000000,
       "feeLabel": "Pro Pass US$799起",
@@ -5399,6 +5686,89 @@
         "支付"
       ],
       "venue": "香港島（具體場地待公布）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1801569600000,
+      "eventStart": 1801555200000,
+      "feeLabel": "US$300（General Admission；Approval required）",
+      "firstSeenAt": 1798787006785,
+      "format": "實體",
+      "id": 174,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798787006785,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Luma - UVECON.VC",
+          "url": "https://luma.com/tokenisedhk"
+        }
+      ],
+      "organizer": "UVECON.VC & UVC GROUP",
+      "organizerType": "加密貨幣",
+      "regDeadline": null,
+      "registrationUrl": "https://luma.com/tokenisedhk",
+      "speakers": null,
+      "summary": "TOKENISED GLOBAL SERIES香港場，聚焦RWA代幣化真實案例，活動頁稱邀請VIP、行業領袖、資產擁有人及投資者，限100人。",
+      "tags": [
+        "VIP",
+        "報名審批",
+        "Consensus周邊活動"
+      ],
+      "timeLabel": "2027年2月2日 下午4:00-8:00",
+      "title": "TOKENISED HONG KONG VIP EVENT",
+      "topics": [
+        "RWA",
+        "資產代幣化",
+        "加密貨幣"
+      ],
+      "venue": "Hong Kong Island, Hong Kong（確實地點報名後顯示）"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1801576800000,
+      "eventStart": 1801564200000,
+      "feeLabel": "General Admission: 4000 eur（活動頁列示）",
+      "firstSeenAt": 1798787006785,
+      "format": "實體",
+      "id": 175,
+      "isFree": false,
+      "language": "英文",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798787006785,
+      "links": [
+        {
+          "platform": "活動平台",
+          "postType": "活動頁",
+          "sourceName": "Luma - Ozmium Events",
+          "url": "https://luma.com/3mr4208k"
+        }
+      ],
+      "organizer": "Ozmium Events",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://luma.com/3mr4208k",
+      "speakers": null,
+      "summary": "探討代幣化證券、私募信貸、房地產及結構融資的可程式化現金流、投資者權益分配、代幣化存款與穩定幣結算；講者活動頁稱將陸續公布。",
+      "tags": [
+        "機構投資者",
+        "Consensus周邊活動"
+      ],
+      "timeLabel": "2027年2月2日 下午6:30-10:00",
+      "title": "PROGRAMMABLE FINANCE: From Tokenized Assets to Programmable Cashflows",
+      "topics": [
+        "資產代幣化",
+        "RWA",
+        "穩定幣",
+        "機構金融",
+        "金融基建"
+      ],
+      "venue": "Renaissance Hong Kong Harbour View Hotel, Hong Kong Island, Hong Kong"
     },
     {
       "changedNote": null,
@@ -6529,6 +6899,30 @@
   ],
   "runs": [
     {
+      "finishedAt": 1798787227081,
+      "foundNew": 9,
+      "highlights": [
+        "Free Membership Event ─ Cybersecurity in the AI Era: Defending Digital Banking Against Evolving Cyber Threats｜8/1（週五） 下午4:00｜香港銀行學會 HKIB（與 IBM 合作）｜金融科技／網絡安全／數碼銀行｜HKIB會員免費；非會員 HK$200｜混合",
+        "Live webinar: Year-end Financial Reporting Reminders for 2026｜15/1（週五） 下午12:00｜HKICPA 香港會計師公會｜財務報告／會計｜會員／學生／IA HK$280；非會員 HK$500｜網上",
+        "China tax updates from the Institute's 2026 annual meeting with the State Taxation Administration｜25/1（週一） 下午1:00｜HKICPA 香港會計師公會｜稅務／中國稅務｜稅務學會會員 HK$230；HKICPA會員／學生／IA HK$280；非會員 HK$410｜網上",
+        "Asia Yields: The Economic Outlook — Year of the Goat / 2027｜21/1（週四） 下午6:00｜Eight Public Relations × Finceler8 Limited｜市場展望／宏觀經濟｜實體",
+        "Trust At Scale. 聚信成势 · 香港｜25/1（週一） 下午2:00｜Cregis IO & BlockSec｜數字金融／穩定幣／資產代幣化｜免費（General Admission: 0 usd；定向邀約及報名審批制）｜實體",
+        "WyB Presents Investor Series 002: Richard Yang of Sinovation Ventures｜26/1（週二） 下午6:00｜What You Building?｜創投／AI投資／機械人｜HK$250｜實體",
+        "THE NEW RAILS OF GLOBAL PAYMENTS｜1/2（週一） 下午6:30｜Pay.News & DogPay｜穩定幣／跨境支付／金融科技｜免費（General Admission: 0 usd）｜實體",
+        "TOKENISED HONG KONG VIP EVENT｜2/2（週二） 下午4:00｜UVECON.VC & UVC GROUP｜RWA／資產代幣化／加密貨幣｜US$300（General Admission；Approval required）｜實體",
+        "PROGRAMMABLE FINANCE: From Tokenized Assets to Programmable Cashflows｜2/2（週二） 下午6:30｜Ozmium Events｜資產代幣化／RWA／穩定幣｜General Admission: 4000 eur（活動頁列示）｜實體"
+      ],
+      "id": 34,
+      "lastActivityAt": 1798787227081,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 8,
+      "startedAt": 1798786665968,
+      "status": "done",
+      "summary": "今次日常檢查（run 34）覆蓋17個來源：9個成功讀取、8個未能讀取。成功來源包括5個種子媒體Instagram、全港公開帖文搜尋、Eventbrite、其他活動平台（Meetup/Luma）及主辦單位網站；未能讀取包括6個種子媒體Facebook專頁（connector權限403）、AAStocks Instagram（官方帳號未能核實）及Meta廣告庫（403），故該等渠道的新宣傳未能核實，唔係查晒無新。分批回寫共新增9場經原文核實講座：HKIB網絡安全（1月8日）、HKICPA年結財務報告（1月15日）及中國稅務更新（1月25日）、Asia Yields市場展望（1月21日）、Trust At Scale數字金融（1月25日）、Richard Yang創投分享（1月26日），以及2月1-2日三場穩定幣/RWA/代幣化活動。已知講座覆核未見日期、地點、費用或報名截止重要變更（包括iFAST 1月16日場次維持原定時間地點免費）。私享晚宴、邀請制及純networking活動已按準則排除。",
+      "updatedCount": 0
+    },
+    {
       "finishedAt": 1798775977032,
       "foundNew": 3,
       "highlights": [
@@ -6905,30 +7299,14 @@
       "status": "done",
       "summary": "今次日常檢查覆蓋17個啟用來源：10個ok、7個failed。今次新發現1項（Luma上的Hong Kong 2027 Venture Capital World Summit，2027-03-09，索引約19日前抓取，未能證實屬今次新上架，屬新發現補錄），另合併已知ULI講座主辦網站連結並更新其地點/費用/報名截止資料。限制：Meta廣告庫未能開啟核實（failed）；6個種子媒體Facebook專頁timeline不可讀（403）只以搜尋補查；AAStocks Instagram handle未核實；Facebook/Instagram全港搜尋及活動平台/主辦網站為公開索引查閱，覆蓋不完整，即時上架未被索引的宣傳可能漏檢。已覆核已知未舉行講座，未見其他重要變更。",
       "updatedCount": 1
-    },
-    {
-      "finishedAt": 1798246839559,
-      "foundNew": 1,
-      "highlights": [
-        "FSM Global HK “What & Where to Invest 2027” Seminar｜9/1（週六） 下午2:00｜FSM Global HK（iFAST FINANCIAL (HK) LIMITED）｜市場展望／ETF／債券｜實體"
-      ],
-      "id": 14,
-      "lastActivityAt": 1798246839559,
-      "mode": "routine",
-      "sourcesChecked": 9,
-      "sourcesFailed": 7,
-      "startedAt": 1798246639902,
-      "status": "done",
-      "summary": "今次日常檢查覆蓋17個來源：活動平台及主辦網站、全港公開帖文搜尋、種子媒體Instagram（HKET、etnet、HK01、HKEJ、Business Focus）均已查，發現1項新講座FSM Global HK「What & Where to Invest 2027」2027年1月9日場（與已知1月16日iFAST場為不同場次）。已知講座仍在宣傳者未見日期、地點、費用或截止重要變更。限制：Meta廣告庫回HTTP 403未能讀取，廣告投放型講座可能漏檢；種子媒體Facebook專頁connector回403、HK01 FB handle未核實，只能以語意搜尋補位，非完整timeline；AAStocks Instagram handle未核實今次未查。公開帖文及活動平台搜尋屬索引式，未被索引或只以圖片海報宣傳者可能漏檢。",
-      "updatedCount": 0
     }
   ],
   "sources": [
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1798775955670,
-      "lastNote": "facebook connector回403 Profile Not Accessible，無法直接讀專頁帖文；關鍵字搜尋補查未見新講座帖，僅部分覆蓋。",
+      "lastCheckedAt": 1798787227081,
+      "lastNote": "facebook-cli 讀取專頁回 HTTP 403 Profile Not Accessible；關鍵字搜尋回0項，未能完整讀取專頁帖文。",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -6937,8 +7315,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1798775955670,
-      "lastNote": "@hket_news自12月31日起帖文全屬新聞/生活，無講座宣傳。",
+      "lastCheckedAt": 1798787227081,
+      "lastNote": "已讀 @hket_news 近期帖文，為新聞／生活資訊，無投資理財講座宣傳。",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -6947,8 +7325,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1798775955670,
-      "lastNote": "connector回403，無法直接讀專頁帖文；搜尋補查未見新講座帖，部分覆蓋。",
+      "lastCheckedAt": 1798787227081,
+      "lastNote": "facebook-cli 不能讀取非好友／非管理專頁帖文；關鍵字搜尋回0項，未能完整核查。",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -6957,8 +7335,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1798775955670,
-      "lastNote": "@etnet.hk自12月31日起帖文為生活/樓市新聞，無講座宣傳。",
+      "lastCheckedAt": 1798787227081,
+      "lastNote": "已讀 @etnet.hk 近期帖文，為生活／美食資訊，無投資理財講座宣傳。",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -6967,8 +7345,8 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1798775955670,
-      "lastNote": "FB handle仍未確認，無法查專頁；已知01智勝講座經主辦網站核實仍宣傳中。",
+      "lastCheckedAt": 1798787227081,
+      "lastNote": "facebook-cli 不能讀取專頁帖文；搜尋只見已知2027-01-09「01智勝投資講座」，無新場次證據，但覆蓋不完整。",
       "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
@@ -6977,8 +7355,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1798775955670,
-      "lastNote": "@hk01_hk自12月31日起帖文全屬即時新聞，無講座宣傳。",
+      "lastCheckedAt": 1798787227081,
+      "lastNote": "已讀 @hk01_hk 及 @hk01.space 近期帖文，均為新聞／娛樂／活動優惠，無新投資講座。",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -6987,8 +7365,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1798775955670,
-      "lastNote": "connector回403，無法直接讀專頁帖文；搜尋補查未見新講座帖，部分覆蓋。",
+      "lastCheckedAt": 1798787227081,
+      "lastNote": "facebook-cli 不能讀取專頁帖文；關鍵字搜尋回0項，未能完整核查。",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -6997,8 +7375,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1798775955670,
-      "lastNote": "@hkej1973自12月31日起帖文為專欄文章，無講座宣傳。",
+      "lastCheckedAt": 1798787227081,
+      "lastNote": "已讀 @hkej1973 近期帖文，均為專欄文章，無投資理財講座宣傳。",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -7007,8 +7385,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1798775955670,
-      "lastNote": "connector回403，無法直接讀專頁帖文；搜尋補查未見新講座帖，部分覆蓋。",
+      "lastCheckedAt": 1798787227081,
+      "lastNote": "facebook-cli 不能讀取專頁帖文；關鍵字搜尋回0項，未能完整核查。",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -7017,8 +7395,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1798775955670,
-      "lastNote": "@businessfocus.io自12月31日起帖文為職場/AI話題，無講座宣傳。",
+      "lastCheckedAt": 1798787227081,
+      "lastNote": "已讀 @businessfocus.io 近期帖文，為商業故事／社會熱話／新聞，無講座宣傳。",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -7027,8 +7405,8 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1798775955670,
-      "lastNote": "connector回403，無法直接讀專頁帖文；搜尋補查未見新講座帖，部分覆蓋。",
+      "lastCheckedAt": 1798787227081,
+      "lastNote": "facebook-cli 不能讀取專頁帖文；搜尋只見已知2027-01-16 TC Sir及2027-01-23紅磡索螺絲，無新場次證據，但覆蓋不完整。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
@@ -7037,8 +7415,8 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1798775955670,
-      "lastNote": "官方handle仍未確認，搜尋所得帳戶為私人個人帳戶非官方，未能查閱。",
+      "lastCheckedAt": 1798787227081,
+      "lastNote": "未能確認AAStocks官方IG帳號，搜尋到的帳號屬私人個人帳號，未能檢查。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Instagram",
@@ -7047,8 +7425,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1798775977032,
-      "lastNote": "多組關鍵字搜尋未能讀取廣告庫內廣告內容，搜尋引擎只索引使用指南，無廣告原文，無法核實新投放廣告。",
+      "lastCheckedAt": 1798786983087,
+      "lastNote": "facebook/instagram connector 無廣告庫查詢指令；browser.search 只回傳教學文章；直接開啟廣告庫公開頁回傳 HTTP 403 access denied，未能讀取香港投放廣告。今次未能核實廣告庫新投放，唔係查晒無新廣告。",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -7057,9 +7435,9 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1798775977032,
-      "lastNote": "site:facebook.com及site:instagram.com關鍵字搜尋均無結果，公開帖文未能經搜尋讀取；一般網頁搜尋找到的均為已知講座網站/YouTube轉載，無新FB/IG帖文可核實。",
-      "lastStatus": "failed",
+      "lastCheckedAt": 1798786983087,
+      "lastNote": "以關鍵字搜尋 Facebook、Instagram 及跨平台公開帖文（投資講座、市場展望、理財講座、webinar、seminar、強積金、家族辦公室、加密貨幣、按揭物業等），覆蓋上次檢查前後新帖。大部分為已知講座仍宣傳、台灣場次、純產品廣告或受限活動；新核實1場收錄，另1場私享晚宴屬私人聚會邊緣已排除。搜尋為語意排序抽樣，非全平台逐帖枚舉，覆蓋有限。",
+      "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
       "url": null
@@ -7067,8 +7445,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1798775955670,
-      "lastNote": "多組關鍵字搜尋並開香港清單頁核實；已知iGM 1月16日場仍宣傳，另有Your 2027 Financial Reset（1月12日）線索但攞唔到個別活動頁連結及主辦資料，未回報。個別活動頁覆蓋有限。",
+      "lastCheckedAt": 1798787006785,
+      "lastNote": "查 Eventbrite 香港活動頁及投資/理財/財富/稅務/家族辦公室等關鍵字；只核實到已知 iFAST 2027-01-16 場次仍為12:00-14:00、尖沙咀港威大廈、免費，未見變更；未發現已知以外可核實新講座。",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -7077,8 +7455,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1798775955670,
-      "lastNote": "Meetup等搜尋：已知MOTIVATE、HKPC IP Training、大灣區稅務仍列出，無重要變更；未找到新公眾投資理財講座，須資格批准的專業會議已排除。",
+      "lastCheckedAt": 1798787006785,
+      "lastNote": "查 Meetup 香港投資/理財及 HK Science Park、MOTIVATE 群組，主要為已知場次；另查 Luma 香港金融活動，核實5場已知未有活動。邀請制及純 networking 已排除。",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -7087,8 +7465,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1798775977032,
-      "lastNote": "多組關鍵字搜尋並開原文核實，發現3項新講座；其餘多為已知講座仍在宣傳或不符合收錄準則（邀請制、學生/成員專場已排除）。",
+      "lastCheckedAt": 1798786946635,
+      "lastNote": "以銀行/證券/基金/保險/交易所/專業團體關鍵字搜尋2027年1月香港投資講座並開原文核實；多數為已知場次、純新聞展望、只限成員或長期課程已排除。HKSI部分webinar頁欠日期費用未能核實不回報；其中一次搜尋遇rate limit，覆蓋仍屬部分。新核實3場：HKIB 1月8日、HKICPA 1月15日及1月25日。",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
