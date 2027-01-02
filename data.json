@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T04:01:26.911658Z",
+  "updatedAt": "2027-01-02T07:00:47.269360Z",
   "seminars": [
     {
       "changedNote": null,
@@ -1156,6 +1156,47 @@
         "現金流"
       ],
       "venue": "觀塘創紀之城第五期 Apm 東亞銀行大廈 26/F 2605"
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1799251200000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798873149716,
+      "format": "實體",
+      "id": 185,
+      "isFree": true,
+      "language": "中文",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798873149716,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "倍升學院 Go Up Institute",
+          "url": "https://www.facebook.com/reel/2236522900620733/"
+        }
+      ],
+      "organizer": "倍升學院 Go Up Institute",
+      "organizerType": "課程機構",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": "Elvis",
+      "summary": "倍升學院2027年1月課程預告列出的免費分享會，由Elvis主講，原文稱適合投資新手，留言「分享會」獲取報名連結；原文未公布時間、地點及形式。",
+      "tags": [
+        "免費分享會",
+        "課程機構引流",
+        "形式待公布"
+      ],
+      "timeLabel": "2027年1月7日，時間及形式待公布",
+      "title": "倍升學院免費分享會（1月7日場）",
+      "topics": [
+        "股票",
+        "投資入門",
+        "市場分析"
+      ],
+      "venue": null
     },
     {
       "changedNote": null,
@@ -3892,6 +3933,47 @@
     {
       "changedNote": null,
       "claimWarning": false,
+      "eventEnd": null,
+      "eventStart": 1800374400000,
+      "feeLabel": "免費",
+      "firstSeenAt": 1798873149716,
+      "format": "實體",
+      "id": 186,
+      "isFree": true,
+      "language": "中文",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798873149716,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "倍升學院 Go Up Institute",
+          "url": "https://www.facebook.com/reel/2236522900620733/"
+        }
+      ],
+      "organizer": "倍升學院 Go Up Institute",
+      "organizerType": "課程機構",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": "Peter",
+      "summary": "倍升學院2027年1月課程預告列出的免費分享會，由Peter主講，原文稱適合投資新手，留言「分享會」獲取報名連結；原文未公布時間、地點及形式，標示星期與日期不符。",
+      "tags": [
+        "免費分享會",
+        "課程機構引流",
+        "形式待公布"
+      ],
+      "timeLabel": "2027年1月20日，時間及形式待公布",
+      "title": "倍升學院免費分享會（1月20日場）",
+      "topics": [
+        "股票",
+        "投資入門",
+        "市場分析"
+      ],
+      "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
       "eventEnd": 1800423000000,
       "eventStart": 1800405000000,
       "feeLabel": null,
@@ -4381,6 +4463,48 @@
         "宏觀／市場展望"
       ],
       "venue": null
+    },
+    {
+      "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1800534600000,
+      "eventStart": 1800531000000,
+      "feeLabel": "早鳥價 HK$990（1月19日截止）；原價 HK$1,200",
+      "firstSeenAt": 1798873149716,
+      "format": "網上",
+      "id": 184,
+      "isFree": false,
+      "language": "中文",
+      "lastChangedAt": null,
+      "lastSeenAt": 1798873149716,
+      "links": [
+        {
+          "platform": "Facebook",
+          "postType": "帖文",
+          "sourceName": "Chris Lo",
+          "url": "https://www.facebook.com/ChrisLoChunHong/posts/pfbid02M4sjcLNR1Vm7etUTpheShKuAAna1erPoePGTTjq4HD8zzTrAeyZxetFMf6hp1PV8l"
+        }
+      ],
+      "organizer": "Chris Lo",
+      "organizerType": "課程機構",
+      "regDeadline": null,
+      "registrationUrl": null,
+      "speakers": "Chris Lo",
+      "summary": "以市場數據及量化條件建立中線「財息兼收」港股組合，涵蓋選股、關鍵水平計算、風險管理及歷史回測；直播後7日內可重溫。",
+      "tags": [
+        "課程銷售型",
+        "收費"
+      ],
+      "timeLabel": "2027年1月21日晚上7時30分至8時30分",
+      "title": "2027年財息兼收組合｜1月港股線上課程",
+      "topics": [
+        "股票",
+        "港股",
+        "投資組合",
+        "量化選股",
+        "風險管理"
+      ],
+      "venue": "Zoom 直播"
     },
     {
       "changedNote": null,
@@ -6719,6 +6843,47 @@
     },
     {
       "changedNote": null,
+      "claimWarning": false,
+      "eventEnd": 1807785000000,
+      "eventStart": 1807750800000,
+      "feeLabel": "合資格數據買家免費（須審批）；數據／服務供應商 £3,500",
+      "firstSeenAt": 1798873149716,
+      "format": "實體",
+      "id": 187,
+      "isFree": false,
+      "language": null,
+      "lastChangedAt": null,
+      "lastSeenAt": 1798873149716,
+      "links": [
+        {
+          "platform": "主辦網站",
+          "postType": "活動頁",
+          "sourceName": "Neudata",
+          "url": "https://www.neudata.co/events/hong-kong-data-summit-2027"
+        }
+      ],
+      "organizer": "Neudata",
+      "organizerType": "其他",
+      "regDeadline": null,
+      "registrationUrl": "https://www.neudata.co/events/hong-kong-data-summit-2027",
+      "speakers": null,
+      "summary": "Neudata香港另類數據峰會，探討亞太另類數據、AI與投資研究；免費票只供合資格數據買家並須審批，供應商須購票，議程及講者稍後公布。",
+      "tags": [
+        "需審批",
+        "專業投資者"
+      ],
+      "timeLabel": "2027年4月15日上午9:00–下午6:30",
+      "title": "Hong Kong Alternative Data Summit 2027",
+      "topics": [
+        "另類數據",
+        "投資研究",
+        "AI",
+        "資產管理"
+      ],
+      "venue": "Hopewell Hotel, 15 Kennedy Road, Wan Chai, Hong Kong"
+    },
+    {
+      "changedNote": null,
       "claimWarning": true,
       "eventEnd": 1809694800000,
       "eventStart": 1809687600000,
@@ -7255,6 +7420,25 @@
   ],
   "runs": [
     {
+      "finishedAt": 1798873155618,
+      "foundNew": 4,
+      "highlights": [
+        "2027年財息兼收組合｜1月港股線上課程｜21/1（週四） 下午7:30｜Chris Lo｜股票／港股／投資組合｜早鳥價 HK$990（1月19日截止）；原價 HK$1,200｜網上",
+        "倍升學院免費分享會（1月7日場）｜7/1（週四） 上午12:00｜倍升學院 Go Up Institute｜股票／投資入門／市場分析｜免費｜實體",
+        "倍升學院免費分享會（1月20日場）｜20/1（週三） 上午12:00｜倍升學院 Go Up Institute｜股票／投資入門／市場分析｜免費｜實體",
+        "Hong Kong Alternative Data Summit 2027｜15/4（週四） 上午9:00｜Neudata｜另類數據／投資研究／AI｜合資格數據買家免費（須審批）；數據／服務供應商 £3,500｜實體"
+      ],
+      "id": 37,
+      "lastActivityAt": 1798873155618,
+      "mode": "routine",
+      "sourcesChecked": 9,
+      "sourcesFailed": 7,
+      "startedAt": 1798873057270,
+      "status": "done",
+      "summary": "今次日常檢查共核實4項新講座（Chris Lo港股線上課程、倍升學院兩場免費分享會、Neudata香港另類數據峰會），已知講座未發現日期、地點、費用或報名截止的重要變更。17個來源中9個可讀、7個未能讀取、1個跳過：種子媒體Instagram 5個可讀，Facebook 6個專頁未能逐頁讀取，Meta廣告庫回傳403，AAStocks Instagram官方帳號未確認；全港公開帖文及活動平台屬抽樣／索引覆蓋，廣告庫或專頁獨有宣傳仍可能漏檢。",
+      "updatedCount": 0
+    },
+    {
       "finishedAt": 1798862364153,
       "foundNew": 1,
       "highlights": [
@@ -7642,34 +7826,14 @@
       "status": "done",
       "summary": "今次日常檢查覆蓋17個來源：Instagram種子帳號、全港公開帖文、Eventbrite／Meetup等活動平台及主辦網站以索引式搜尋完成（非窮盡）；種子媒體Facebook專頁因facebook-cli不能讀非好友專頁（403）、HK01主頁handle及AAStocks IG官方handle未核實、Meta廣告庫回403，均如實標failed，覆蓋不完整。新增核實講座包括IHIF Asia 2027及AIFC Connect: Hong Kong 2027；已知方德、安樂窩、FSM、ULI、HKU SPACE家族辦公室簡介會仍在宣傳並已合併連結／覆核費用與截止，未見日期重要變更。FWD退休講座日期只在海報未能核實，未收錄。",
       "updatedCount": 4
-    },
-    {
-      "finishedAt": 1798333247428,
-      "foundNew": 5,
-      "highlights": [
-        "香港薪俸稅互動講座 — Muse 對 Muse 新派上堂｜8/1（週五） 下午7:00｜香港稅務網絡｜稅務／薪俸稅／強積金｜免費｜網上",
-        "從今年的利是錢開始，及早規劃孩子的升學需要｜23/1（週六） 上午11:00｜100分退休生活｜親子理財／教育金／家庭保障｜19元｜網上",
-        "The Chinese Mainland's Economy in 2027: Risks to Watch, Opportunities to Seize｜19/1（週二） 下午12:00｜香港總商會 The Hong Kong General Chamber of Commerce（HKGCC）｜宏觀／市場展望／中國經濟｜收費（原文只述 participation fee 及離線報名 HK$60 手續費，未列票價金額）｜實體",
-        "Hong Kong and China Economic Outlook 2027｜27/1（週三） 上午8:15｜GCC（AHK Hong Kong 活動頁列示；主辦全名未在可讀原文確認）｜宏觀／市場展望／香港及中國經濟｜HK$445.16起（Eventbrite 推薦欄顯示；未能取得該活動 Eventbrite 直接頁核實）｜實體",
-        "60分鐘速懂大灣區稅務（延續篇）｜19/1（週二） 下午3:00｜香港貿發局「GoGBA專家教路系列」（Meetup 轉載列示）｜稅務／大灣區營商｜實體"
-      ],
-      "id": 17,
-      "lastActivityAt": 1798333247428,
-      "mode": "routine",
-      "sourcesChecked": 9,
-      "sourcesFailed": 8,
-      "startedAt": 1798333028312,
-      "status": "done",
-      "summary": "今次日常檢查（2026-12-27早上）覆蓋17個來源：核實5項新講座（香港薪俸稅互動講座1月8日、利是錢親子理財1月23日、HKGCC中國經濟2027展望1月19日、GCC港中經濟展望2027 1月27日、60分鐘速懂大灣區稅務1月19日），已知講座未見日期／地點／費用／截止重要變更。限制：Meta廣告庫回403未能讀取新投放廣告；六個種子媒體Facebook專頁無法經connector讀完整時間線，只靠關鍵字及網頁搜尋補查；AAStocks Instagram官方handle仍未核實；全港公開帖文及活動平台搜尋屬關鍵字／索引式檢索，未必涵蓋所有帖文及新上架活動。覆蓋屬部分，唔係查晒全港。",
-      "updatedCount": 0
     }
   ],
   "sources": [
     {
       "id": 1,
       "kind": "seed_media",
-      "lastCheckedAt": 1798862364153,
-      "lastNote": "專頁帖文未能逐頁讀取（HTTP 403 Profile Not Accessible）；已用關鍵字搜尋及 FB events discover 補查，無新講座結果，屬索引式覆蓋。",
+      "lastCheckedAt": 1798873155618,
+      "lastNote": "connector讀專頁403，作者過濾社交搜尋及site搜尋均無結果，未能逐頁核實。",
       "lastStatus": "failed",
       "name": "HKET 香港經濟日報",
       "platform": "Facebook",
@@ -7678,8 +7842,8 @@
     {
       "id": 2,
       "kind": "seed_media",
-      "lastCheckedAt": 1798862364153,
-      "lastNote": "@hket_news 自2027-01-01共3帖，無講座宣傳。",
+      "lastCheckedAt": 1798873155618,
+      "lastNote": "@hket_news自2027-01-01共3帖，無講座宣傳。",
       "lastStatus": "ok",
       "name": "HKET 香港經濟日報",
       "platform": "Instagram",
@@ -7688,8 +7852,8 @@
     {
       "id": 3,
       "kind": "seed_media",
-      "lastCheckedAt": 1798862364153,
-      "lastNote": "專頁未能逐頁讀取（403）；關鍵字補查無新宣傳，屬索引式覆蓋。",
+      "lastCheckedAt": 1798873155618,
+      "lastNote": "未能逐頁讀取專頁，搜尋補核無講座帖。",
       "lastStatus": "failed",
       "name": "etnet 經濟通",
       "platform": "Facebook",
@@ -7698,8 +7862,8 @@
     {
       "id": 4,
       "kind": "seed_media",
-      "lastCheckedAt": 1798862364153,
-      "lastNote": "@etnet.hk 自2027-01-01共2帖，無講座宣傳。",
+      "lastCheckedAt": 1798873155618,
+      "lastNote": "@etnet.hk自2027-01-01共3帖，無講座宣傳。",
       "lastStatus": "ok",
       "name": "etnet 經濟通",
       "platform": "Instagram",
@@ -7708,8 +7872,8 @@
     {
       "id": 5,
       "kind": "seed_media",
-      "lastCheckedAt": 1798862364153,
-      "lastNote": "專頁未能逐頁讀取（403）；補查只見已知01智勝投資講座，日期、地點、費用無變更。",
+      "lastCheckedAt": 1798873155618,
+      "lastNote": "專頁未能讀頁；網頁覆核01智勝投資講座無變更。",
       "lastStatus": "failed",
       "name": "HK01 香港01",
       "platform": "Facebook",
@@ -7718,8 +7882,8 @@
     {
       "id": 6,
       "kind": "seed_media",
-      "lastCheckedAt": 1798862364153,
-      "lastNote": "@hk01_hk 自2027-01-01回傳6帖，全為新聞/娛樂；講座關鍵字搜尋無結果。",
+      "lastCheckedAt": 1798873155618,
+      "lastNote": "@hk01_hk首21帖無講座宣傳，仍有下一頁，覆蓋非完整。",
       "lastStatus": "ok",
       "name": "HK01 香港01",
       "platform": "Instagram",
@@ -7728,8 +7892,8 @@
     {
       "id": 7,
       "kind": "seed_media",
-      "lastCheckedAt": 1798862364153,
-      "lastNote": "專頁未能逐頁讀取（403）；補查只見直播節目及已知講座，無新宣傳。",
+      "lastCheckedAt": 1798873155618,
+      "lastNote": "未能逐頁讀取專頁，搜尋補核無講座帖。",
       "lastStatus": "failed",
       "name": "HKEJ 信報",
       "platform": "Facebook",
@@ -7738,8 +7902,8 @@
     {
       "id": 8,
       "kind": "seed_media",
-      "lastCheckedAt": 1798862364153,
-      "lastNote": "@hkej1973 自2027-01-01無帖文。",
+      "lastCheckedAt": 1798873155618,
+      "lastNote": "@hkej1973自2027-01-01共2帖，無講座宣傳。",
       "lastStatus": "ok",
       "name": "HKEJ 信報",
       "platform": "Instagram",
@@ -7748,8 +7912,8 @@
     {
       "id": 9,
       "kind": "seed_media",
-      "lastCheckedAt": 1798862364153,
-      "lastNote": "專頁未能逐頁讀取（403）；補查只見已知講座，無新宣傳。",
+      "lastCheckedAt": 1798873155618,
+      "lastNote": "未能逐頁讀取專頁，搜尋補核無講座帖。",
       "lastStatus": "failed",
       "name": "Business Focus",
       "platform": "Facebook",
@@ -7758,8 +7922,8 @@
     {
       "id": 10,
       "kind": "seed_media",
-      "lastCheckedAt": 1798862364153,
-      "lastNote": "@businessfocus.io 自2027-01-01共1帖，無講座宣傳。",
+      "lastCheckedAt": 1798873155618,
+      "lastNote": "@businessfocus.io自2027-01-01共1帖，無講座宣傳。",
       "lastStatus": "ok",
       "name": "Business Focus",
       "platform": "Instagram",
@@ -7768,8 +7932,8 @@
     {
       "id": 11,
       "kind": "seed_media",
-      "lastCheckedAt": 1798862364153,
-      "lastNote": "專頁未能逐頁讀取（403）；補查只見已知TC Sir及紅磡索螺絲講座，資料無變更。",
+      "lastCheckedAt": 1798873155618,
+      "lastNote": "未能逐頁讀取專頁；網頁覆核TC Sir及紅磡索螺絲已知講座無變更。",
       "lastStatus": "failed",
       "name": "AAStocks",
       "platform": "Facebook",
@@ -7778,8 +7942,8 @@
     {
       "id": 12,
       "kind": "seed_media",
-      "lastCheckedAt": 1798862364153,
-      "lastNote": "官方帳號仍未核實，候選帳號均非官方，未有猜測查閱，今次未查。",
+      "lastCheckedAt": 1798873155618,
+      "lastNote": "官方帳號仍未確認，不臆測handle，今次跳過。",
       "lastStatus": "skipped",
       "name": "AAStocks",
       "platform": "Instagram",
@@ -7788,8 +7952,8 @@
     {
       "id": 13,
       "kind": "ad_library",
-      "lastCheckedAt": 1798862327738,
-      "lastNote": "開啟 Meta 廣告庫原文頁回傳 HTTP 403，未能以香港投放地區及投資講座等關鍵字完成搜尋；不作無新廣告結論。",
+      "lastCheckedAt": 1798873149716,
+      "lastNote": "Meta廣告庫入口回傳HTTP 403，無法以投資講座等關鍵字搜尋香港投放廣告；不代表廣告庫無新廣告。",
       "lastStatus": "failed",
       "name": "Meta 廣告庫（全港關鍵字搜尋）",
       "platform": "Meta廣告庫",
@@ -7798,8 +7962,8 @@
     {
       "id": 14,
       "kind": "keyword_search",
-      "lastCheckedAt": 1798862327738,
-      "lastNote": "以投資講座、財經講座、研討會、分享會、投資展望、市場展望、理財講座、webinar、seminar、香港、2027及物業、保險、稅務、家族辦公室、加密貨幣、強積金、基金、按揭等關鍵字搜尋2027-01-01起公開帖文，發現1場新講座並已開原文核實；已知講座再宣傳未見重要變更。關鍵字及排名式覆蓋，不能保證涵蓋全部帖文。",
+      "lastCheckedAt": 1798873149716,
+      "lastNote": "多組關鍵字搜尋2026-12-31／2027-01-01以來公開帖文並開原文核實，新核實3項；屬抽樣覆蓋，不保證全港帖文齊全。",
       "lastStatus": "ok",
       "name": "Facebook／Instagram 全港公開帖文搜尋",
       "platform": "Facebook",
@@ -7808,8 +7972,8 @@
     {
       "id": 15,
       "kind": "event_platform",
-      "lastCheckedAt": 1798862327738,
-      "lastNote": "已查 Eventbrite 香港活動頁及多組中英文關鍵字；投資相關主要為已知 iGM 及 Algorithmic Trading Workshop，未見2027-01-01中午後新發布未收錄講座。分類頁只顯示精選活動，未能保證全庫逐項列出。",
+      "lastCheckedAt": 1798873149716,
+      "lastNote": "關鍵字搜尋Eventbrite HK及主辦頁核查，相關結果多為已知或非投資活動，未發現真正新講座。",
       "lastStatus": "ok",
       "name": "Eventbrite 香港",
       "platform": "活動平台",
@@ -7818,8 +7982,8 @@
     {
       "id": 16,
       "kind": "event_platform",
-      "lastCheckedAt": 1798862327738,
-      "lastNote": "已查 Meetup 香港 finance／investing 及相關群組；所見均為已知項目，未見新未收錄講座。搜尋以群組頁為主，覆蓋有限。",
+      "lastCheckedAt": 1798873149716,
+      "lastNote": "Meetup／Luma香港finance搜尋多為已知、邀請制或海外活動，未發現真正新項。",
       "lastStatus": "ok",
       "name": "其他活動平台搜尋（Meetup 等）",
       "platform": "活動平台",
@@ -7828,8 +7992,8 @@
     {
       "id": 17,
       "kind": "organizer_sites",
-      "lastCheckedAt": 1798862327738,
-      "lastNote": "多組搜尋2027年1–2月投資展望、理財、強積金、退休、家族辦公室講座並開原文核實；大部分為已知、長期課程招生、邀請制或無具體日期。恒生強積金成員專場屬只限成員，按準則不收錄。未見已知講座重要變更。",
+      "lastCheckedAt": 1798873149716,
+      "lastNote": "搜尋2027投資展望及理財講座並開原文核查，新增Neudata峰會1項；其餘多為已知、只限成員或日期未能核實。",
       "lastStatus": "ok",
       "name": "主辦單位網站搜尋（銀行／證券／基金／保險／課程機構）",
       "platform": "主辦網站",
